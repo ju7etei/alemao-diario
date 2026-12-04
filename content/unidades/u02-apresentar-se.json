@@ -1,0 +1,103 @@
+{
+  "id": "u02",
+  "titulo": "Apresentar-se",
+  "resumo": "Dizer o nome, de onde você vem, onde mora, que línguas fala, a idade e a profissão, e perguntar o mesmo às pessoas.",
+  "gramatica": [
+    {
+      "titulo": "O verbo sein (ser / estar) e os pronomes",
+      "explicacao": "<b>sein</b> faz o papel de <b>ser</b> e de <b>estar</b>. É irregular, então decore a tabela.<br>Atenção: a <b>idade</b> se diz com sein, e não com “ter”: <i>Ich bin 30 Jahre alt.</i> (Literalmente: “Sou 30 anos velho.”)",
+      "tabela": [
+        ["pronome", "sein", "português"],
+        ["ich", "bin", "eu sou / estou"],
+        ["du", "bist", "você é (informal)"],
+        ["er / sie / es", "ist", "ele / ela é"],
+        ["wir", "sind", "nós somos"],
+        ["ihr", "seid", "vocês são (informal)"],
+        ["sie / Sie", "sind", "eles são / o senhor é"]
+      ],
+      "exemplos": [
+        { "de": "Ich bin Lucas. Ich bin 35 Jahre alt.", "pt": "Sou o Lucas. Tenho 35 anos." },
+        { "de": "Bist du müde?", "pt": "Você está cansado?" }
+      ],
+      "dica": "O pronome “eu” (ich) é sempre obrigatório. Em português dizemos “sou brasileiro”; em alemão é preciso dizer „Ich bin Brasilianer“."
+    },
+    {
+      "titulo": "Verbos no presente: as terminações",
+      "explicacao": "A maioria dos verbos segue o mesmo modelo. Tire o <b>-en</b> do infinitivo (wohn<b>en</b> → wohn-) e acrescente a terminação de cada pessoa.<br>Dois detalhes:<br>• Quando o radical termina em <b>-ß</b> ou <b>-s</b>, a forma do du ganha só <b>-t</b>: du <b>heißt</b>.<br>• Quando o radical termina em <b>-t</b> ou <b>-d</b>, entra um <b>e</b> extra: du arbeit<b>est</b>, er arbeit<b>et</b>.",
+      "tabela": [
+        ["pessoa", "wohnen (morar)", "kommen (vir)", "heißen (chamar-se)"],
+        ["ich", "wohne", "komme", "heiße"],
+        ["du", "wohnst", "kommst", "heißt"],
+        ["er / sie", "wohnt", "kommt", "heißt"],
+        ["wir", "wohnen", "kommen", "heißen"],
+        ["ihr", "wohnt", "kommt", "heißt"],
+        ["sie / Sie", "wohnen", "kommen", "heißen"]
+      ],
+      "exemplos": [
+        { "de": "Wo wohnst du? – Ich wohne in Köln.", "pt": "Onde você mora? – Moro em Colônia." },
+        { "de": "Woher kommen Sie? – Ich komme aus Brasilien.", "pt": "De onde o senhor é? – Sou do Brasil." }
+      ],
+      "dica": "Atalho para decorar: ich → -e, du → -st, er → -t. Essas três formas aparecem o tempo todo em conversa."
+    },
+    {
+      "titulo": "sprechen, países e profissões",
+      "explicacao": "Alguns verbos trocam a vogal no <b>du</b> e no <b>er/sie</b>: sprechen → du spr<b>i</b>chst, er spr<b>i</b>cht.<br><b>Países</b> costumam vir sem artigo: <i>aus Brasilien, in Deutschland</i>. As exceções têm artigo: <i>aus der Schweiz, aus der Türkei, aus den USA</i>.<br><b>Profissão e nacionalidade</b> vêm sem artigo, como em português: <i>Ich bin Ingenieur.</i> (e não „ein Ingenieur“)",
+      "tabela": [
+        ["pessoa", "sprechen (falar)"],
+        ["ich", "spreche"],
+        ["du", "sprichst"],
+        ["er / sie", "spricht"],
+        ["wir", "sprechen"],
+        ["ihr", "sprecht"],
+        ["sie / Sie", "sprechen"]
+      ],
+      "exemplos": [
+        { "de": "Sie spricht sehr gut Deutsch.", "pt": "Ela fala alemão muito bem." },
+        { "de": "Ich bin Lehrerin und komme aus Portugal.", "pt": "Sou professora e venho de Portugal." }
+      ],
+      "dica": "Muitas profissões têm forma feminina com -in: der Lehrer → die Lehrerin, der Ingenieur → die Ingenieurin."
+    }
+  ],
+  "texto": {
+    "titulo": "Im Deutschkurs",
+    "titulo_pt": "No curso de alemão",
+    "linhas": [
+      { "quem": "Lehrerin", "de": "Hallo! Ich heiße Anna Schmidt. Ich bin Ihre Deutschlehrerin. Wie heißen Sie?", "pt": "Olá! Eu me chamo Anna Schmidt. Sou a sua professora de alemão. Como a senhora se chama?" },
+      { "quem": "Marta", "de": "Ich heiße Marta. Ich komme aus Spanien, aus Madrid.", "pt": "Eu me chamo Marta. Sou da Espanha, de Madri." },
+      { "quem": "Lehrerin", "de": "Und wo wohnen Sie jetzt?", "pt": "E onde a senhora mora agora?" },
+      { "quem": "Marta", "de": "Ich wohne seit drei Monaten in Hamburg. Ich arbeite in einem Krankenhaus.", "pt": "Moro em Hamburgo há três meses. Trabalho em um hospital." },
+      { "quem": "Lehrerin", "de": "Und Sie?", "pt": "E o senhor?" },
+      { "quem": "Lucas", "de": "Ich bin Lucas. Ich komme aus Brasilien. Ich spreche Portugiesisch und Spanisch, aber nur ein bisschen Deutsch.", "pt": "Sou o Lucas. Sou do Brasil. Falo português e espanhol, mas só um pouco de alemão." },
+      { "quem": "Lehrerin", "de": "Kein Problem. Hier lernen wir zusammen!", "pt": "Sem problema. Aqui aprendemos juntos!" }
+    ],
+    "perguntas": [
+      { "pergunta": "De onde a Marta é?", "opcoes": ["Da Espanha", "Do Brasil", "De Portugal"], "resposta": 0 },
+      { "pergunta": "Há quanto tempo a Marta mora em Hamburgo?", "opcoes": ["Três meses", "Três anos", "Três semanas"], "resposta": 0 },
+      { "pergunta": "Onde a Marta trabalha?", "opcoes": ["Em um hospital", "Em uma escola", "Em um escritório"], "resposta": 0 },
+      { "pergunta": "O que o Lucas diz sobre o alemão dele?", "opcoes": ["Fala só um pouco", "Fala muito bem", "Não fala nada"], "resposta": 0 }
+    ]
+  },
+  "exercicios": [
+    { "id": "u02-e01", "tipo": "ordenar", "tema": "conjugacao", "pt": "Eu venho do Brasil.", "de": "Ich komme aus Brasilien." },
+    { "id": "u02-e02", "tipo": "ordenar", "tema": "conjugacao", "pt": "De onde o senhor vem?", "de": "Woher kommen Sie?" },
+    { "id": "u02-e03", "tipo": "ordenar", "tema": "verbo-2", "pt": "Moro em Berlim há um ano.", "de": "Ich wohne seit einem Jahr in Berlin." },
+    { "id": "u02-e04", "tipo": "ordenar", "tema": "vogal", "pt": "Falo um pouco de alemão.", "de": "Ich spreche ein bisschen Deutsch." },
+    { "id": "u02-e05", "tipo": "ordenar", "tema": "profissao", "pt": "Qual é a sua profissão? (formal)", "de": "Was sind Sie von Beruf?" },
+    { "id": "u02-e06", "tipo": "lacuna", "tema": "conjugacao", "pt": "Eu me chamo Lucas.", "frase": "Ich ___ Lucas.", "resposta": "heiße", "opcoes": ["heiße", "heißt", "heißen"] },
+    { "id": "u02-e07", "tipo": "lacuna", "tema": "conjugacao", "pt": "Você vem do Brasil.", "frase": "Du ___ aus Brasilien.", "resposta": "kommst", "opcoes": ["komme", "kommst", "kommt"] },
+    { "id": "u02-e08", "tipo": "lacuna", "tema": "vogal", "pt": "Ele fala espanhol.", "frase": "Er ___ Spanisch.", "resposta": "spricht", "opcoes": ["sprecht", "spricht", "sprichst"], "explicacao": "sprechen muda a vogal: du sprichst, er spricht." },
+    { "id": "u02-e09", "tipo": "lacuna", "tema": "conjugacao", "pt": "Nós moramos em Colônia.", "frase": "Wir ___ in Köln.", "resposta": "wohnen", "opcoes": ["wohnen", "wohnt", "wohnst"] },
+    { "id": "u02-e10", "tipo": "lacuna", "tema": "idade", "pt": "Tenho 35 anos.", "frase": "Ich ___ 35 Jahre alt.", "resposta": "bin", "opcoes": ["bin", "habe", "ist"], "explicacao": "Idade usa sein: Ich bin 35 Jahre alt. Nunca „Ich habe 35 Jahre“." },
+    { "id": "u02-e11", "tipo": "lacuna", "tema": "sein", "pt": "Vocês são do Brasil? (informal)", "frase": "___ ihr aus Brasilien?", "resposta": "Seid", "opcoes": ["Seid", "Sind", "Ist"] },
+    { "id": "u02-e12", "tipo": "escolher", "tema": "profissao", "pergunta": "Como dizer “Sou engenheiro”?", "opcoes": ["Ich bin Ingenieur.", "Ich bin ein Ingenieur.", "Ich habe Ingenieur."], "resposta": "Ich bin Ingenieur.", "explicacao": "Profissão vem sem artigo, como em português." },
+    { "id": "u02-e13", "tipo": "traduzir", "tema": "conjugacao", "pt": "Eu me chamo Ana.", "de": "Ich heiße Ana.", "aceitas": ["Mein Name ist Ana."] },
+    { "id": "u02-e14", "tipo": "traduzir", "tema": "conjugacao", "pt": "Eu moro em São Paulo.", "de": "Ich wohne in São Paulo.", "aceitas": ["Ich wohne in Sao Paulo."] },
+    { "id": "u02-e15", "tipo": "traduzir", "tema": "idade", "pt": "Tenho 30 anos.", "de": "Ich bin 30 Jahre alt.", "aceitas": ["Ich bin dreißig Jahre alt.", "Ich bin 30."] },
+    { "id": "u02-e16", "tipo": "traduzir", "tema": "vogal", "pt": "Falo português e espanhol.", "de": "Ich spreche Portugiesisch und Spanisch.", "aceitas": ["Ich spreche Spanisch und Portugiesisch."] },
+    { "id": "u02-e17", "tipo": "transformar", "tema": "pergunta-sim-nao", "de": "Sie kommen aus Spanien.", "instrucao": "Transforme em pergunta (sim/não)", "resposta": "Kommen Sie aus Spanien?" },
+    { "id": "u02-e18", "tipo": "transformar", "tema": "negacao", "de": "Ich wohne in Berlin.", "instrucao": "Passe para a negativa", "resposta": "Ich wohne nicht in Berlin." },
+    { "id": "u02-e19", "tipo": "transformar", "tema": "pergunta-sim-nao", "de": "Du heißt Paul.", "instrucao": "Transforme em pergunta (sim/não)", "resposta": "Heißt du Paul?" },
+    { "id": "u02-e20", "tipo": "transformar", "tema": "conjugacao", "de": "Ich komme aus Brasilien.", "instrucao": "Troque ich por er", "resposta": "Er kommt aus Brasilien." },
+    { "id": "u02-e21", "tipo": "transformar", "tema": "vogal", "de": "Ich spreche Deutsch.", "instrucao": "Troque ich por du", "resposta": "Du sprichst Deutsch." }
+  ]
+}

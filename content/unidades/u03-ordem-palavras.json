@@ -1,0 +1,96 @@
+{
+  "id": "u03",
+  "titulo": "Ordem das palavras: verbo na 2ª posição",
+  "resumo": "A regra mais importante para montar frases em alemão: o verbo conjugado fica sempre na posição 2.",
+  "gramatica": [
+    {
+      "titulo": "A regra de ouro: verbo na posição 2",
+      "explicacao": "Numa frase afirmativa, o verbo conjugado ocupa <b>sempre a 2ª posição</b>.<br>A 1ª posição é livre: pode ser o sujeito, uma expressão de tempo, um lugar…<br>Quando a frase <b>não começa pelo sujeito</b>, o sujeito passa para <b>depois do verbo</b>. Isso se chama <b>inversão</b>.",
+      "tabela": [
+        ["posição 1", "posição 2 (verbo)", "resto"],
+        ["Ich", "lerne", "heute Deutsch."],
+        ["Heute", "lerne", "ich Deutsch."],
+        ["Deutsch", "lerne", "ich heute."]
+      ],
+      "exemplos": [
+        { "de": "Ich trinke morgens Kaffee.", "pt": "Eu tomo café de manhã." },
+        { "de": "Morgens trinke ich Kaffee.", "pt": "De manhã eu tomo café." }
+      ],
+      "dica": "Em português dizemos “Hoje eu aprendo”. Em alemão é “Hoje aprendo eu”: Heute lerne ich. O erro clássico é „Heute ich lerne“."
+    },
+    {
+      "titulo": "Posição 1 é um bloco, não uma palavra",
+      "explicacao": "A posição 1 pode ter <b>várias palavras</b>, desde que formem uma unidade de sentido: <i>Am Wochenende</i>, <i>Mein Bruder</i>, <i>Um acht Uhr</i>, <i>In Berlin</i>.<br>Conte <b>blocos</b>, não palavras. O verbo vem logo depois do primeiro bloco.",
+      "tabela": [
+        ["bloco 1", "verbo", "resto"],
+        ["Am Wochenende", "spiele", "ich Fußball."],
+        ["Mein Bruder", "wohnt", "in Hamburg."],
+        ["Um acht Uhr", "frühstücke", "ich."],
+        ["In Berlin", "gibt", "es viele Museen."]
+      ],
+      "exemplos": [
+        { "de": "Am Montag arbeite ich bis 18 Uhr.", "pt": "Na segunda trabalho até as 18h." },
+        { "de": "Im Sommer ist es hier sehr warm.", "pt": "No verão faz muito calor aqui." }
+      ],
+      "dica": "Começar a frase com o tempo (Heute, Morgen, Am Montag…) soa muito natural em alemão. Use bastante!"
+    },
+    {
+      "titulo": "und, aber, oder (posição 0) e a ordem tempo–modo–lugar",
+      "explicacao": "<b>und</b> (e), <b>aber</b> (mas) e <b>oder</b> (ou) ligam duas frases e <b>não contam</b> como posição: depois deles, a frase segue normalmente.<br>Já <b>deshalb</b> (por isso), <b>dann</b> (então) e <b>leider</b> (infelizmente) <b>ocupam</b> a posição 1, e por isso o verbo vem logo em seguida.<br>No resto da frase, a ordem preferida é: <b>quando</b> → <b>como</b> → <b>para onde</b>.",
+      "tabela": [
+        ["palavra", "conta como posição?", "exemplo"],
+        ["aber", "não (posição 0)", "…, aber ich wohne in Berlin."],
+        ["und", "não (posição 0)", "…, und meine Frau lernt Englisch."],
+        ["deshalb", "sim (posição 1)", "Deshalb lerne ich Deutsch."],
+        ["dann", "sim (posição 1)", "Dann gehen wir ins Kino."]
+      ],
+      "exemplos": [
+        { "de": "Ich fahre morgen mit dem Zug nach München.", "pt": "Amanhã vou de trem para Munique. (quando – como – para onde)" },
+        { "de": "Ich komme aus Brasilien, aber ich wohne in Berlin.", "pt": "Sou do Brasil, mas moro em Berlim." }
+      ],
+      "dica": "Teste: se a palavra liga duas frases (und, aber, oder), o verbo não muda de lugar. Se é um advérbio (deshalb, dann, heute), o verbo vem logo depois dele."
+    }
+  ],
+  "texto": {
+    "titulo": "Mein Tag",
+    "titulo_pt": "O meu dia",
+    "linhas": [
+      { "quem": "Paula", "de": "Ich heiße Paula und ich wohne in Köln.", "pt": "Eu me chamo Paula e moro em Colônia." },
+      { "quem": "Paula", "de": "Morgens trinke ich immer Kaffee.", "pt": "De manhã sempre tomo café." },
+      { "quem": "Paula", "de": "Um acht Uhr fahre ich mit dem Fahrrad zur Arbeit.", "pt": "Às oito vou de bicicleta para o trabalho." },
+      { "quem": "Paula", "de": "Mittags esse ich in der Kantine.", "pt": "Ao meio-dia como no refeitório." },
+      { "quem": "Paula", "de": "Nach der Arbeit gehe ich oft einkaufen.", "pt": "Depois do trabalho muitas vezes vou fazer compras." },
+      { "quem": "Paula", "de": "Abends koche ich und dann lese ich ein Buch.", "pt": "À noite cozinho e depois leio um livro." },
+      { "quem": "Paula", "de": "Am Wochenende besuche ich meine Eltern in Bonn.", "pt": "No fim de semana visito meus pais em Bonn." }
+    ],
+    "perguntas": [
+      { "pergunta": "Como a Paula vai para o trabalho?", "opcoes": ["De bicicleta", "De trem", "A pé"], "resposta": 0 },
+      { "pergunta": "Onde ela almoça?", "opcoes": ["No refeitório", "Em casa", "Num restaurante"], "resposta": 0 },
+      { "pergunta": "O que ela faz no fim de semana?", "opcoes": ["Visita os pais", "Joga futebol", "Trabalha"], "resposta": 0 },
+      { "pergunta": "Em „Morgens trinke ich Kaffee“, por que o „ich“ vem depois do verbo?", "opcoes": ["Porque a frase começa com „Morgens“ (inversão)", "Porque é uma pergunta", "Porque Kaffee é masculino"], "resposta": 0 }
+    ]
+  },
+  "exercicios": [
+    { "id": "u03-e01", "tipo": "ordenar", "tema": "inversao", "pt": "Hoje não tenho tempo.", "de": "Heute habe ich keine Zeit.", "aceitas": ["Ich habe heute keine Zeit."] },
+    { "id": "u03-e02", "tipo": "ordenar", "tema": "inversao", "pt": "No fim de semana jogo futebol.", "de": "Am Wochenende spiele ich Fußball.", "aceitas": ["Ich spiele am Wochenende Fußball.", "Fußball spiele ich am Wochenende."] },
+    { "id": "u03-e03", "tipo": "ordenar", "tema": "ordem-tml", "pt": "Amanhã vou de trem para Munique.", "de": "Ich fahre morgen mit dem Zug nach München.", "aceitas": ["Morgen fahre ich mit dem Zug nach München."] },
+    { "id": "u03-e04", "tipo": "ordenar", "tema": "inversao", "pt": "De manhã tomo café.", "de": "Morgens trinke ich Kaffee.", "aceitas": ["Ich trinke morgens Kaffee.", "Kaffee trinke ich morgens."] },
+    { "id": "u03-e05", "tipo": "ordenar", "tema": "inversao", "pt": "O curso começa às nove.", "de": "Um neun Uhr beginnt der Kurs.", "aceitas": ["Der Kurs beginnt um neun Uhr."] },
+    { "id": "u03-e06", "tipo": "ordenar", "tema": "conectores", "pt": "Sou do Brasil, mas moro em Berlim.", "de": "Ich komme aus Brasilien, aber ich wohne in Berlin." },
+    { "id": "u03-e07", "tipo": "escolher", "tema": "verbo-2", "pergunta": "Qual frase está correta?", "opcoes": ["Heute lerne ich Deutsch.", "Heute ich lerne Deutsch.", "Heute Deutsch lerne ich."], "resposta": "Heute lerne ich Deutsch.", "explicacao": "O verbo (lerne) fica na posição 2, logo depois de „Heute“." },
+    { "id": "u03-e08", "tipo": "escolher", "tema": "verbo-2", "pergunta": "Qual frase está correta?", "opcoes": ["Am Montag arbeite ich bis 18 Uhr.", "Am Montag ich arbeite bis 18 Uhr.", "Am arbeite Montag ich bis 18 Uhr."], "resposta": "Am Montag arbeite ich bis 18 Uhr.", "explicacao": "„Am Montag“ é um bloco só (posição 1); o verbo vem logo depois." },
+    { "id": "u03-e09", "tipo": "escolher", "tema": "conectores", "pergunta": "Qual frase está correta?", "opcoes": ["Deshalb lerne ich Deutsch.", "Deshalb ich lerne Deutsch.", "Deshalb Deutsch ich lerne."], "resposta": "Deshalb lerne ich Deutsch.", "explicacao": "„deshalb“ ocupa a posição 1, então o verbo vem logo depois." },
+    { "id": "u03-e10", "tipo": "escolher", "tema": "conectores", "pergunta": "Qual frase está correta?", "opcoes": ["Ich lerne Deutsch, aber ich spreche noch nicht gut.", "Ich lerne Deutsch, aber spreche ich noch nicht gut."], "resposta": "Ich lerne Deutsch, aber ich spreche noch nicht gut.", "explicacao": "„aber“ é posição 0: depois dele, a ordem continua normal (ich spreche)." },
+    { "id": "u03-e11", "tipo": "lacuna", "tema": "inversao", "pt": "Amanhã vou para Hamburgo.", "frase": "Morgen ___ ich nach Hamburg.", "resposta": "fahre", "opcoes": ["fahre", "fahren", "fährt"] },
+    { "id": "u03-e12", "tipo": "lacuna", "tema": "inversao", "pt": "No sábado visito meus pais.", "frase": "Am Samstag besuche ___ meine Eltern.", "resposta": "ich", "opcoes": ["ich", "mich", "mir"] },
+    { "id": "u03-e13", "tipo": "traduzir", "tema": "inversao", "pt": "Hoje não tenho tempo.", "de": "Heute habe ich keine Zeit.", "aceitas": ["Ich habe heute keine Zeit."] },
+    { "id": "u03-e14", "tipo": "traduzir", "tema": "inversao", "pt": "No fim de semana jogo futebol.", "de": "Am Wochenende spiele ich Fußball.", "aceitas": ["Ich spiele am Wochenende Fußball."] },
+    { "id": "u03-e15", "tipo": "traduzir", "tema": "inversao", "pt": "Amanhã vou para Munique.", "de": "Morgen fahre ich nach München.", "aceitas": ["Ich fahre morgen nach München."] },
+    { "id": "u03-e16", "tipo": "traduzir", "tema": "inversao", "pt": "De manhã tomo café.", "de": "Morgens trinke ich Kaffee.", "aceitas": ["Ich trinke morgens Kaffee."] },
+    { "id": "u03-e17", "tipo": "transformar", "tema": "inversao", "de": "Ich trinke morgens Kaffee.", "instrucao": "Comece a frase com „Morgens“", "resposta": "Morgens trinke ich Kaffee." },
+    { "id": "u03-e18", "tipo": "transformar", "tema": "inversao", "de": "Ich spiele am Samstag Fußball.", "instrucao": "Comece a frase com „Am Samstag“", "resposta": "Am Samstag spiele ich Fußball." },
+    { "id": "u03-e19", "tipo": "transformar", "tema": "inversao", "de": "Der Kurs beginnt um neun Uhr.", "instrucao": "Comece a frase com „Um neun Uhr“", "resposta": "Um neun Uhr beginnt der Kurs." },
+    { "id": "u03-e20", "tipo": "transformar", "tema": "negacao", "de": "Ich habe heute Zeit.", "instrucao": "Passe para a negativa", "resposta": "Ich habe heute keine Zeit.", "explicacao": "Para negar um substantivo sem artigo (Zeit), use kein / keine." },
+    { "id": "u03-e21", "tipo": "transformar", "tema": "pergunta-sim-nao", "de": "Du lernst jeden Tag Deutsch.", "instrucao": "Transforme em pergunta (sim/não)", "resposta": "Lernst du jeden Tag Deutsch?" }
+  ]
+}

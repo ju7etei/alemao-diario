@@ -1,0 +1,39 @@
+{
+  "noticias": [
+    {
+      "id": "exemplo-eu",
+      "data": "2026-12-04",
+      "exemplo": true,
+      "titulo": "Die Europäische Union",
+      "titulo_pt": "A União Europeia",
+      "nivel": "A1",
+      "tema": "Política",
+      "paragrafos": [
+        { "de": "Die Europäische Union heißt kurz EU.", "pt": "A União Europeia se chama, abreviando, UE." },
+        { "de": "In der EU sind 27 Länder. Deutschland ist ein Land in der EU. Spanien und Portugal sind auch in der EU.", "pt": "Na UE há 27 países. A Alemanha é um país da UE. Espanha e Portugal também estão na UE." },
+        { "de": "Die EU hat ein Parlament. Das Parlament ist in Straßburg und in Brüssel.", "pt": "A UE tem um parlamento. O parlamento fica em Estrasburgo e em Bruxelas." },
+        { "de": "Viele Länder in der EU haben eine gemeinsame Währung: den Euro.", "pt": "Muitos países da UE têm uma moeda comum: o euro." },
+        { "de": "Die Menschen in der EU können in anderen EU-Ländern wohnen und arbeiten.", "pt": "As pessoas da UE podem morar e trabalhar em outros países da UE." }
+      ],
+      "glossario": [
+        { "de": "Land", "art": "das", "pl": "die Länder", "pt": "o país" },
+        { "de": "Parlament", "art": "das", "pt": "o parlamento" },
+        { "de": "Währung", "art": "die", "pt": "a moeda (dinheiro de um país)" },
+        { "de": "gemeinsam", "art": null, "pt": "comum, em conjunto" },
+        { "de": "Mensch", "art": "der", "pl": "die Menschen", "pt": "o ser humano, a pessoa" },
+        { "de": "können", "art": null, "pt": "poder (verbo modal)" }
+      ],
+      "perguntas": [
+        { "pergunta": "Quantos países há na UE?", "opcoes": ["27", "12", "30"], "resposta": 0 },
+        { "pergunta": "Onde fica o parlamento da UE?", "opcoes": ["Em Estrasburgo e Bruxelas", "Em Berlim", "Em Paris"], "resposta": 0 },
+        { "pergunta": "Qual é a moeda comum?", "opcoes": ["O euro", "O marco", "O dólar"], "resposta": 0 }
+      ],
+      "cards": [
+        { "id": "n-exemplo-eu-1", "de": "Deutschland ist ein Land in der EU.", "pt": "A Alemanha é um país da UE.", "uso": "das Land → ein Land.", "vocab": [{ "de": "Land", "art": "das", "pt": "o país", "pl": "die Länder" }] },
+        { "id": "n-exemplo-eu-2", "de": "Der Euro ist eine gemeinsame Währung.", "pt": "O euro é uma moeda comum.", "uso": "die Währung → eine Währung.", "vocab": [{ "de": "Währung", "art": "die", "pt": "a moeda" }] },
+        { "id": "n-exemplo-eu-3", "de": "Die Menschen können hier wohnen und arbeiten.", "pt": "As pessoas podem morar e trabalhar aqui.", "uso": "Verbo modal (können) na posição 2 e o outro verbo no fim, no infinitivo.", "vocab": [{ "de": "Mensch", "art": "der", "pt": "a pessoa", "pl": "die Menschen" }] }
+      ],
+      "fonte": { "nome": "Texto de exemplo (as notícias reais chegam com a rotina diária)", "url": "https://www.nachrichtenleicht.de/" }
+    }
+  ]
+}

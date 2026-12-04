@@ -1,0 +1,84 @@
+{
+  "id": "u01",
+  "titulo": "Cumprimentos",
+  "resumo": "Cumprimentar, perguntar como a pessoa está, agradecer, pedir desculpas e se despedir — no tom certo (du ou Sie).",
+  "gramatica": [
+    {
+      "titulo": "du ou Sie? Informal e formal",
+      "explicacao": "O alemão tem duas formas de dizer <b>você</b>:<br><b>du</b>: informal, para amigos, família, crianças e colegas jovens.<br><b>Sie</b>: formal, sempre com <b>S maiúsculo</b>. Use com desconhecidos, em lojas, no escritório e com pessoas mais velhas. Funciona como o <i>usted</i> do espanhol.<br>Na dúvida, use <b>Sie</b>. Quando a pessoa quiser mais intimidade, ela vai dizer: <i>„Wir können uns duzen.“</i> (Podemos nos tratar por du.)",
+      "tabela": [
+        ["", "informal (du)", "formal (Sie)"],
+        ["Como vai?", "Wie geht es dir?", "Wie geht es Ihnen?"],
+        ["Como você se chama?", "Wie heißt du?", "Wie heißen Sie?"],
+        ["Tchau!", "Tschüss!", "Auf Wiedersehen!"]
+      ],
+      "exemplos": [
+        { "de": "Hallo, Tom! Wie geht es dir?", "pt": "Oi, Tom! Como vai você?" },
+        { "de": "Guten Tag, Frau Weber! Wie geht es Ihnen?", "pt": "Bom dia, senhora Weber! Como vai a senhora?" }
+      ],
+      "dica": "Sie (você, formal) e sie (ela / eles) têm o mesmo som. Na escrita, o formal é sempre maiúsculo."
+    },
+    {
+      "titulo": "Cumprimentos ao longo do dia",
+      "explicacao": "<b>Guten Morgen!</b>: de manhã, até umas 10–11h.<br><b>Guten Tag!</b>: durante o dia; é mais formal.<br><b>Guten Abend!</b>: a partir das 18h, ao <b>chegar</b>.<br><b>Gute Nacht!</b>: só na hora de <b>ir dormir</b>.<br><b>Hallo!</b>: informal, a qualquer hora.<br>Para se despedir: <b>Tschüss!</b> (informal) e <b>Auf Wiedersehen!</b> (formal).",
+      "tabela": [
+        ["Hora", "Chegando", "Saindo"],
+        ["manhã", "Guten Morgen!", "Tschüss! / Auf Wiedersehen!"],
+        ["tarde", "Guten Tag!", "Schönen Tag noch!"],
+        ["noite", "Guten Abend!", "Schönen Abend noch!"],
+        ["dormir", "—", "Gute Nacht!"]
+      ],
+      "exemplos": [
+        { "de": "Guten Abend! Ein Tisch für zwei, bitte.", "pt": "Boa noite! Uma mesa para dois, por favor." },
+        { "de": "Gute Nacht! Schlaf gut!", "pt": "Boa noite! Durma bem!" }
+      ],
+      "dica": "Repare: é „Guten Morgen“, mas „Gute Nacht“. A diferença vem do gênero (die Nacht é feminino). Por enquanto, decore cada um como um bloco fixo. No norte da Alemanha você vai ouvir „Moin!“ e no sul „Servus!“ ou „Grüß Gott!“."
+    },
+    {
+      "titulo": "Responder ao „Wie geht's?“",
+      "explicacao": "<i>Mir geht es gut</i> quer dizer, palavra por palavra, “a mim vai bem”. É igualzinho ao <i>me va bien</i> do espanhol.<br>Respostas, da melhor para a pior:<br><b>Sehr gut!</b> · <b>Gut, danke.</b> · <b>Es geht.</b> (mais ou menos) · <b>Nicht so gut.</b> · <b>Schlecht.</b><br>Depois, devolva a pergunta: <b>Und dir?</b> (informal) ou <b>Und Ihnen?</b> (formal).",
+      "exemplos": [
+        { "de": "Wie geht's? – Danke, gut. Und dir?", "pt": "Tudo bem? – Tudo, obrigado. E você?" },
+        { "de": "Wie geht es Ihnen? – Es geht.", "pt": "Como vai o senhor? – Mais ou menos." }
+      ],
+      "dica": "„Wie geht's?“ é a forma curta e informal de „Wie geht es?“. Na hora de escrever, não esqueça o apóstrofo."
+    }
+  ],
+  "texto": {
+    "titulo": "Im Treppenhaus",
+    "titulo_pt": "Na escada do prédio",
+    "linhas": [
+      { "quem": "Frau Weber", "de": "Guten Morgen, Herr Souza!", "pt": "Bom dia, senhor Souza!" },
+      { "quem": "Herr Souza", "de": "Guten Morgen, Frau Weber! Wie geht es Ihnen?", "pt": "Bom dia, senhora Weber! Como vai a senhora?" },
+      { "quem": "Frau Weber", "de": "Danke, gut. Und Ihnen?", "pt": "Bem, obrigada. E o senhor?" },
+      { "quem": "Herr Souza", "de": "Es geht. Ich bin ein bisschen müde.", "pt": "Mais ou menos. Estou um pouco cansado." },
+      { "quem": "Frau Weber", "de": "Oh, das tut mir leid. Einen schönen Tag noch!", "pt": "Ah, sinto muito. Tenha um bom dia!" },
+      { "quem": "Herr Souza", "de": "Danke, Ihnen auch. Auf Wiedersehen!", "pt": "Obrigado, para a senhora também. Até logo!" }
+    ],
+    "perguntas": [
+      { "pergunta": "Como o Herr Souza está?", "opcoes": ["Um pouco cansado", "Muito bem", "Doente"], "resposta": 0 },
+      { "pergunta": "Eles usam du ou Sie?", "opcoes": ["Sie (formal)", "du (informal)"], "resposta": 0 },
+      { "pergunta": "Que horas do dia são, mais ou menos?", "opcoes": ["Manhã", "Noite", "Madrugada"], "resposta": 0 }
+    ]
+  },
+  "exercicios": [
+    { "id": "u01-e01", "tipo": "ordenar", "tema": "expressoes", "pt": "Como vai você?", "de": "Wie geht es dir?" },
+    { "id": "u01-e02", "tipo": "ordenar", "tema": "expressoes", "pt": "Estou bem, obrigado.", "de": "Mir geht es gut, danke." },
+    { "id": "u01-e03", "tipo": "ordenar", "tema": "expressoes", "pt": "Muito obrigado pela sua ajuda.", "de": "Vielen Dank für Ihre Hilfe." },
+    { "id": "u01-e04", "tipo": "ordenar", "tema": "expressoes", "pt": "O senhor pode repetir isso, por favor?", "de": "Können Sie das bitte wiederholen?" },
+    { "id": "u01-e05", "tipo": "ordenar", "tema": "negacao", "pt": "Eu não entendo isso.", "de": "Ich verstehe das nicht." },
+    { "id": "u01-e06", "tipo": "lacuna", "tema": "saudacoes", "pt": "São 8h da manhã.", "frase": "Guten ___!", "resposta": "Morgen", "opcoes": ["Morgen", "Nacht", "Abend"] },
+    { "id": "u01-e07", "tipo": "lacuna", "tema": "saudacoes", "pt": "Você vai dormir.", "frase": "___ Nacht!", "resposta": "Gute", "opcoes": ["Gute", "Guten", "Gut"], "explicacao": "É „Gute Nacht“, porque die Nacht é feminino." },
+    { "id": "u01-e08", "tipo": "lacuna", "tema": "du-sie", "pt": "Você fala com o seu chefe.", "frase": "Wie geht es ___?", "resposta": "Ihnen", "opcoes": ["Ihnen", "dir", "du"], "explicacao": "Com o chefe, use a forma formal: Wie geht es Ihnen?" },
+    { "id": "u01-e09", "tipo": "lacuna", "tema": "expressoes", "pt": "Muito obrigado! – De nada!", "frase": "Danke schön! – ___ schön!", "resposta": "Bitte", "opcoes": ["Bitte", "Danke", "Gut"] },
+    { "id": "u01-e10", "tipo": "lacuna", "tema": "expressoes", "pt": "Sinto muito.", "frase": "Es tut mir ___.", "resposta": "leid", "opcoes": ["leid", "gut", "bitte"] },
+    { "id": "u01-e11", "tipo": "escolher", "tema": "du-sie", "pergunta": "Na padaria, a atendente pergunta como você está. Qual é a forma certa?", "opcoes": ["Wie geht es Ihnen?", "Wie geht es dir?", "Wie geht es du?"], "resposta": "Wie geht es Ihnen?" },
+    { "id": "u01-e12", "tipo": "traduzir", "tema": "saudacoes", "pt": "Bom dia! (de manhã)", "de": "Guten Morgen!" },
+    { "id": "u01-e13", "tipo": "traduzir", "tema": "saudacoes", "pt": "Tchau! Até amanhã!", "de": "Tschüss! Bis morgen!", "aceitas": ["Tschüs! Bis morgen!"] },
+    { "id": "u01-e14", "tipo": "traduzir", "tema": "du-sie", "pt": "Como vai o senhor?", "de": "Wie geht es Ihnen?", "aceitas": ["Wie geht's Ihnen?"] },
+    { "id": "u01-e15", "tipo": "traduzir", "tema": "negacao", "pt": "Eu não entendo isso.", "de": "Ich verstehe das nicht." },
+    { "id": "u01-e16", "tipo": "transformar", "tema": "du-sie", "de": "Wie geht es dir?", "instrucao": "Passe para o formal (Sie)", "resposta": "Wie geht es Ihnen?" },
+    { "id": "u01-e17", "tipo": "transformar", "tema": "negacao", "de": "Mir geht es gut.", "instrucao": "Passe para a negativa", "resposta": "Mir geht es nicht gut.", "aceitas": ["Mir geht es nicht so gut."] },
+    { "id": "u01-e18", "tipo": "transformar", "tema": "pergunta-sim-nao", "de": "Es geht dir gut.", "instrucao": "Transforme em pergunta (sim/não)", "resposta": "Geht es dir gut?", "explicacao": "Na pergunta de sim/não, o verbo vai para o começo: Geht es dir gut?" }
+  ]
+}
