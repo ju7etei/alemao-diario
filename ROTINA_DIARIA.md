@@ -130,7 +130,7 @@ Reescreva o arquivo inteiro:
 }
 ```
 - `foco`: o tema mais fraco do aluno (passo 1) ou, sem dados, o tema da unidade atual.
-- `exercicios`: **de 4 a 6 exercícios** focados no ponto fraco, no formato das unidades. Use ids `ld-AAAA-MM-DD-1`, `ld-AAAA-MM-DD-2`… e um `tema` existente em `curso.json → temas`. Aproveite as frases que ele errou em `estado.erros`, mas sem copiar dados pessoais.
+- `exercicios`: **de 3 a 4 exercícios** focados no ponto fraco, no formato das unidades. Use ids `ld-AAAA-MM-DD-1`, `ld-AAAA-MM-DD-2`… e um `tema` existente em `curso.json → temas`. Aproveite as frases que ele errou em `estado.erros`, mas sem copiar dados pessoais.
 - `texto`: opcional. Se quiser, um mini-diálogo novo no formato `{ "titulo", "titulo_pt", "linhas": [{ "quem", "de", "pt" }], "perguntas": [...] }`, sobre uma situação real (restaurante, padaria, trem, consultório…). Se `null`, o site usa o texto da unidade.
 - `escrita`: um tema que force o uso do ponto fraco.
 - `revisoes`: as do passo 2, no formato `{ "data", "textoId", "original", "corrigido", "comentarios": ["..."] }`.
