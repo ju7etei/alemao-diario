@@ -19,3 +19,6 @@ content/noticias.json        notícias adaptadas para A1/A2
 content/licao-do-dia.json    foco extra do dia (opcional, preenchido pela rotina)
 meus-documentos/             seu material de estudo (PÚBLICO!)
 ```
+
+## Rotina diária
+Veja `ROTINA_DIARIA.md`. Antes de cada commit de conteúdo: `python3 ferramentas/validar.py`.

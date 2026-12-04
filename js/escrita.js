@@ -221,6 +221,7 @@ export function telaEscrever(view, params, C) {
   view.append(
     h('div', { class: 'eyebrow' }, 'Escrita com correção'),
     h('h1', {}, 'Escrever'),
+    painelRevisoes(C),
     h('div', { class: 'painel suave', style: 'margin:20px 0' },
       h('div', { class: 'eyebrow' }, 'Tema de hoje'),
       h('div', { class: 'de-medio' }, tema.de),
@@ -240,4 +241,17 @@ export function telaEscrever(view, params, C) {
       h('p', { class: 'pequeno sub' }, 'Para a rotina diária revisar seus textos e criar cards com seus erros: exporte, coloque o arquivo na pasta textos-enviados do projeto e envie ao GitHub (passo a passo na página Progresso). Lembre-se: essa pasta é pública.'),
       h('div', { class: 'lista-cards' }, historico)),
   );
+}
+
+// Revisão detalhada dos seus textos, preparada pela rotina diária (content/licao-do-dia.json → revisoes).
+function painelRevisoes(C) {
+  const revs = C.licaoDia?.revisoes || [];
+  if (!revs.length) return null;
+  return h('div', { class: 'secao', style: 'margin-top:20px' },
+    h('div', { class: 'eyebrow' }, `Revisão da rotina diária · ${dataCurta(C.licaoDia.data || hoje())}`),
+    revs.map(r => h('div', { class: 'painel' },
+      r.original ? h('div', { class: 'de', style: 'font-size:17px;color:var(--muted);text-decoration:line-through;text-decoration-thickness:1px' }, r.original) : null,
+      h('div', { class: 'linha-botoes', style: 'margin:8px 0;align-items:flex-start;flex-wrap:nowrap' },
+        h('div', { class: 'de-medio', style: 'flex:1' }, r.corrigido), botoesAudio(r.corrigido)),
+      (r.comentarios || []).length ? h('ul', { class: 'pequeno', style: 'margin:8px 0 0;padding-left:18px' }, r.comentarios.map(c => h('li', { style: 'margin-bottom:4px' }, c))) : null)));
 }
