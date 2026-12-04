@@ -5,7 +5,7 @@ O aluno é brasileiro, fala português e espanhol, está no **A1** e quer **conv
 A dificuldade dele é **juntar palavras e formar frases** e **entender o alemão falado**.
 
 O site é estático: **tudo o que você produz são arquivos JSON** na pasta `content/`. Nada de API paga, chave ou servidor.
-Cada execução leva de 10 a 20 minutos e termina com **um commit e um push** em `main`. O GitHub Pages publica sozinho.
+**Modo econômico:** seja objetivo. Leia só os arquivos necessários, abra no máximo 2 páginas de notícia, não reescreva arquivos que não mudaram. Cada execução termina com **um commit e um push** em `main`. O GitHub Pages publica sozinho.
 
 ---
 
@@ -53,7 +53,7 @@ Em `textos-enviados/`, leia cada `textos-*.json` que ainda não está em `proces
 Para cada texto que ainda não foi revisado (veja os `revisoes` antigos e `estado-rotina.json`):
 1. Escreva a **versão corrigida e natural** do texto, mantendo o que ele quis dizer.
 2. Escreva de 2 a 5 **comentários curtos em português**, explicando os erros mais importantes, incluindo os que o LanguageTool não pega: ordem das palavras, verbo na 2ª posição, caso, escolha de palavras.
-3. Coloque o resultado em `content/licao-do-dia.json → revisoes` (no máximo 3 por dia; prefira os textos mais recentes).
+3. Coloque o resultado em `content/licao-do-dia.json → revisoes` (no máximo 2 por dia; prefira os textos mais recentes).
 4. Transforme **os erros recorrentes** em cards novos em `content/cards/extras.json` (de 2 a 5 por dia): frases corretas e completas, parecidas com o que ele quis dizer. Exemplo: ele escreveu „Heute ich lerne Deutsch“, então crie o card „Heute lerne ich Deutsch.“ com um `uso` que explique a inversão.
 
 Depois, mova os arquivos lidos para `textos-enviados/processados/` (`git mv`).
@@ -62,7 +62,7 @@ Depois, mova os arquivos lidos para `textos-enviados/processados/` (`git mv`).
 Liste os arquivos (menos `LEIA-ME.md`) que não estão em `estado-rotina.json → documentosProcessados`.
 - Listas de vocabulário: crie **cards de frases inteiras** usando as palavras (com artigo e plural no `vocab`). Nunca crie cards de palavras soltas.
 - Textos: escolha de 3 a 6 frases úteis e crie cards e exercícios com elas.
-- Limite: no máximo 8 cards novos por dia vindos de documentos (o resto fica para os próximos dias; registre até onde foi).
+- Limite: no máximo 5 cards novos por dia vindos de documentos (o resto fica para os próximos dias; registre até onde foi).
 - Registre o arquivo (e a parte processada) em `documentosProcessados`.
 
 ### 4. Garantir que há unidades suficientes à frente
@@ -86,7 +86,7 @@ Plano das unidades:
 | u08 | Negação: nicht e kein | kein para substantivos sem artigo ou com ein; nicht para o resto; posição do nicht |
 | u09 | Diálogos do dia a dia | restaurante, mercado, transporte, pedir informação, médico; frases prontas para sobreviver |
 
-### 5. Notícias (2 por dia)
+### 5. Notícias (1 por dia, modo econômico)
 Fontes, nesta ordem de preferência:
 - https://www.nachrichtenleicht.de/ (notícias em linguagem simples)
 - https://www.dw.com/de/deutsch-lernen/s-2055 (DW para aprendizes: „Langsam gesprochene Nachrichten“ e „Top-Thema“)
@@ -112,7 +112,7 @@ Para cada notícia, acrescente **no começo** da lista `content/noticias.json �
 ```
 - Escreva com as suas palavras; nada de copiar parágrafos da fonte.
 - Os `ids` dos cards das notícias começam com `n-` e são únicos.
-- **Remova a notícia de exemplo** (`"exemplo": true`) quando houver pelo menos 2 notícias reais.
+- **Remova a notícia de exemplo** (`"exemplo": true`) assim que houver uma notícia real.
 - Mantenha no máximo **40 notícias**: apague as mais antigas. Os cards delas que o aluno já adicionou somem do baralho, então copie para `extras.json` os 3 cards de cada notícia removida, com o mesmo `id`.
 - Se não conseguir acessar as fontes, pule este passo e diga isso na mensagem do commit.
 
