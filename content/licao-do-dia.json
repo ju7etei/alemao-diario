@@ -1,7 +1,61 @@
 {
-  "data": null,
-  "foco": null,
-  "mensagem": null,
+  "data": "2026-12-04",
+  "foco": "inversao",
+  "mensagem": "Hoje o foco é a inversão: se a frase começa com Heute, Morgen ou Am Samstag, o verbo vem logo depois. Heute lerne ich Deutsch!",
+  "escrita": {
+    "de": "Mein Wochenende",
+    "pt": "Escreva 4 frases sobre o seu fim de semana, começando com Am Samstag, Am Sonntag, Dann…",
+    "dica": "Am Samstag schlafe ich lange. Dann…"
+  },
   "texto": null,
-  "exercicios": []
+  "exercicios": [
+    {
+      "id": "ld-2026-12-04-1",
+      "tipo": "ordenar",
+      "tema": "inversao",
+      "pt": "Hoje a UE proíbe esses apps.",
+      "de": "Heute verbietet die EU diese Apps.",
+      "aceitas": [
+        "Die EU verbietet heute diese Apps."
+      ]
+    },
+    {
+      "id": "ld-2026-12-04-2",
+      "tipo": "lacuna",
+      "tema": "verbo-2",
+      "pt": "Amanhã eu trabalho.",
+      "frase": "Morgen ___ ich.",
+      "resposta": "arbeite",
+      "opcoes": [
+        "arbeite",
+        "arbeitest",
+        "arbeitet"
+      ],
+      "explicacao": "Depois de „Morgen“ o verbo vem logo em seguida (posição 2), antes do „ich“."
+    },
+    {
+      "id": "ld-2026-12-04-3",
+      "tipo": "escolher",
+      "tema": "inversao",
+      "pergunta": "Qual frase está correta?",
+      "opcoes": [
+        "Heute ich lerne Deutsch.",
+        "Heute lerne ich Deutsch."
+      ],
+      "resposta": "Heute lerne ich Deutsch."
+    },
+    {
+      "id": "ld-2026-12-04-4",
+      "tipo": "traduzir",
+      "tema": "inversao",
+      "pt": "No sábado eu durmo muito.",
+      "de": "Am Samstag schlafe ich lange.",
+      "aceitas": [
+        "Am Samstag schlafe ich viel.",
+        "Ich schlafe am Samstag lange.",
+        "Ich schlafe am Samstag viel."
+      ]
+    }
+  ],
+  "revisoes": []
 }

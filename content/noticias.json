@@ -1,39 +1,166 @@
 {
   "noticias": [
     {
-      "id": "exemplo-eu",
+      "id": "2026-12-04-nudifier",
       "data": "2026-12-04",
-      "exemplo": true,
-      "titulo": "Die Europäische Union",
-      "titulo_pt": "A União Europeia",
-      "nivel": "A1",
+      "titulo": "Die EU verbietet Nackt-Apps",
+      "titulo_pt": "A UE proíbe apps de nudez falsa",
+      "nivel": "A2",
       "tema": "Política",
       "paragrafos": [
-        { "de": "Die Europäische Union heißt kurz EU.", "pt": "A União Europeia se chama, abreviando, UE." },
-        { "de": "In der EU sind 27 Länder. Deutschland ist ein Land in der EU. Spanien und Portugal sind auch in der EU.", "pt": "Na UE há 27 países. A Alemanha é um país da UE. Espanha e Portugal também estão na UE." },
-        { "de": "Die EU hat ein Parlament. Das Parlament ist in Straßburg und in Brüssel.", "pt": "A UE tem um parlamento. O parlamento fica em Estrasburgo e em Bruxelas." },
-        { "de": "Viele Länder in der EU haben eine gemeinsame Währung: den Euro.", "pt": "Muitos países da UE têm uma moeda comum: o euro." },
-        { "de": "Die Menschen in der EU können in anderen EU-Ländern wohnen und arbeiten.", "pt": "As pessoas da UE podem morar e trabalhar em outros países da UE." }
+        {
+          "de": "Die EU hat eine neue Regel. Sie verbietet „Nudifier“-Apps.",
+          "pt": "A UE tem uma nova regra. Ela proíbe apps “nudifier”."
+        },
+        {
+          "de": "Diese Apps machen mit KI falsche Nackt-Bilder von Menschen.",
+          "pt": "Esses apps fazem, com IA, imagens de nudez falsas de pessoas."
+        },
+        {
+          "de": "Meistens sind Frauen betroffen. Sie wissen oft nichts davon.",
+          "pt": "Na maioria das vezes, mulheres são afetadas. Elas muitas vezes nem sabem."
+        },
+        {
+          "de": "Die Bilder sind dann im Internet. Das ist schlimm für die Frauen.",
+          "pt": "As imagens aparecem na internet. Isso é terrível para as mulheres."
+        },
+        {
+          "de": "Firmen müssen jetzt aufpassen. Ihre KI darf solche Bilder nicht machen.",
+          "pt": "As empresas agora precisam tomar cuidado. A IA delas não pode fazer essas imagens."
+        },
+        {
+          "de": "Wenn sie sich nicht daran halten, müssen sie hohe Strafen zahlen.",
+          "pt": "Se não cumprirem, terão que pagar multas altas."
+        }
       ],
       "glossario": [
-        { "de": "Land", "art": "das", "pl": "die Länder", "pt": "o país" },
-        { "de": "Parlament", "art": "das", "pt": "o parlamento" },
-        { "de": "Währung", "art": "die", "pt": "a moeda (dinheiro de um país)" },
-        { "de": "gemeinsam", "art": null, "pt": "comum, em conjunto" },
-        { "de": "Mensch", "art": "der", "pl": "die Menschen", "pt": "o ser humano, a pessoa" },
-        { "de": "können", "art": null, "pt": "poder (verbo modal)" }
+        {
+          "de": "Regel",
+          "art": "die",
+          "pl": "die Regeln",
+          "pt": "a regra"
+        },
+        {
+          "de": "Bild",
+          "art": "das",
+          "pl": "die Bilder",
+          "pt": "a imagem"
+        },
+        {
+          "de": "Firma",
+          "art": "die",
+          "pl": "die Firmen",
+          "pt": "a empresa"
+        },
+        {
+          "de": "Strafe",
+          "art": "die",
+          "pl": "die Strafen",
+          "pt": "a multa, a punição"
+        },
+        {
+          "de": "Internet",
+          "art": "das",
+          "pt": "a internet"
+        },
+        {
+          "de": "verbieten",
+          "art": null,
+          "pt": "proibir"
+        },
+        {
+          "de": "aufpassen",
+          "art": null,
+          "pt": "prestar atenção, tomar cuidado"
+        },
+        {
+          "de": "schlimm",
+          "art": null,
+          "pt": "terrível, grave"
+        },
+        {
+          "de": "falsch",
+          "art": null,
+          "pt": "falso, errado"
+        }
       ],
       "perguntas": [
-        { "pergunta": "Quantos países há na UE?", "opcoes": ["27", "12", "30"], "resposta": 0 },
-        { "pergunta": "Onde fica o parlamento da UE?", "opcoes": ["Em Estrasburgo e Bruxelas", "Em Berlim", "Em Paris"], "resposta": 0 },
-        { "pergunta": "Qual é a moeda comum?", "opcoes": ["O euro", "O marco", "O dólar"], "resposta": 0 }
+        {
+          "pergunta": "O que a UE proíbe?",
+          "opcoes": [
+            "Apps que criam imagens de nudez falsas",
+            "Todos os apps de fotos",
+            "Redes sociais"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "Quem é afetado na maioria das vezes?",
+          "opcoes": [
+            "Mulheres",
+            "Empresas",
+            "Políticos"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "O que acontece com empresas que não cumprem a regra?",
+          "opcoes": [
+            "Pagam multas altas",
+            "Nada",
+            "Fecham na hora"
+          ],
+          "resposta": 0
+        }
       ],
       "cards": [
-        { "id": "n-exemplo-eu-1", "de": "Deutschland ist ein Land in der EU.", "pt": "A Alemanha é um país da UE.", "uso": "das Land → ein Land.", "vocab": [{ "de": "Land", "art": "das", "pt": "o país", "pl": "die Länder" }] },
-        { "id": "n-exemplo-eu-2", "de": "Der Euro ist eine gemeinsame Währung.", "pt": "O euro é uma moeda comum.", "uso": "die Währung → eine Währung.", "vocab": [{ "de": "Währung", "art": "die", "pt": "a moeda" }] },
-        { "id": "n-exemplo-eu-3", "de": "Die Menschen können hier wohnen und arbeiten.", "pt": "As pessoas podem morar e trabalhar aqui.", "uso": "Verbo modal (können) na posição 2 e o outro verbo no fim, no infinitivo.", "vocab": [{ "de": "Mensch", "art": "der", "pt": "a pessoa", "pl": "die Menschen" }] }
+        {
+          "id": "n-2026-12-04-nudifier-1",
+          "de": "Die EU verbietet diese Apps.",
+          "pt": "A UE proíbe esses apps.",
+          "uso": "verbieten → sie/er verbietet (3ª pessoa: -t). Aqui „die EU“ é o sujeito.",
+          "vocab": [
+            {
+              "de": "App",
+              "art": "die",
+              "pt": "o app",
+              "pl": "die Apps"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-04-nudifier-2",
+          "de": "Die Firmen müssen aufpassen.",
+          "pt": "As empresas precisam tomar cuidado.",
+          "uso": "müssen + infinitivo no fim da frase.",
+          "vocab": [
+            {
+              "de": "Firma",
+              "art": "die",
+              "pt": "a empresa",
+              "pl": "die Firmen"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-04-nudifier-3",
+          "de": "Das ist schlimm für die Frauen.",
+          "pt": "Isso é terrível para as mulheres.",
+          "uso": "für + acusativo; „die Frauen“ não muda no plural.",
+          "vocab": [
+            {
+              "de": "Frau",
+              "art": "die",
+              "pt": "a mulher",
+              "pl": "die Frauen"
+            }
+          ]
+        }
       ],
-      "fonte": { "nome": "Texto de exemplo (as notícias reais chegam com a rotina diária)", "url": "https://www.nachrichtenleicht.de/" }
+      "fonte": {
+        "nome": "nachrichtenleicht.de",
+        "url": "https://www.nachrichtenleicht.de/nudifier-app-verbot-100.html"
+      }
     }
   ]
 }

@@ -1,6 +1,11 @@
 {
-  "ultimaExecucao": null,
-  "ultimaUnidadeCriada": { "id": "u03", "data": "2026-12-04" },
+  "ultimaExecucao": "2026-12-04",
+  "ultimaUnidadeCriada": {
+    "id": "u03",
+    "data": "2026-12-04"
+  },
   "documentosProcessados": [],
-  "noticiasUsadas": []
+  "noticiasUsadas": [
+    "https://www.nachrichtenleicht.de/nudifier-app-verbot-100.html"
+  ]
 }
