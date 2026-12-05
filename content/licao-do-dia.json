@@ -1,60 +1,57 @@
 {
-  "data": "2026-12-04",
-  "foco": "inversao",
-  "mensagem": "Hoje o foco é a inversão: se a frase começa com Heute, Morgen ou Am Samstag, o verbo vem logo depois. Heute lerne ich Deutsch!",
+  "data": "2026-12-05",
+  "foco": "verbo-2",
+  "mensagem": "Hoje o foco é o verbo na 2ª posição: não importa com o que a frase começa, o verbo fica logo na segunda casa. Morgen kaufe ich Brot!",
   "escrita": {
-    "de": "Mein Wochenende",
-    "pt": "Escreva 4 frases sobre o seu fim de semana, começando com Am Samstag, Am Sonntag, Dann…",
-    "dica": "Am Samstag schlafe ich lange. Dann…"
+    "de": "Mein Morgen",
+    "pt": "Escreva 4 frases sobre a sua manhã, começando com Zuerst, Dann, Danach…",
+    "dica": "Zuerst trinke ich Kaffee. Dann…"
   },
   "texto": null,
   "exercicios": [
     {
-      "id": "ld-2026-12-04-1",
+      "id": "ld-2026-12-05-1",
       "tipo": "ordenar",
-      "tema": "inversao",
-      "pt": "Hoje a UE proíbe esses apps.",
-      "de": "Heute verbietet die EU diese Apps.",
+      "tema": "verbo-2",
+      "pt": "Depois eu como pão.",
+      "de": "Dann esse ich Brot.",
       "aceitas": [
-        "Die EU verbietet heute diese Apps."
+        "Danach esse ich Brot."
       ]
     },
     {
-      "id": "ld-2026-12-04-2",
+      "id": "ld-2026-12-05-2",
       "tipo": "lacuna",
       "tema": "verbo-2",
-      "pt": "Amanhã eu trabalho.",
-      "frase": "Morgen ___ ich.",
-      "resposta": "arbeite",
+      "pt": "Hoje nós aprendemos alemão.",
+      "frase": "Heute ___ wir Deutsch.",
+      "resposta": "lernen",
       "opcoes": [
-        "arbeite",
-        "arbeitest",
-        "arbeitet"
+        "lernen",
+        "lernt",
+        "lerne"
       ],
-      "explicacao": "Depois de „Morgen“ o verbo vem logo em seguida (posição 2), antes do „ich“."
+      "explicacao": "Com „wir“ o verbo termina em -en e fica logo depois de „Heute“."
     },
     {
-      "id": "ld-2026-12-04-3",
+      "id": "ld-2026-12-05-3",
       "tipo": "escolher",
-      "tema": "inversao",
+      "tema": "verbo-2",
       "pergunta": "Qual frase está correta?",
       "opcoes": [
-        "Heute ich lerne Deutsch.",
-        "Heute lerne ich Deutsch."
+        "Zuerst ich trinke Kaffee.",
+        "Zuerst trinke ich Kaffee."
       ],
-      "resposta": "Heute lerne ich Deutsch."
+      "resposta": "Zuerst trinke ich Kaffee."
     },
     {
-      "id": "ld-2026-12-04-4",
-      "tipo": "traduzir",
+      "id": "ld-2026-12-05-4",
+      "tipo": "transformar",
       "tema": "inversao",
-      "pt": "No sábado eu durmo muito.",
-      "de": "Am Samstag schlafe ich lange.",
-      "aceitas": [
-        "Am Samstag schlafe ich viel.",
-        "Ich schlafe am Samstag lange.",
-        "Ich schlafe am Samstag viel."
-      ]
+      "de": "Ich arbeite heute.",
+      "instrucao": "Comece a frase com „Heute“",
+      "resposta": "Heute arbeite ich.",
+      "aceitas": []
     }
   ],
   "revisoes": []

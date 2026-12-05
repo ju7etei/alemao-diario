@@ -1,6 +1,161 @@
 {
   "noticias": [
     {
+      "id": "2026-12-05-gaza-unwetter",
+      "data": "2026-12-05",
+      "titulo": "Unwetter machen die Not in Gaza schlimmer",
+      "titulo_pt": "Tempestades pioram a crise em Gaza",
+      "nivel": "A2",
+      "tema": "Geopolítica",
+      "paragrafos": [
+        {
+          "de": "Im Gaza-Streifen gibt es starken Regen. Es gibt Überschwemmungen.",
+          "pt": "Na Faixa de Gaza há chuva forte. Há inundações."
+        },
+        {
+          "de": "Viele Menschen haben kein Zuhause mehr. Sie brauchen Hilfe.",
+          "pt": "Muitas pessoas não têm mais casa. Elas precisam de ajuda."
+        },
+        {
+          "de": "Hilfs-Organisationen pumpen das Wasser ab. Sie benutzen auch Sand-Säcke.",
+          "pt": "Organizações de ajuda bombeiam a água. Elas também usam sacos de areia."
+        },
+        {
+          "de": "Aber es gibt nicht genug Maschinen und Material.",
+          "pt": "Mas não há máquinas e material suficientes."
+        },
+        {
+          "de": "Die UNO sagt: Israel soll mehr Hilfe in den Gaza-Streifen lassen.",
+          "pt": "A ONU diz: Israel deve deixar entrar mais ajuda em Gaza."
+        },
+        {
+          "de": "Viele Familien brauchen dringend Kleidung und Medikamente.",
+          "pt": "Muitas famílias precisam urgentemente de roupas e remédios."
+        }
+      ],
+      "glossario": [
+        {
+          "de": "Regen",
+          "art": "der",
+          "pt": "a chuva"
+        },
+        {
+          "de": "Überschwemmung",
+          "art": "die",
+          "pt": "a inundação",
+          "pl": "die Überschwemmungen"
+        },
+        {
+          "de": "Hilfe",
+          "art": "die",
+          "pt": "a ajuda"
+        },
+        {
+          "de": "Organisation",
+          "art": "die",
+          "pt": "a organização",
+          "pl": "die Organisationen"
+        },
+        {
+          "de": "Kleidung",
+          "art": "die",
+          "pt": "a roupa"
+        },
+        {
+          "de": "Medikament",
+          "art": "das",
+          "pt": "o remédio",
+          "pl": "die Medikamente"
+        },
+        {
+          "de": "Familie",
+          "art": "die",
+          "pt": "a família",
+          "pl": "die Familien"
+        },
+        {
+          "de": "brauchen",
+          "art": null,
+          "pt": "precisar"
+        },
+        {
+          "de": "dringend",
+          "art": null,
+          "pt": "urgentemente"
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "O que aconteceu em Gaza?",
+          "opcoes": [
+            "Chuva forte e inundações",
+            "Uma eleição",
+            "Uma festa"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "O que as organizações de ajuda fazem?",
+          "opcoes": [
+            "Bombeiam a água",
+            "Fecham as ruas",
+            "Constroem estádios"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "O que a ONU pede a Israel?",
+          "opcoes": [
+            "Deixar entrar mais ajuda",
+            "Fechar a fronteira",
+            "Enviar soldados"
+          ],
+          "resposta": 0
+        }
+      ],
+      "cards": [
+        {
+          "id": "n-2026-12-05-gaza-1",
+          "de": "Die Familien brauchen Hilfe.",
+          "pt": "As famílias precisam de ajuda.",
+          "uso": "brauchen = precisar. Plural: sie brauchen.",
+          "vocab": [
+            {
+              "de": "Familie",
+              "art": "die",
+              "pt": "a família",
+              "pl": "die Familien"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-05-gaza-2",
+          "de": "Es gibt nicht genug Medikamente.",
+          "pt": "Não há remédios suficientes.",
+          "uso": "es gibt = há/existe. nicht genug = não o bastante.",
+          "vocab": [
+            {
+              "de": "Medikament",
+              "art": "das",
+              "pt": "o remédio",
+              "pl": "die Medikamente"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-05-gaza-3",
+          "de": "Heute regnet es stark.",
+          "pt": "Hoje chove forte.",
+          "uso": "Começou com „Heute“, então o verbo vem logo depois (posição 2).",
+          "vocab": []
+        }
+      ],
+      "fonte": {
+        "nome": "nachrichtenleicht.de",
+        "url": "https://www.nachrichtenleicht.de/unwetter-machen-die-not-im-gaza-streifen-schlimmer-100.html"
+      }
+    },
+    {
       "id": "2026-12-04-nudifier",
       "data": "2026-12-04",
       "titulo": "Die EU verbietet Nackt-Apps",
