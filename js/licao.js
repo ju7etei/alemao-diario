@@ -1,6 +1,7 @@
 // Lição do dia: revisão → gramática → frases novas → exercícios → texto → ouvir e repetir.
-import { h, icone, teclas, embaralhar, toast, limpar } from './ui.js';
-import { botoesAudio, falar, parar, temMicrofone, ouvirFala, compararFala } from './audio.js';
+import { h, icone, teclas, embaralhar, toast, limpar, aoSair } from './ui.js';
+import { botoesAudio, falar, parar, temMicrofone, ouvirFala, compararFala, pararMicrofone } from './audio.js';
+const recAtivoNaTela = () => !!document.querySelector('.mic.gravando');
 import { sessaoCards } from './cards.js';
 import { sessaoExercicios, selecionarExercicios, ordenarDeCard, podeOrdenar } from './exercicios.js';
 import * as P from './progresso.js';
@@ -163,7 +164,8 @@ export function telaRepetir(alvo, cards, onFim, { esconder = false } = {}) {
     if (esconder) texto.onclick = () => texto.classList.remove('oculto-blur');
     const resultado = h('div', { class: 'transcricao', 'aria-live': 'polite' });
     const seguir = h('button', { class: 'btn primario', type: 'button' }, i + 1 < cards.length ? 'Próxima' : 'Concluir', icone('seta', 18));
-    seguir.onclick = () => { i++; proximo(); };
+    let acertou = false;
+    seguir.onclick = () => { pararMicrofone(); i++; proximo(); };
     const conteudo = [
       h('div', { class: 'eyebrow' }, `Ouvir e repetir · ${i + 1} de ${cards.length}`),
       h('div', { class: 'repetir-centro' },
@@ -173,29 +175,44 @@ export function telaRepetir(alvo, cards, onFim, { esconder = false } = {}) {
     ];
     if (temMicrofone()) {
       const mic = h('button', { class: 'mic', type: 'button', 'aria-label': 'Gravar' }, icone('mic', 28));
+      const dica = h('div', { class: 'pequeno sub' }, 'Toque e fale');
       mic.onclick = async () => {
-        if (mic.classList.contains('gravando')) return;
-        parar(); mic.classList.add('gravando'); resultado.textContent = 'Ouvindo…';
+        // Tocar de novo enquanto grava = terminei de falar.
+        if (mic.classList.contains('gravando')) { pararMicrofone(true); return; }
+        parar(); mic.classList.add('gravando'); dica.textContent = 'Fale agora… (toque para terminar)';
+        resultado.replaceChildren(h('span', { class: 'falta' }, 'Ouvindo…'));
         try {
-          const alts = await ouvirFala();
-          const r = compararFala(c.de, alts);
-          resultado.replaceChildren(...r.palavras.flatMap((p, k) => [h('span', { class: p.ok ? 'ok' : 'falta' }, p.p), k < r.palavras.length - 1 ? ' ' : '']));
-          const msg = r.nota >= 0.85 ? 'Ausgezeichnet! Excelente.' : r.nota >= 0.5 ? 'Quase! As palavras sublinhadas saíram claras.' : 'Tente de novo, mais devagar.';
-          resultado.append(h('div', { class: 'pequeno sub', style: 'margin-top:8px;font-family:var(--sans)' }, msg));
-          if (r.nota >= 0.85) bons++;
+          const alts = await ouvirFala({ aoParcial: (t) => resultado.replaceChildren(h('span', {}, t)) });
+          if (!alts.length) {
+            resultado.replaceChildren(h('div', { class: 'pequeno sub', style: 'font-family:var(--sans)' }, 'Não ouvi nada. Toque no microfone e fale logo em seguida, perto do aparelho.'));
+          } else {
+            const r = compararFala(c.de, alts);
+            resultado.replaceChildren(
+              h('div', {}, ...r.palavras.flatMap((p, k) => [h('span', { class: p.ok ? 'ok' : 'falta' }, p.p), k < r.palavras.length - 1 ? ' ' : ''])),
+              h('div', { class: 'pequeno sub', style: 'margin-top:6px;font-family:var(--sans)' }, `Entendi: “${r.dito}”`));
+            const msg = r.nota >= 0.85 ? 'Ausgezeichnet! Excelente.' : r.nota >= 0.5 ? 'Quase! As palavras sublinhadas saíram claras; as cinzas, não.' : 'Tente de novo, mais devagar. Ouça primeiro no modo lento.';
+            resultado.append(h('div', { style: 'margin-top:8px;font-family:var(--sans);font-weight:600' }, `${Math.round(r.nota * 100)}% · ${msg}`));
+            if (r.nota >= 0.85 && !acertou) { bons++; acertou = true; }
+          }
         } catch (e) {
-          resultado.textContent = e.message === 'not-allowed' ? 'Permita o uso do microfone no navegador.' : 'Não consegui ouvir. Tente de novo.';
+          const m = e.message;
+          resultado.textContent = m === 'not-allowed' ? 'O microfone está bloqueado. Permita o uso do microfone para este site nas configurações do navegador.'
+            : m === 'service-not-allowed' ? 'O reconhecimento de voz está desligado. Mac: Ajustes do Sistema → Teclado → Ditado (ative). iPhone: Ajustes → Geral → Teclado → Ativar Ditado.'
+            : m === 'network' ? 'O reconhecimento de voz precisa de internet. Verifique a conexão.'
+            : m === 'audio-capture' ? 'Não encontrei um microfone neste aparelho.'
+            : 'Não consegui ouvir. Tente de novo.';
         }
-        mic.classList.remove('gravando');
+        mic.classList.remove('gravando'); dica.textContent = 'Toque e fale';
       };
-      conteudo.push(h('div', { style: 'text-align:center' }, mic, h('div', { class: 'pequeno sub' }, 'Toque e fale')), h('div', { style: 'text-align:center;margin-top:12px' }, resultado));
+      conteudo.push(h('div', { style: 'text-align:center' }, mic, dica), h('div', { style: 'text-align:center;margin-top:12px' }, resultado));
     } else {
       conteudo.push(h('p', { class: 'pequeno sub', style: 'text-align:center;margin-top:20px' }, 'Seu navegador não reconhece voz: repita em voz alta e compare com o áudio.'));
     }
     conteudo.push(h('div', { class: 'linha-botoes direita', style: 'margin-top:28px' }, seguir));
     alvo.replaceChildren(...conteudo);
-    setTimeout(() => falar(c.de), 400);
+    setTimeout(() => { if (!recAtivoNaTela()) falar(c.de); }, 400);
   };
+  aoSair(() => pararMicrofone());
   proximo();
 }
 

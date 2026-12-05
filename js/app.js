@@ -1,7 +1,7 @@
 // Alemão Diário — navegação e telas principais.
 import { h, icone, limpar, teclas, barra, etiquetaGenero, legendaGeneros, embaralhar, toast } from './ui.js';
 import { carregarConteudo } from './conteudo.js';
-import { botoesAudio, parar, temVozAlema } from './audio.js';
+import { botoesAudio, parar, temVozAlema, pararMicrofone } from './audio.js';
 import * as P from './progresso.js';
 import * as srs from './srs.js';
 import { hoje, somarDias, dataCurta, paraData } from './datas.js';
@@ -47,7 +47,7 @@ const ROTAS = {
 };
 
 async function render() {
-  limpar(); parar();
+  limpar(); parar(); pararMicrofone();
   const [rota = '', ...params] = location.hash.replace(/^#\/?/, '').split('/');
   const fn = ROTAS[rota] || telaInicio;
   desenharNav(rota);
