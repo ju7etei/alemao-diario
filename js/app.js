@@ -10,6 +10,7 @@ import { sessaoExercicios, selecionarExercicios, ditadoDeCard, ordenarDeCard, po
 import { telaLicao, unidadeAtual, progressoUnidade, montarPlano, telaTexto, telaRepetir, telaGramatica } from './licao.js';
 import { telaEscrever, CATEGORIAS } from './escrita.js';
 import { exportarProgresso, exportarTextos, importarProgresso } from './sincronizar.js';
+import { telaVoz } from './voz.js';
 
 let C = null;
 
@@ -28,7 +29,7 @@ function desenharNav(rotaAtual) {
   const vencidos = C ? P.contagemCards(C.porId).vencidos : 0;
   nav.replaceChildren(
     h('a', { class: 'marca', href: '#/' }, h('span', { class: 'logo-mark' }, 'ä'), 'Alemão Diário'),
-    ...NAV.map(n => h('a', { class: 'item' + (rotaAtual === n.rota || (n.rota === 'noticias' && rotaAtual === 'noticia') ? ' ativo' : ''), href: '#/' + n.rota, 'aria-label': n.nome },
+    ...NAV.map(n => h('a', { class: 'item' + (rotaAtual === n.rota || (n.rota === 'noticias' && rotaAtual === 'noticia') || (n.rota === 'progresso' && rotaAtual === 'voz') ? ' ativo' : ''), href: '#/' + n.rota, 'aria-label': n.nome },
       icone(n.ic, 21), h('span', {}, n.nome),
       n.rota === 'cards' && vencidos ? h('span', { class: 'badge-n' }, vencidos > 99 ? '99+' : vencidos) : null)),
     h('div', { class: 'rodape-nav' }, `${P.sequencia()} ${P.sequencia() === 1 ? 'dia seguido' : 'dias seguidos'}`),
@@ -44,6 +45,7 @@ const ROTAS = {
   noticias: telaNoticias,
   noticia: telaNoticia,
   progresso: telaProgresso,
+  voz: telaVoz,
 };
 
 async function render() {
@@ -150,7 +152,7 @@ function telaInicio(view) {
           h('span', { class: 'pct' }, x.disponivel ? Math.round(pct * 100) + '%' : ''));
       }))),
 
-    !temVozAlema() ? h('p', { class: 'pequeno sub secao' }, 'Dica: se o áudio não estiver em alemão, instale uma voz alemã em Ajustes do Sistema → Acessibilidade → Conteúdo Falado → Voz do Sistema → Gerenciar Vozes → Deutsch. No iPhone: Ajustes → Acessibilidade → Conteúdo Falado → Vozes.') : null,
+    h('p', { class: 'pequeno sub secao' }, !temVozAlema() ? 'O áudio não está em alemão? ' : 'Voz robótica? ', h('a', { href: '#/voz' }, 'Troque a voz do site'), ' (grátis).'),
   );
 }
 
@@ -413,6 +415,10 @@ function telaProgresso(view) {
     errosEscrita.length ? h('div', { class: 'secao' }, h('h2', {}, 'Erros mais frequentes na escrita'),
       h('div', { class: 'painel', style: 'padding:6px 22px' }, errosEscrita.map(([c, n]) =>
         h('div', { class: 'erro-linha' }, h('span', {}, CATEGORIAS[c]?.nome || c), barra(100 * n / errosEscrita[0][1]), h('span', {}, n))))) : null,
+
+    h('div', { class: 'secao' }, h('h2', {}, 'Voz do site'),
+      h('div', { class: 'painel' }, h('p', { style: 'margin-top:0' }, 'Escolha uma voz alemã mais natural e o ritmo da fala.'),
+        h('a', { class: 'btn peq', href: '#/voz' }, icone('som', 16), 'Escolher voz'))),
 
     secaoSincronizar(),
   );

@@ -423,3 +423,15 @@ details.original summary { cursor: pointer; }
 .toast { white-space: normal; text-align: center; max-width: calc(100vw - 32px); width: max-content; border-radius: 18px; }
 .grade.g3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } .stat .rotulo { overflow-wrap: anywhere; }
 .mapa { max-width: 100%; } .painel { min-width: 0; overflow-wrap: break-word; } .main { overflow-x: hidden; }
+
+/* Voz do site */
+.lista-vozes { display: flex; flex-direction: column; gap: 8px; }
+.voz-linha { display: grid; grid-template-columns: 18px 1fr auto auto; align-items: center; gap: 12px; width: 100%; text-align: left; font: inherit; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 10px 12px 10px 16px; cursor: pointer; transition: border-color .2s, transform .15s; }
+.voz-linha:hover { border-color: var(--muted); }
+.voz-linha:active { transform: scale(.995); }
+.voz-linha.ativa { border-color: var(--fg); box-shadow: 0 0 0 1px var(--fg); }
+.voz-marca { color: var(--muted); font-size: 13px; }
+.voz-linha.ativa .voz-marca { color: var(--fg); }
+.voz-nome { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.passos { margin: 0 0 10px; padding-left: 20px; line-height: 1.6; }
+.painel.aviso { margin-top: 18px; background: var(--soft); }

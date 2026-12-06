@@ -3,28 +3,68 @@ import { h, icone } from './ui.js';
 
 const synth = window.speechSynthesis;
 let vozAlema = null;
-export const VEL_NORMAL = 0.92;
-export const VEL_LENTA = 0.62;
+const CHAVE_VOZ = 'alemao-voz';
+
+// Preferências guardadas só neste aparelho: voz escolhida e ritmo.
+let pref = { uri: null, ritmo: 1 };
+try { pref = { ...pref, ...JSON.parse(localStorage.getItem(CHAVE_VOZ) || '{}') }; } catch {}
+const salvarPref = () => { try { localStorage.setItem(CHAVE_VOZ, JSON.stringify(pref)); } catch {} };
+
+export const RITMOS = [
+  { valor: 0.85, nome: 'Calmo' },
+  { valor: 1, nome: 'Natural' },
+  { valor: 1.1, nome: 'Rápido' },
+];
+const velNormal = () => 0.95 * pref.ritmo;
+const velLenta = () => 0.72 * pref.ritmo;
+
+// Classifica a voz pela qualidade do som (quanto maior, mais natural).
+function qualidade(v) {
+  const id = `${v.name} ${v.voiceURI}`;
+  if (/natural|neural|online/i.test(id)) return { pontos: 30, rotulo: 'Natural' };   // Edge (Microsoft)
+  if (/premium/i.test(id)) return { pontos: 28, rotulo: 'Premium' };                  // Apple baixada
+  if (/siri/i.test(id)) return { pontos: 26, rotulo: 'Siri' };
+  if (/enhanced|erweitert|melhorad|verbessert/i.test(id)) return { pontos: 22, rotulo: 'Melhorada' };
+  if (/google/i.test(id)) return { pontos: 18, rotulo: 'Boa' };
+  if (/eddy|flo|grandma|grandpa|oma|opa|reed|rocko|sandy|shelley|eloquence/i.test(id)) return { pontos: 0, rotulo: 'Robótica' };
+  return { pontos: 8, rotulo: 'Básica' };
+}
+
+function vozesAlemas() {
+  if (!synth) return [];
+  return synth.getVoices().filter(v => /^de(-|_|$)/i.test(v.lang));
+}
+
+export function listarVozes() {
+  return vozesAlemas()
+    .map(v => {
+      const q = qualidade(v);
+      let pontos = q.pontos;
+      if (/de[-_]DE/i.test(v.lang)) pontos += 2;
+      if (/anna|petra|helena|katja|amala|conrad|killian|florian|seraphina|markus|yannick/i.test(v.name)) pontos += 1;
+      return { voz: v, uri: v.voiceURI, nome: v.name.replace(/\s*[(-].*$/, '').replace(/^Microsoft\s*/i, '').replace(/\s+Online$/i, '').trim() || v.name, regiao: v.lang, rotulo: q.rotulo, pontos };
+    })
+    .sort((a, b) => b.pontos - a.pontos || a.nome.localeCompare(b.nome));
+}
 
 function escolherVoz() {
-  if (!synth) return;
-  const vozes = synth.getVoices().filter(v => /^de(-|_|$)/i.test(v.lang));
-  if (!vozes.length) return;
-  // Prefere vozes de melhor qualidade quando existem.
-  const pontos = (v) => {
-    let p = 0;
-    if (/de[-_]DE/i.test(v.lang)) p += 5;
-    if (/premium|enhanced|erweitert|natural|neural/i.test(v.name)) p += 10;
-    if (/google/i.test(v.name)) p += 4;
-    if (/anna|petra|helena|katja|marlene|vicki|markus|yannick/i.test(v.name)) p += 3;
-    if (v.localService) p += 1;
-    return p;
-  };
-  vozAlema = vozes.sort((a, b) => pontos(b) - pontos(a))[0];
+  const lista = listarVozes();
+  if (!lista.length) return;
+  vozAlema = (pref.uri && lista.find(x => x.uri === pref.uri)?.voz) || lista[0].voz;
 }
+
+export function definirVoz(uri) { pref.uri = uri || null; salvarPref(); escolherVoz(); }
+export function definirRitmo(valor) { pref.ritmo = valor; salvarPref(); }
+export const ritmoAtual = () => pref.ritmo;
+export const vozAtual = () => vozAlema?.voiceURI || null;
+export const vozEscolhida = () => pref.uri;
+// Avisa quando a lista de vozes do navegador muda (ela carrega aos poucos).
+const ouvintesVozes = new Set();
+export function aoMudarVozes(fn) { ouvintesVozes.add(fn); return () => ouvintesVozes.delete(fn); }
+
 if (synth) {
   escolherVoz();
-  synth.addEventListener?.('voiceschanged', escolherVoz);
+  synth.addEventListener?.('voiceschanged', () => { escolherVoz(); ouvintesVozes.forEach(fn => fn()); });
   // iPhone/Safari só liberam a voz depois do primeiro toque na página: "acorda" a voz nesse toque.
   const destravar = () => { try { const u = new SpeechSynthesisUtterance(' '); u.volume = 0; synth.speak(u); } catch {} };
   document.addEventListener('pointerdown', destravar, { once: true, capture: true });
@@ -42,7 +82,7 @@ export function parar() {
 const falando = new Set(); // evita que o navegador descarte a fala no meio (bug do Chrome)
 let pedido = 0;
 
-export function falar(texto, { lento = false, botao = null } = {}) {
+export function falar(texto, { lento = false, botao = null, voz = null } = {}) {
   return new Promise((resolve) => {
     if (!synth || !texto) return resolve();
     pararMicrofone(); // com o microfone aberto, o iPhone/Mac costuma silenciar a voz
@@ -50,10 +90,11 @@ export function falar(texto, { lento = false, botao = null } = {}) {
     parar();
     const meu = ++pedido;
     const u = new SpeechSynthesisUtterance(texto.replace(/[–—]/g, ','));
-    u.lang = 'de-DE';
     if (!vozAlema) escolherVoz();
-    if (vozAlema) u.voice = vozAlema;
-    u.rate = lento ? VEL_LENTA : VEL_NORMAL;
+    const v = voz || vozAlema;
+    u.lang = v?.lang || 'de-DE';
+    if (v) u.voice = v;
+    u.rate = lento ? velLenta() : velNormal();
     if (botao) { botao.classList.add('tocando'); botaoAtivo = botao; }
     let feito = false;
     const fim = () => {
@@ -65,7 +106,7 @@ export function falar(texto, { lento = false, botao = null } = {}) {
     };
     u.onend = fim; u.onerror = fim;
     // Se o navegador nunca avisar o fim, libera depois do tempo esperado.
-    const vigia = setTimeout(fim, 2500 + texto.length * (lento ? 140 : 90));
+    const vigia = setTimeout(fim, 2500 + texto.length * (lento ? 140 : 90) / pref.ritmo);
     falando.add(u);
     const tocar = () => { if (meu !== pedido) return fim(); try { synth.resume(); } catch {} synth.speak(u); };
     // Falar logo depois de cancelar faz o Safari/Chrome engolir a frase: espera um instante.
