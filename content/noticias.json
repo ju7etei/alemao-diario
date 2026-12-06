@@ -1,6 +1,179 @@
 {
   "noticias": [
     {
+      "id": "2026-12-06-gambia-wahl",
+      "data": "2026-12-06",
+      "titulo": "In Gambia wählen die Menschen mit Murmeln",
+      "titulo_pt": "Em Gâmbia as pessoas votam com bolinhas de vidro",
+      "nivel": "A1",
+      "tema": "Geopolítica",
+      "paragrafos": [
+        {
+          "de": "Gambia ist ein kleines Land in Westafrika. Dort leben etwa zwei Millionen Menschen.",
+          "pt": "A Gâmbia é um país pequeno na África Ocidental. Lá vivem cerca de dois milhões de pessoas."
+        },
+        {
+          "de": "Am Wochenende wählen die Menschen einen Präsidenten. Es gibt sieben Kandidaten.",
+          "pt": "No fim de semana as pessoas elegem um presidente. Há sete candidatos."
+        },
+        {
+          "de": "Der Präsident heißt Adama Barrow. Er möchte noch einmal Präsident sein. Die Opposition ist dagegen.",
+          "pt": "O presidente se chama Adama Barrow. Ele quer ser presidente mais uma vez. A oposição é contra."
+        },
+        {
+          "de": "Viele Menschen können nicht lesen und schreiben. Deshalb gibt es keine Wahlzettel.",
+          "pt": "Muitas pessoas não sabem ler nem escrever. Por isso não há cédulas de papel."
+        },
+        {
+          "de": "Jeder Wähler bekommt eine Murmel aus Glas. Er wirft sie in die Dose von seinem Kandidaten.",
+          "pt": "Cada eleitor recebe uma bolinha de vidro. Ele a joga na lata do seu candidato."
+        },
+        {
+          "de": "Auf jeder Dose ist ein Foto. Am Ende zählt man die Murmeln. Wer die meisten hat, gewinnt.",
+          "pt": "Em cada lata há uma foto. No fim, contam-se as bolinhas. Quem tiver mais, ganha."
+        }
+      ],
+      "glossario": [
+        {
+          "de": "Wahl",
+          "art": "die",
+          "pl": "die Wahlen",
+          "pt": "a eleição"
+        },
+        {
+          "de": "Präsident",
+          "art": "der",
+          "pl": "die Präsidenten",
+          "pt": "o presidente"
+        },
+        {
+          "de": "Murmel",
+          "art": "die",
+          "pl": "die Murmeln",
+          "pt": "a bolinha de vidro"
+        },
+        {
+          "de": "Kandidat",
+          "art": "der",
+          "pl": "die Kandidaten",
+          "pt": "o candidato"
+        },
+        {
+          "de": "Dose",
+          "art": "die",
+          "pl": "die Dosen",
+          "pt": "a lata"
+        },
+        {
+          "de": "Land",
+          "art": "das",
+          "pl": "die Länder",
+          "pt": "o país"
+        },
+        {
+          "de": "wählen",
+          "art": null,
+          "pl": null,
+          "pt": "votar, eleger"
+        },
+        {
+          "de": "zählen",
+          "art": null,
+          "pl": null,
+          "pt": "contar"
+        },
+        {
+          "de": "gewinnen",
+          "art": null,
+          "pl": null,
+          "pt": "ganhar"
+        },
+        {
+          "de": "klein",
+          "art": null,
+          "pl": null,
+          "pt": "pequeno"
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "Por que se usam bolinhas de vidro na eleição?",
+          "opcoes": [
+            "Muitas pessoas não sabem ler nem escrever",
+            "As cédulas de papel são caras demais",
+            "É uma tradição de Natal"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "Quantos candidatos há?",
+          "opcoes": [
+            "Dois",
+            "Sete",
+            "Dez"
+          ],
+          "resposta": 1
+        },
+        {
+          "pergunta": "Quem ganha a eleição?",
+          "opcoes": [
+            "Quem tem mais bolinhas",
+            "Quem tem a maior foto",
+            "O presidente atual sempre"
+          ],
+          "resposta": 0
+        }
+      ],
+      "cards": [
+        {
+          "id": "n-2026-12-06-gambia-1",
+          "de": "Wir wählen einen Präsidenten.",
+          "pt": "Nós elegemos um presidente.",
+          "uso": "wählen = votar/eleger. Verbo na 2ª posição, como sempre.",
+          "vocab": [
+            {
+              "de": "Präsident",
+              "art": "der",
+              "pl": "die Präsidenten",
+              "pt": "o presidente"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-06-gambia-2",
+          "de": "Jeder Wähler bekommt eine Murmel.",
+          "pt": "Cada eleitor recebe uma bolinha de vidro.",
+          "uso": "bekommen = receber (não confundir com o inglês „become“).",
+          "vocab": [
+            {
+              "de": "Murmel",
+              "art": "die",
+              "pl": "die Murmeln",
+              "pt": "a bolinha de vidro"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-06-gambia-3",
+          "de": "Viele Menschen können nicht lesen.",
+          "pt": "Muitas pessoas não sabem ler.",
+          "uso": "können + infinitivo no fim da frase; nicht fica antes do infinitivo.",
+          "vocab": [
+            {
+              "de": "Mensch",
+              "art": "der",
+              "pl": "die Menschen",
+              "pt": "a pessoa"
+            }
+          ]
+        }
+      ],
+      "fonte": {
+        "nome": "nachrichtenleicht.de",
+        "url": "https://www.nachrichtenleicht.de/gambia-104.html"
+      }
+    },
+    {
       "id": "2026-12-05-gaza-unwetter",
       "data": "2026-12-05",
       "titulo": "Unwetter machen die Not in Gaza schlimmer",

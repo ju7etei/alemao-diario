@@ -1,56 +1,54 @@
 {
-  "data": "2026-12-05",
-  "foco": "verbo-2",
-  "mensagem": "Hoje o foco é o verbo na 2ª posição: não importa com o que a frase começa, o verbo fica logo na segunda casa. Morgen kaufe ich Brot!",
+  "data": "2026-12-06",
+  "foco": "pergunta-sim-nao",
+  "mensagem": "Hoje o foco é a pergunta de sim/não: o verbo vai para o começo! Kommst du aus Brasilien?",
   "escrita": {
-    "de": "Mein Morgen",
-    "pt": "Escreva 4 frases sobre a sua manhã, começando com Zuerst, Dann, Danach…",
-    "dica": "Zuerst trinke ich Kaffee. Dann…"
+    "de": "Meine Fragen",
+    "pt": "Escreva 4 perguntas de sim/não para um amigo alemão.",
+    "dica": "Kommst du aus…? Hast du…? Lernst du…?"
   },
   "texto": null,
   "exercicios": [
     {
-      "id": "ld-2026-12-05-1",
+      "id": "ld-2026-12-06-1",
       "tipo": "ordenar",
-      "tema": "verbo-2",
-      "pt": "Depois eu como pão.",
-      "de": "Dann esse ich Brot.",
-      "aceitas": [
-        "Danach esse ich Brot."
-      ]
+      "tema": "pergunta-sim-nao",
+      "pt": "Você fala alemão?",
+      "de": "Sprichst du Deutsch?",
+      "aceitas": []
     },
     {
-      "id": "ld-2026-12-05-2",
+      "id": "ld-2026-12-06-2",
       "tipo": "lacuna",
-      "tema": "verbo-2",
-      "pt": "Hoje nós aprendemos alemão.",
-      "frase": "Heute ___ wir Deutsch.",
-      "resposta": "lernen",
+      "tema": "pergunta-sim-nao",
+      "pt": "Vocês moram em Berlim?",
+      "frase": "___ ihr in Berlin?",
+      "resposta": "Wohnt",
       "opcoes": [
-        "lernen",
-        "lernt",
-        "lerne"
+        "Wohnt",
+        "Wohnen",
+        "Wohne"
       ],
-      "explicacao": "Com „wir“ o verbo termina em -en e fica logo depois de „Heute“."
+      "explicacao": "Com „ihr“ o verbo termina em -t e vai para o começo da pergunta."
     },
     {
-      "id": "ld-2026-12-05-3",
+      "id": "ld-2026-12-06-3",
       "tipo": "escolher",
-      "tema": "verbo-2",
-      "pergunta": "Qual frase está correta?",
+      "tema": "pergunta-sim-nao",
+      "pergunta": "Qual pergunta está correta?",
       "opcoes": [
-        "Zuerst ich trinke Kaffee.",
-        "Zuerst trinke ich Kaffee."
+        "Du kommst aus Brasilien?",
+        "Kommst du aus Brasilien?"
       ],
-      "resposta": "Zuerst trinke ich Kaffee."
+      "resposta": "Kommst du aus Brasilien?"
     },
     {
-      "id": "ld-2026-12-05-4",
+      "id": "ld-2026-12-06-4",
       "tipo": "transformar",
-      "tema": "inversao",
-      "de": "Ich arbeite heute.",
-      "instrucao": "Comece a frase com „Heute“",
-      "resposta": "Heute arbeite ich.",
+      "tema": "pergunta-sim-nao",
+      "de": "Du lernst Deutsch.",
+      "instrucao": "Transforme em pergunta (sim/não)",
+      "resposta": "Lernst du Deutsch?",
       "aceitas": []
     }
   ],
