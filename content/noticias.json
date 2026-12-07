@@ -1,6 +1,168 @@
 {
   "noticias": [
     {
+      "id": "2026-12-07-drohne-kiew",
+      "data": "2026-12-07",
+      "titulo": "Drohne explodiert neben deutscher Botschaft",
+      "titulo_pt": "Drone explode ao lado da embaixada alemã",
+      "nivel": "A2",
+      "tema": "Geopolítica",
+      "paragrafos": [
+        {
+          "de": "In der Ukraine ist Krieg. Russland greift die Stadt Kiew oft mit Drohnen an.",
+          "pt": "Na Ucrânia há guerra. A Rússia ataca a cidade de Kiev muitas vezes com drones."
+        },
+        {
+          "de": "Gestern ist eine Drohne neben der deutschen Botschaft explodiert.",
+          "pt": "Ontem um drone explodiu ao lado da embaixada alemã."
+        },
+        {
+          "de": "Der Außenminister sagt: Wir wissen nicht, ob der Angriff gegen die Botschaft war.",
+          "pt": "O ministro das Relações Exteriores diz: não sabemos se o ataque foi contra a embaixada."
+        },
+        {
+          "de": "Der russische Botschafter muss ins Ministerium kommen. Dort gibt es ein ernstes Gespräch.",
+          "pt": "O embaixador russo precisa ir ao ministério. Lá há uma conversa séria."
+        },
+        {
+          "de": "Viele Menschen haben Angst: Russland will vielleicht auch andere Länder in Europa angreifen.",
+          "pt": "Muita gente tem medo: talvez a Rússia queira atacar também outros países na Europa."
+        },
+        {
+          "de": "Deshalb helfen europäische Länder der Ukraine.",
+          "pt": "Por isso países europeus ajudam a Ucrânia."
+        }
+      ],
+      "glossario": [
+        {
+          "de": "Drohne",
+          "art": "die",
+          "pl": "die Drohnen",
+          "pt": "o drone"
+        },
+        {
+          "de": "Botschaft",
+          "art": "die",
+          "pl": "die Botschaften",
+          "pt": "a embaixada"
+        },
+        {
+          "de": "Botschafter",
+          "art": "der",
+          "pl": "die Botschafter",
+          "pt": "o embaixador"
+        },
+        {
+          "de": "Krieg",
+          "art": "der",
+          "pl": "die Kriege",
+          "pt": "a guerra"
+        },
+        {
+          "de": "Angriff",
+          "art": "der",
+          "pl": "die Angriffe",
+          "pt": "o ataque"
+        },
+        {
+          "de": "Außenminister",
+          "art": "der",
+          "pl": "die Außenminister",
+          "pt": "o ministro das Relações Exteriores"
+        },
+        {
+          "de": "Angst",
+          "art": "die",
+          "pl": "die Ängste",
+          "pt": "o medo"
+        },
+        {
+          "de": "angreifen",
+          "art": null,
+          "pt": "atacar"
+        },
+        {
+          "de": "explodieren",
+          "art": null,
+          "pt": "explodir"
+        },
+        {
+          "de": "ernst",
+          "art": null,
+          "pt": "sério"
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "Onde a drone explodiu?",
+          "opcoes": [
+            "Ao lado da embaixada alemã em Kiev",
+            "Em Berlim",
+            "Em Moscou"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "Quem teve que ir ao ministério alemão?",
+          "opcoes": [
+            "O embaixador russo",
+            "O ministro alemão",
+            "O presidente ucraniano"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "Por que muita gente tem medo?",
+          "opcoes": [
+            "A Rússia pode atacar outros países europeus",
+            "Faltam embaixadas",
+            "Há muitas eleições"
+          ],
+          "resposta": 0
+        }
+      ],
+      "cards": [
+        {
+          "id": "n-2026-12-07-drohne-1",
+          "de": "Gestern ist eine Drohne explodiert.",
+          "pt": "Ontem um drone explodiu.",
+          "uso": "Gestern no começo: o verbo ist vem logo depois (2ª posição).",
+          "vocab": [
+            {
+              "de": "Drohne",
+              "art": "die",
+              "pt": "o drone",
+              "pl": "die Drohnen"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-07-drohne-2",
+          "de": "Viele Menschen haben Angst.",
+          "pt": "Muita gente tem medo.",
+          "uso": "Angst haben = ter medo (sem artigo).",
+          "vocab": [
+            {
+              "de": "Angst",
+              "art": "die",
+              "pt": "o medo",
+              "pl": "die Ängste"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-07-drohne-3",
+          "de": "Europa hilft der Ukraine.",
+          "pt": "A Europa ajuda a Ucrânia.",
+          "uso": "helfen pede dativo: der Ukraine (a Ucrânia)."
+        }
+      ],
+      "fonte": {
+        "nome": "nachrichtenleicht.de",
+        "url": "https://www.nachrichtenleicht.de/eine-russische-drohne-ist-neben-der-deutschen-botschaft-in-kiew-explodiert-100.html"
+      }
+    },
+    {
       "id": "2026-12-06-gambia-wahl",
       "data": "2026-12-06",
       "titulo": "In Gambia wählen die Menschen mit Murmeln",
