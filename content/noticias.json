@@ -1,6 +1,168 @@
 {
   "noticias": [
     {
+      "id": "2026-12-08-israel-regierung",
+      "data": "2026-12-08",
+      "titulo": "Israel: Ein Oppositions-Politiker will regieren",
+      "titulo_pt": "Israel: um político da oposição quer governar",
+      "nivel": "A2",
+      "tema": "Política",
+      "paragrafos": [
+        {
+          "de": "In Israel gibt es eine neue Regierungs-Suche.",
+          "pt": "Em Israel há uma nova busca por um governo."
+        },
+        {
+          "de": "Im Oktober haben die Menschen ein neues Parlament gewählt.",
+          "pt": "Em outubro as pessoas elegeram um novo parlamento."
+        },
+        {
+          "de": "Die Partei Likud hat die meisten Stimmen bekommen.",
+          "pt": "O partido Likud recebeu mais votos."
+        },
+        {
+          "de": "Der Politiker Gadi Eisenkot will aber Ministerpräsident werden.",
+          "pt": "Mas o político Gadi Eisenkot quer ser primeiro-ministro."
+        },
+        {
+          "de": "Seine Partei hat keine eigene Mehrheit. Deshalb will er eine Minderheits-Regierung bilden.",
+          "pt": "O partido dele não tem maioria própria. Por isso ele quer formar um governo de minoria."
+        },
+        {
+          "de": "Jetzt muss das Parlament abstimmen.",
+          "pt": "Agora o parlamento precisa votar."
+        }
+      ],
+      "glossario": [
+        {
+          "de": "Regierung",
+          "art": "die",
+          "pt": "o governo",
+          "pl": "die Regierungen"
+        },
+        {
+          "de": "Parlament",
+          "art": "das",
+          "pt": "o parlamento",
+          "pl": "die Parlamente"
+        },
+        {
+          "de": "Mehrheit",
+          "art": "die",
+          "pt": "a maioria",
+          "pl": "die Mehrheiten"
+        },
+        {
+          "de": "Partei",
+          "art": "die",
+          "pt": "o partido",
+          "pl": "die Parteien"
+        },
+        {
+          "de": "Stimme",
+          "art": "die",
+          "pt": "o voto",
+          "pl": "die Stimmen"
+        },
+        {
+          "de": "Ministerpräsident",
+          "art": "der",
+          "pt": "o primeiro-ministro",
+          "pl": "die Ministerpräsidenten"
+        },
+        {
+          "de": "wählen",
+          "art": null,
+          "pt": "eleger, votar"
+        },
+        {
+          "de": "abstimmen",
+          "art": null,
+          "pt": "votar (numa decisão)"
+        },
+        {
+          "de": "bilden",
+          "art": null,
+          "pt": "formar"
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "Qual partido recebeu mais votos em outubro?",
+          "opcoes": [
+            "Likud",
+            "Jaschar",
+            "Os Verdes"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "O que Eisenkot quer formar?",
+          "opcoes": [
+            "Um governo de minoria",
+            "Um novo partido",
+            "Uma eleição nova"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "O que o parlamento precisa fazer agora?",
+          "opcoes": [
+            "Votar",
+            "Viajar",
+            "Esperar o verão"
+          ],
+          "resposta": 0
+        }
+      ],
+      "cards": [
+        {
+          "id": "n-2026-12-08-israel-1",
+          "de": "Das Parlament muss abstimmen.",
+          "pt": "O parlamento precisa votar.",
+          "uso": "müssen + infinitivo no fim da frase.",
+          "vocab": [
+            {
+              "de": "Parlament",
+              "art": "das",
+              "pt": "o parlamento",
+              "pl": "die Parlamente"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-08-israel-2",
+          "de": "Die Partei hat keine Mehrheit.",
+          "pt": "O partido não tem maioria.",
+          "uso": "keine Mehrheit: negação de substantivo feminino.",
+          "vocab": [
+            {
+              "de": "Partei",
+              "art": "die",
+              "pt": "o partido",
+              "pl": "die Parteien"
+            },
+            {
+              "de": "Mehrheit",
+              "art": "die",
+              "pt": "a maioria",
+              "pl": "die Mehrheiten"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-08-israel-3",
+          "de": "Im Oktober haben wir gewählt.",
+          "pt": "Em outubro nós votamos.",
+          "uso": "Começou com „Im Oktober“: o verbo vem logo depois."
+        }
+      ],
+      "fonte": {
+        "nome": "nachrichtenleicht.de",
+        "url": "https://www.nachrichtenleicht.de/israel-regierung-100.html"
+      }
+    },
+    {
       "id": "2026-12-07-drohne-kiew",
       "data": "2026-12-07",
       "titulo": "Drohne explodiert neben deutscher Botschaft",

@@ -1,14 +1,15 @@
 {
-  "ultimaExecucao": "2026-12-07",
+  "ultimaExecucao": "2026-12-08",
   "ultimaUnidadeCriada": {
-    "id": "u03",
-    "data": "2026-12-04"
+    "id": "u04",
+    "data": "2026-12-08"
   },
   "documentosProcessados": [],
   "noticiasUsadas": [
     "https://www.nachrichtenleicht.de/gambia-104.html",
     "https://www.nachrichtenleicht.de/unwetter-machen-die-not-im-gaza-streifen-schlimmer-100.html",
     "https://www.nachrichtenleicht.de/nudifier-app-verbot-100.html",
-    "https://www.nachrichtenleicht.de/eine-russische-drohne-ist-neben-der-deutschen-botschaft-in-kiew-explodiert-100.html"
+    "https://www.nachrichtenleicht.de/eine-russische-drohne-ist-neben-der-deutschen-botschaft-in-kiew-explodiert-100.html",
+    "https://www.nachrichtenleicht.de/israel-regierung-100.html"
   ]
 }

@@ -2,15 +2,59 @@
   "titulo": "Alemão A1 → A2: formar frases",
   "descricao": "Do vocabulário solto às frases de conversa.",
   "unidades": [
-    { "id": "u01", "titulo": "Cumprimentos", "arquivo": "content/unidades/u01-cumprimentos.json", "cards": "content/cards/u01.json", "disponivel": true },
-    { "id": "u02", "titulo": "Apresentar-se", "arquivo": "content/unidades/u02-apresentar-se.json", "cards": "content/cards/u02.json", "disponivel": true },
-    { "id": "u03", "titulo": "Ordem das palavras: verbo na 2ª posição", "arquivo": "content/unidades/u03-ordem-palavras.json", "cards": "content/cards/u03.json", "disponivel": true },
-    { "id": "u04", "titulo": "Perguntas: W-Fragen e sim/não", "disponivel": false },
-    { "id": "u05", "titulo": "Artigos e casos: nominativo e acusativo", "disponivel": false },
-    { "id": "u06", "titulo": "Verbos modais", "disponivel": false },
-    { "id": "u07", "titulo": "Verbos separáveis", "disponivel": false },
-    { "id": "u08", "titulo": "Negação: nicht e kein", "disponivel": false },
-    { "id": "u09", "titulo": "Diálogos do dia a dia", "disponivel": false }
+    {
+      "id": "u01",
+      "titulo": "Cumprimentos",
+      "arquivo": "content/unidades/u01-cumprimentos.json",
+      "cards": "content/cards/u01.json",
+      "disponivel": true
+    },
+    {
+      "id": "u02",
+      "titulo": "Apresentar-se",
+      "arquivo": "content/unidades/u02-apresentar-se.json",
+      "cards": "content/cards/u02.json",
+      "disponivel": true
+    },
+    {
+      "id": "u03",
+      "titulo": "Ordem das palavras: verbo na 2ª posição",
+      "arquivo": "content/unidades/u03-ordem-palavras.json",
+      "cards": "content/cards/u03.json",
+      "disponivel": true
+    },
+    {
+      "id": "u04",
+      "titulo": "Perguntas: W-Fragen e sim/não",
+      "disponivel": true,
+      "arquivo": "content/unidades/u04-perguntas.json",
+      "cards": "content/cards/u04.json"
+    },
+    {
+      "id": "u05",
+      "titulo": "Artigos e casos: nominativo e acusativo",
+      "disponivel": false
+    },
+    {
+      "id": "u06",
+      "titulo": "Verbos modais",
+      "disponivel": false
+    },
+    {
+      "id": "u07",
+      "titulo": "Verbos separáveis",
+      "disponivel": false
+    },
+    {
+      "id": "u08",
+      "titulo": "Negação: nicht e kein",
+      "disponivel": false
+    },
+    {
+      "id": "u09",
+      "titulo": "Diálogos do dia a dia",
+      "disponivel": false
+    }
   ],
   "temas": {
     "saudacoes": "Cumprimentos por horário",

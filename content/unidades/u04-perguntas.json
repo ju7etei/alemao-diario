@@ -1,0 +1,439 @@
+{
+  "id": "u04",
+  "titulo": "Perguntas: W-Fragen e sim/não",
+  "resumo": "Como perguntar quase tudo: palavras com W, perguntas de sim/não e as respostas ja, nein e doch.",
+  "gramatica": [
+    {
+      "titulo": "W-Fragen: palavra de pergunta + verbo na posição 2",
+      "explicacao": "As perguntas com <b>palavra interrogativa</b> (W-Frage) seguem a regra de ouro: a palavra de pergunta ocupa a posição 1 e o <b>verbo vem logo depois</b>, antes do sujeito.",
+      "tabela": [
+        [
+          "palavra",
+          "significa",
+          "exemplo"
+        ],
+        [
+          "wer",
+          "quem",
+          "Wer ist das?"
+        ],
+        [
+          "was",
+          "o que",
+          "Was machst du?"
+        ],
+        [
+          "wo",
+          "onde",
+          "Wo wohnst du?"
+        ],
+        [
+          "woher",
+          "de onde",
+          "Woher kommst du?"
+        ],
+        [
+          "wohin",
+          "para onde",
+          "Wohin gehst du?"
+        ],
+        [
+          "wann",
+          "quando",
+          "Wann kommt der Bus?"
+        ],
+        [
+          "wie",
+          "como",
+          "Wie heißt du?"
+        ],
+        [
+          "warum",
+          "por que",
+          "Warum lernst du Deutsch?"
+        ]
+      ],
+      "exemplos": [
+        {
+          "de": "Woher kommst du?",
+          "pt": "De onde você é?"
+        },
+        {
+          "de": "Wohin gehst du?",
+          "pt": "Para onde você vai?"
+        }
+      ],
+      "dica": "Quase todas começam com W, por isso o nome W-Fragen. Cuidado: wo = onde está; wohin = para onde vai; woher = de onde vem."
+    },
+    {
+      "titulo": "Perguntas de sim/não: o verbo vai para a posição 1",
+      "explicacao": "Quando não há palavra de pergunta, o <b>verbo conjugado vem primeiro</b> e o sujeito logo depois. Na escrita termina com <b>?</b>; na fala a voz sobe no fim.",
+      "tabela": [
+        [
+          "afirmação",
+          "pergunta sim/não"
+        ],
+        [
+          "Du sprichst Deutsch.",
+          "Sprichst du Deutsch?"
+        ],
+        [
+          "Er ist müde.",
+          "Ist er müde?"
+        ],
+        [
+          "Sie haben Zeit.",
+          "Haben Sie Zeit?"
+        ],
+        [
+          "Ihr wohnt in Berlin.",
+          "Wohnt ihr in Berlin?"
+        ]
+      ],
+      "exemplos": [
+        {
+          "de": "Kommst du aus Brasilien?",
+          "pt": "Você é do Brasil?"
+        },
+        {
+          "de": "Hast du Hunger?",
+          "pt": "Você está com fome?"
+        }
+      ],
+      "dica": "Em português só mudamos a entonação. Em alemão também trocamos a ordem: Du hast Hunger. → Hast du Hunger?"
+    },
+    {
+      "titulo": "Responder: ja, nein e doch",
+      "explicacao": "<b>Ja</b> (sim) e <b>nein</b> (não) funcionam como em português. Já <b>doch</b> é a resposta <b>positiva a uma pergunta negativa</b>: é o “sim, tenho!” que contradiz o “não”.",
+      "tabela": [
+        [
+          "pergunta",
+          "resposta positiva",
+          "resposta negativa"
+        ],
+        [
+          "Hast du Zeit?",
+          "Ja, ich habe Zeit.",
+          "Nein, ich habe keine Zeit."
+        ],
+        [
+          "Hast du keine Zeit?",
+          "Doch, ich habe Zeit.",
+          "Nein, ich habe keine Zeit."
+        ]
+      ],
+      "exemplos": [
+        {
+          "de": "Bist du nicht müde? – Doch!",
+          "pt": "Você não está cansado? – Estou sim!"
+        },
+        {
+          "de": "Kommst du aus Spanien? – Nein.",
+          "pt": "Você é da Espanha? – Não."
+        }
+      ],
+      "dica": "Truque: pergunta negativa + resposta “sim” = doch. Pergunta negativa + “não” = nein."
+    }
+  ],
+  "texto": {
+    "titulo": "Im Deutschkurs",
+    "titulo_pt": "No curso de alemão",
+    "linhas": [
+      {
+        "quem": "Frau Weber",
+        "de": "Hallo! Wie heißt du?",
+        "pt": "Olá! Como você se chama?"
+      },
+      {
+        "quem": "Lucas",
+        "de": "Ich heiße Lucas.",
+        "pt": "Eu me chamo Lucas."
+      },
+      {
+        "quem": "Frau Weber",
+        "de": "Woher kommst du, Lucas?",
+        "pt": "De onde você é, Lucas?"
+      },
+      {
+        "quem": "Lucas",
+        "de": "Ich komme aus Brasilien.",
+        "pt": "Eu sou do Brasil."
+      },
+      {
+        "quem": "Frau Weber",
+        "de": "Wo wohnst du jetzt?",
+        "pt": "Onde você mora agora?"
+      },
+      {
+        "quem": "Lucas",
+        "de": "Ich wohne in Berlin.",
+        "pt": "Eu moro em Berlim."
+      },
+      {
+        "quem": "Frau Weber",
+        "de": "Sprichst du Spanisch?",
+        "pt": "Você fala espanhol?"
+      },
+      {
+        "quem": "Lucas",
+        "de": "Ja, ich spreche Spanisch und ein bisschen Deutsch.",
+        "pt": "Sim, falo espanhol e um pouco de alemão."
+      }
+    ],
+    "perguntas": [
+      {
+        "pergunta": "De onde Lucas é?",
+        "opcoes": [
+          "Do Brasil",
+          "Da Espanha",
+          "De Berlim"
+        ],
+        "resposta": 0
+      },
+      {
+        "pergunta": "Onde Lucas mora agora?",
+        "opcoes": [
+          "Em Berlim",
+          "No Brasil",
+          "Em Madri"
+        ],
+        "resposta": 0
+      },
+      {
+        "pergunta": "Que línguas Lucas fala?",
+        "opcoes": [
+          "Espanhol e um pouco de alemão",
+          "Só alemão",
+          "Só inglês"
+        ],
+        "resposta": 0
+      }
+    ]
+  },
+  "exercicios": [
+    {
+      "id": "u04-e01",
+      "tipo": "ordenar",
+      "tema": "verbo-2",
+      "pt": "De onde você é?",
+      "de": "Woher kommst du?",
+      "aceitas": []
+    },
+    {
+      "id": "u04-e02",
+      "tipo": "ordenar",
+      "tema": "verbo-2",
+      "pt": "Onde você mora?",
+      "de": "Wo wohnst du?",
+      "aceitas": []
+    },
+    {
+      "id": "u04-e03",
+      "tipo": "ordenar",
+      "tema": "pergunta-sim-nao",
+      "pt": "Você fala alemão?",
+      "de": "Sprichst du Deutsch?",
+      "aceitas": []
+    },
+    {
+      "id": "u04-e04",
+      "tipo": "ordenar",
+      "tema": "verbo-2",
+      "pt": "Quando o ônibus chega?",
+      "de": "Wann kommt der Bus?",
+      "aceitas": []
+    },
+    {
+      "id": "u04-e05",
+      "tipo": "ordenar",
+      "tema": "pergunta-sim-nao",
+      "pt": "Você está com fome?",
+      "de": "Hast du Hunger?",
+      "aceitas": []
+    },
+    {
+      "id": "u04-e06",
+      "tipo": "ordenar",
+      "tema": "verbo-2",
+      "pt": "Por que você aprende alemão?",
+      "de": "Warum lernst du Deutsch?",
+      "aceitas": []
+    },
+    {
+      "id": "u04-e07",
+      "tipo": "lacuna",
+      "tema": "vocabulario",
+      "pt": "Para onde você vai?",
+      "frase": "___ gehst du?",
+      "resposta": "Wohin",
+      "opcoes": [
+        "Wohin",
+        "Woher",
+        "Wo"
+      ],
+      "explicacao": "wohin = para onde (movimento)."
+    },
+    {
+      "id": "u04-e08",
+      "tipo": "lacuna",
+      "tema": "vocabulario",
+      "pt": "De onde você é?",
+      "frase": "___ kommst du?",
+      "resposta": "Woher",
+      "opcoes": [
+        "Woher",
+        "Wohin",
+        "Wann"
+      ],
+      "explicacao": "woher = de onde (origem)."
+    },
+    {
+      "id": "u04-e09",
+      "tipo": "lacuna",
+      "tema": "conjugacao",
+      "pt": "Onde você trabalha?",
+      "frase": "Wo ___ du?",
+      "resposta": "arbeitest",
+      "opcoes": [
+        "arbeitest",
+        "arbeite",
+        "arbeitet"
+      ],
+      "explicacao": "Com du, o verbo termina em -st: arbeitest."
+    },
+    {
+      "id": "u04-e10",
+      "tipo": "lacuna",
+      "tema": "vocabulario",
+      "pt": "Quanto custa o café?",
+      "frase": "Wie viel ___ der Kaffee?",
+      "resposta": "kostet",
+      "opcoes": [
+        "kostet",
+        "kosten",
+        "koste"
+      ],
+      "explicacao": "O sujeito é der Kaffee (singular): kostet."
+    },
+    {
+      "id": "u04-e11",
+      "tipo": "escolher",
+      "tema": "pergunta-sim-nao",
+      "pergunta": "Qual pergunta de sim/não está correta?",
+      "opcoes": [
+        "Hast du Zeit?",
+        "Du hast Zeit?",
+        "Zeit hast du?"
+      ],
+      "resposta": "Hast du Zeit?"
+    },
+    {
+      "id": "u04-e12",
+      "tipo": "escolher",
+      "tema": "verbo-2",
+      "pergunta": "Qual frase está correta?",
+      "opcoes": [
+        "Wann kommt der Bus?",
+        "Wann der Bus kommt?",
+        "Wann Bus kommt der?"
+      ],
+      "resposta": "Wann kommt der Bus?"
+    },
+    {
+      "id": "u04-e13",
+      "tipo": "escolher",
+      "tema": "vocabulario",
+      "pergunta": "Como se pergunta “Quem é esse?”",
+      "opcoes": [
+        "Wer ist das?",
+        "Was ist das?",
+        "Wo ist das?"
+      ],
+      "resposta": "Wer ist das?"
+    },
+    {
+      "id": "u04-e14",
+      "tipo": "escolher",
+      "tema": "pergunta-sim-nao",
+      "pergunta": "“Você não tem tempo?” – “Tenho sim!” Qual resposta?",
+      "opcoes": [
+        "Doch!",
+        "Ja, nein!",
+        "Nein!"
+      ],
+      "resposta": "Doch!"
+    },
+    {
+      "id": "u04-e15",
+      "tipo": "traduzir",
+      "tema": "verbo-2",
+      "pt": "Como você se chama?",
+      "de": "Wie heißt du?",
+      "aceitas": [
+        "Wie heißen Sie?"
+      ]
+    },
+    {
+      "id": "u04-e16",
+      "tipo": "traduzir",
+      "tema": "pergunta-sim-nao",
+      "pt": "Você é do Brasil?",
+      "de": "Kommst du aus Brasilien?",
+      "aceitas": [
+        "Bist du aus Brasilien?"
+      ]
+    },
+    {
+      "id": "u04-e17",
+      "tipo": "traduzir",
+      "tema": "verbo-2",
+      "pt": "Onde fica a estação?",
+      "de": "Wo ist der Bahnhof?",
+      "aceitas": []
+    },
+    {
+      "id": "u04-e18",
+      "tipo": "traduzir",
+      "tema": "verbo-2",
+      "pt": "Quantos anos você tem?",
+      "de": "Wie alt bist du?",
+      "aceitas": []
+    },
+    {
+      "id": "u04-e19",
+      "tipo": "transformar",
+      "tema": "pergunta-sim-nao",
+      "de": "Du sprichst Deutsch.",
+      "instrucao": "Transforme em pergunta (sim/não)",
+      "resposta": "Sprichst du Deutsch?",
+      "aceitas": []
+    },
+    {
+      "id": "u04-e20",
+      "tipo": "transformar",
+      "tema": "pergunta-sim-nao",
+      "de": "Er ist müde.",
+      "instrucao": "Transforme em pergunta (sim/não)",
+      "resposta": "Ist er müde?",
+      "aceitas": []
+    },
+    {
+      "id": "u04-e21",
+      "tipo": "transformar",
+      "tema": "negacao",
+      "de": "Ich habe Zeit.",
+      "instrucao": "Transforme em negativa",
+      "resposta": "Ich habe keine Zeit.",
+      "aceitas": []
+    },
+    {
+      "id": "u04-e22",
+      "tipo": "transformar",
+      "tema": "pergunta-sim-nao",
+      "de": "Ihr wohnt in Berlin.",
+      "instrucao": "Transforme em pergunta (sim/não)",
+      "resposta": "Wohnt ihr in Berlin?",
+      "aceitas": []
+    }
+  ]
+}

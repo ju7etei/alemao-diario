@@ -1,0 +1,238 @@
+{
+  "unidade": "u04",
+  "cards": [
+    {
+      "id": "u04-001",
+      "de": "Wie heißt du?",
+      "pt": "Como você se chama?",
+      "uso": "wie = como."
+    },
+    {
+      "id": "u04-002",
+      "de": "Woher kommst du?",
+      "pt": "De onde você é?",
+      "uso": "woher = de onde (origem)."
+    },
+    {
+      "id": "u04-003",
+      "de": "Wo wohnst du?",
+      "pt": "Onde você mora?",
+      "uso": "wo = onde (lugar fixo)."
+    },
+    {
+      "id": "u04-004",
+      "de": "Wohin gehst du?",
+      "pt": "Para onde você vai?",
+      "uso": "wohin = para onde (movimento)."
+    },
+    {
+      "id": "u04-005",
+      "de": "Was machst du heute?",
+      "pt": "O que você faz hoje?",
+      "uso": "was = o que."
+    },
+    {
+      "id": "u04-006",
+      "de": "Wer ist das?",
+      "pt": "Quem é esse?",
+      "uso": "wer = quem."
+    },
+    {
+      "id": "u04-007",
+      "de": "Wann kommt der Bus?",
+      "pt": "Quando o ônibus chega?",
+      "uso": "wann = quando.",
+      "vocab": [
+        {
+          "de": "Bus",
+          "art": "der",
+          "pt": "o ônibus",
+          "pl": "die Busse"
+        }
+      ]
+    },
+    {
+      "id": "u04-008",
+      "de": "Warum lernst du Deutsch?",
+      "pt": "Por que você aprende alemão?",
+      "uso": "warum = por que."
+    },
+    {
+      "id": "u04-009",
+      "de": "Wie viel kostet das?",
+      "pt": "Quanto custa isso?",
+      "uso": "wie viel = quanto (quantidade)."
+    },
+    {
+      "id": "u04-010",
+      "de": "Wie viele Kinder hast du?",
+      "pt": "Quantos filhos você tem?",
+      "uso": "wie viele = quantos (contáveis).",
+      "vocab": [
+        {
+          "de": "Kind",
+          "art": "das",
+          "pt": "a criança, o filho",
+          "pl": "die Kinder"
+        }
+      ]
+    },
+    {
+      "id": "u04-011",
+      "de": "Wie geht es Ihnen?",
+      "pt": "Como o(a) senhor(a) está?",
+      "uso": "Forma educada com Sie."
+    },
+    {
+      "id": "u04-012",
+      "de": "Wo ist der Bahnhof?",
+      "pt": "Onde fica a estação?",
+      "uso": "Verbo sein na posição 2.",
+      "vocab": [
+        {
+          "de": "Bahnhof",
+          "art": "der",
+          "pt": "a estação de trem",
+          "pl": "die Bahnhöfe"
+        }
+      ]
+    },
+    {
+      "id": "u04-013",
+      "de": "Wann beginnt der Kurs?",
+      "pt": "Quando o curso começa?",
+      "uso": "wann + verbo + sujeito.",
+      "vocab": [
+        {
+          "de": "Kurs",
+          "art": "der",
+          "pt": "o curso",
+          "pl": "die Kurse"
+        }
+      ]
+    },
+    {
+      "id": "u04-014",
+      "de": "Was kostet der Kaffee?",
+      "pt": "Quanto custa o café?",
+      "uso": "Was kostet…? também pergunta o preço.",
+      "vocab": [
+        {
+          "de": "Kaffee",
+          "art": "der",
+          "pt": "o café"
+        }
+      ]
+    },
+    {
+      "id": "u04-015",
+      "de": "Wer wohnt hier?",
+      "pt": "Quem mora aqui?",
+      "uso": "wer é o sujeito: verbo logo depois."
+    },
+    {
+      "id": "u04-016",
+      "de": "Kommst du aus Brasilien?",
+      "pt": "Você é do Brasil?",
+      "uso": "Pergunta de sim/não: verbo na posição 1."
+    },
+    {
+      "id": "u04-017",
+      "de": "Sprichst du Deutsch?",
+      "pt": "Você fala alemão?",
+      "uso": "Verbo primeiro, sujeito depois."
+    },
+    {
+      "id": "u04-018",
+      "de": "Hast du Hunger?",
+      "pt": "Você está com fome?",
+      "uso": "haben + Hunger = estar com fome.",
+      "vocab": [
+        {
+          "de": "Hunger",
+          "art": "der",
+          "pt": "a fome"
+        }
+      ]
+    },
+    {
+      "id": "u04-019",
+      "de": "Bist du müde?",
+      "pt": "Você está cansado?",
+      "uso": "sein na posição 1 numa pergunta."
+    },
+    {
+      "id": "u04-020",
+      "de": "Wohnt ihr in Berlin?",
+      "pt": "Vocês moram em Berlim?",
+      "uso": "ihr = vocês."
+    },
+    {
+      "id": "u04-021",
+      "de": "Haben Sie Zeit?",
+      "pt": "O(a) senhor(a) tem tempo?",
+      "uso": "Forma educada.",
+      "vocab": [
+        {
+          "de": "Zeit",
+          "art": "die",
+          "pt": "o tempo"
+        }
+      ]
+    },
+    {
+      "id": "u04-022",
+      "de": "Ja, ich komme aus Brasilien.",
+      "pt": "Sim, eu sou do Brasil.",
+      "uso": "ja = sim, resposta a pergunta positiva."
+    },
+    {
+      "id": "u04-023",
+      "de": "Nein, ich spreche kein Spanisch.",
+      "pt": "Não, eu não falo espanhol.",
+      "uso": "nein = não."
+    },
+    {
+      "id": "u04-024",
+      "de": "Doch, ich habe Zeit.",
+      "pt": "Sim (claro que tenho), eu tenho tempo.",
+      "uso": "doch = sim, contradizendo uma pergunta negativa."
+    },
+    {
+      "id": "u04-025",
+      "de": "Hast du keine Zeit? – Doch!",
+      "pt": "Você não tem tempo? – Tenho sim!",
+      "uso": "Resposta a pergunta negativa: doch."
+    },
+    {
+      "id": "u04-026",
+      "de": "Wo arbeitest du?",
+      "pt": "Onde você trabalha?",
+      "uso": "Verbo na posição 2 depois de wo."
+    },
+    {
+      "id": "u04-027",
+      "de": "Wann hast du Zeit?",
+      "pt": "Quando você tem tempo?",
+      "uso": "wann na posição 1, verbo na 2."
+    },
+    {
+      "id": "u04-028",
+      "de": "Warum bist du müde?",
+      "pt": "Por que você está cansado?",
+      "uso": "warum = por que (pergunta)."
+    },
+    {
+      "id": "u04-029",
+      "de": "Wie alt bist du?",
+      "pt": "Quantos anos você tem?",
+      "uso": "Em alemão: „Como velho é você?“"
+    },
+    {
+      "id": "u04-030",
+      "de": "Was ist das?",
+      "pt": "O que é isso?",
+      "uso": "Pergunta básica para aprender palavras novas."
+    }
+  ]
+}

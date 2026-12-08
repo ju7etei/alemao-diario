@@ -1,57 +1,56 @@
 {
-  "data": "2026-12-07",
-  "foco": "verbo-2",
-  "mensagem": "Hoje o foco é o verbo na 2ª posição: mesmo começando com „Heute“ ou „Morgen“, o verbo vem logo depois!",
+  "data": "2026-12-08",
+  "foco": "pergunta-sim-nao",
+  "mensagem": "Hoje o foco é perguntar: em alemão, na pergunta de sim/não o verbo vem primeiro. Hast du Zeit?",
   "escrita": {
-    "de": "Mein Wochenende",
-    "pt": "Escreva 4 frases sobre o seu fim de semana, começando com Am Samstag, Dann, Heute…",
-    "dica": "Am Samstag lerne ich… Dann gehe ich…"
+    "de": "Meine Fragen",
+    "pt": "Escreva 4 perguntas para um novo colega: nome, país, cidade e idioma.",
+    "dica": "Wie heißt du? Woher kommst du? Sprichst du…?"
   },
   "texto": null,
   "exercicios": [
     {
-      "id": "ld-2026-12-07-1",
+      "id": "ld-2026-12-08-1",
       "tipo": "ordenar",
-      "tema": "verbo-2",
-      "pt": "Hoje eu aprendo alemão.",
-      "de": "Heute lerne ich Deutsch.",
-      "aceitas": [
-        "Ich lerne heute Deutsch."
-      ]
+      "tema": "pergunta-sim-nao",
+      "pt": "Você mora em Berlim?",
+      "de": "Wohnst du in Berlin?",
+      "aceitas": []
     },
     {
-      "id": "ld-2026-12-07-2",
+      "id": "ld-2026-12-08-2",
       "tipo": "lacuna",
       "tema": "verbo-2",
-      "pt": "Amanhã eu trabalho.",
-      "frase": "Morgen ___ ich.",
-      "resposta": "arbeite",
+      "pt": "Onde você mora?",
+      "frase": "Wo ___ du?",
+      "resposta": "wohnst",
       "opcoes": [
-        "arbeite",
-        "ich",
-        "arbeitest"
+        "wohnst",
+        "wohne",
+        "wohnt"
       ],
-      "explicacao": "Depois de „Morgen“ vem o verbo, depois o sujeito: Morgen arbeite ich."
+      "explicacao": "Com du, o verbo termina em -st: wohnst."
     },
     {
-      "id": "ld-2026-12-07-3",
-      "tipo": "escolher",
-      "tema": "verbo-2",
-      "pergunta": "Qual frase está correta?",
-      "opcoes": [
-        "Heute ich lerne Deutsch.",
-        "Heute lerne ich Deutsch."
-      ],
-      "resposta": "Heute lerne ich Deutsch."
-    },
-    {
-      "id": "ld-2026-12-07-4",
+      "id": "ld-2026-12-08-3",
       "tipo": "transformar",
-      "tema": "verbo-2",
-      "de": "Ich wohne in Berlin.",
-      "instrucao": "Comece com „Jetzt“",
-      "resposta": "Jetzt wohne ich in Berlin.",
+      "tema": "pergunta-sim-nao",
+      "de": "Du kommst aus Brasilien.",
+      "instrucao": "Transforme em pergunta (sim/não)",
+      "resposta": "Kommst du aus Brasilien?",
       "aceitas": []
+    },
+    {
+      "id": "ld-2026-12-08-4",
+      "tipo": "escolher",
+      "tema": "pergunta-sim-nao",
+      "pergunta": "Qual pergunta está correta?",
+      "opcoes": [
+        "Lernst du Deutsch?",
+        "Du lernst Deutsch?",
+        "Deutsch du lernst?"
+      ],
+      "resposta": "Lernst du Deutsch?"
     }
   ],
   "revisoes": []
