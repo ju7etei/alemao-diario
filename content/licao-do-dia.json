@@ -1,56 +1,56 @@
 {
-  "data": "2026-12-08",
+  "data": "2026-12-09",
   "foco": "pergunta-sim-nao",
-  "mensagem": "Hoje o foco é perguntar: em alemão, na pergunta de sim/não o verbo vem primeiro. Hast du Zeit?",
+  "mensagem": "Hoje vamos treinar as perguntas com palavra interrogativa (W-Fragen): o verbo vem logo depois. Woher kommst du?",
   "escrita": {
     "de": "Meine Fragen",
-    "pt": "Escreva 4 perguntas para um novo colega: nome, país, cidade e idioma.",
-    "dica": "Wie heißt du? Woher kommst du? Sprichst du…?"
+    "pt": "Escreva 4 perguntas para um novo colega usando wo, woher, was e wie.",
+    "dica": "Wo wohnst du? Was machst du? Wie heißt du?"
   },
   "texto": null,
   "exercicios": [
     {
-      "id": "ld-2026-12-08-1",
+      "id": "ld-2026-12-09-1",
       "tipo": "ordenar",
-      "tema": "pergunta-sim-nao",
-      "pt": "Você mora em Berlim?",
-      "de": "Wohnst du in Berlin?",
+      "tema": "verbo-2",
+      "pt": "De onde você vem?",
+      "de": "Woher kommst du?",
       "aceitas": []
     },
     {
-      "id": "ld-2026-12-08-2",
+      "id": "ld-2026-12-09-2",
       "tipo": "lacuna",
       "tema": "verbo-2",
-      "pt": "Onde você mora?",
-      "frase": "Wo ___ du?",
-      "resposta": "wohnst",
+      "pt": "O que você faz hoje?",
+      "frase": "Was ___ du heute?",
+      "resposta": "machst",
       "opcoes": [
-        "wohnst",
-        "wohne",
-        "wohnt"
+        "machst",
+        "mache",
+        "macht"
       ],
-      "explicacao": "Com du, o verbo termina em -st: wohnst."
+      "explicacao": "Com du, o verbo termina em -st: machst."
     },
     {
-      "id": "ld-2026-12-08-3",
+      "id": "ld-2026-12-09-3",
       "tipo": "transformar",
       "tema": "pergunta-sim-nao",
-      "de": "Du kommst aus Brasilien.",
+      "de": "Du wohnst in Berlin.",
       "instrucao": "Transforme em pergunta (sim/não)",
-      "resposta": "Kommst du aus Brasilien?",
+      "resposta": "Wohnst du in Berlin?",
       "aceitas": []
     },
     {
-      "id": "ld-2026-12-08-4",
+      "id": "ld-2026-12-09-4",
       "tipo": "escolher",
-      "tema": "pergunta-sim-nao",
+      "tema": "verbo-2",
       "pergunta": "Qual pergunta está correta?",
       "opcoes": [
-        "Lernst du Deutsch?",
-        "Du lernst Deutsch?",
-        "Deutsch du lernst?"
+        "Wo wohnst du?",
+        "Wo du wohnst?",
+        "Wohnst wo du?"
       ],
-      "resposta": "Lernst du Deutsch?"
+      "resposta": "Wo wohnst du?"
     }
   ],
   "revisoes": []

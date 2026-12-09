@@ -1,6 +1,162 @@
 {
   "noticias": [
     {
+      "id": "2026-12-09-rente-reform",
+      "data": "2026-12-09",
+      "titulo": "Die Renten-Reform kommt später",
+      "titulo_pt": "A reforma da previdência vem mais tarde",
+      "nivel": "A2",
+      "tema": "Política",
+      "paragrafos": [
+        {
+          "de": "Die Regierung in Deutschland plant eine Renten-Reform.",
+          "pt": "O governo na Alemanha planeja uma reforma da previdência."
+        },
+        {
+          "de": "Sie wollte das Gesetz vor Weihnachten beschließen.",
+          "pt": "Ela queria aprovar a lei antes do Natal."
+        },
+        {
+          "de": "Aber das klappt nicht. Die Parteien sind sich nicht einig.",
+          "pt": "Mas isso não dá certo. Os partidos não estão de acordo."
+        },
+        {
+          "de": "Ein Streit-Punkt ist die frühe Rente nach 45 Arbeits-Jahren.",
+          "pt": "Um ponto de briga é a aposentadoria antecipada após 45 anos de trabalho."
+        },
+        {
+          "de": "CDU und CSU sagen: Das ist zu teuer. Die SPD will Ausnahmen behalten.",
+          "pt": "CDU e CSU dizem: isso é caro demais. O SPD quer manter exceções."
+        },
+        {
+          "de": "Der Bundestag soll nächstes Jahr abstimmen.",
+          "pt": "O Bundestag deve votar no ano que vem."
+        }
+      ],
+      "glossario": [
+        {
+          "de": "Rente",
+          "art": "die",
+          "pt": "a aposentadoria",
+          "pl": "die Renten"
+        },
+        {
+          "de": "Reform",
+          "art": "die",
+          "pt": "a reforma",
+          "pl": "die Reformen"
+        },
+        {
+          "de": "Gesetz",
+          "art": "das",
+          "pt": "a lei",
+          "pl": "die Gesetze"
+        },
+        {
+          "de": "Partei",
+          "art": "die",
+          "pt": "o partido",
+          "pl": "die Parteien"
+        },
+        {
+          "de": "Streit",
+          "art": "der",
+          "pt": "a briga, a disputa",
+          "pl": "die Streite"
+        },
+        {
+          "de": "Ausnahme",
+          "art": "die",
+          "pt": "a exceção",
+          "pl": "die Ausnahmen"
+        },
+        {
+          "de": "teuer",
+          "art": null,
+          "pt": "caro"
+        },
+        {
+          "de": "beschließen",
+          "art": null,
+          "pt": "decidir, aprovar"
+        },
+        {
+          "de": "abstimmen",
+          "art": null,
+          "pt": "votar (numa decisão)"
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "O que o governo alemão planeja?",
+          "opcoes": [
+            "Uma reforma da previdência",
+            "Uma nova escola",
+            "Um novo imposto de carro"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "Por que a lei não passa antes do Natal?",
+          "opcoes": [
+            "Os partidos não estão de acordo",
+            "O Bundestag está de férias",
+            "Ninguém quer a reforma"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "Quando o Bundestag deve votar?",
+          "opcoes": [
+            "No ano que vem",
+            "Amanhã",
+            "Nunca"
+          ],
+          "resposta": 0
+        }
+      ],
+      "cards": [
+        {
+          "id": "n-2026-12-09-rente-1",
+          "de": "Die Parteien sind sich nicht einig.",
+          "pt": "Os partidos não estão de acordo.",
+          "uso": "sich einig sein = estar de acordo.",
+          "vocab": [
+            {
+              "de": "Partei",
+              "art": "die",
+              "pt": "o partido",
+              "pl": "die Parteien"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-09-rente-2",
+          "de": "Das ist zu teuer.",
+          "pt": "Isso é caro demais.",
+          "uso": "zu + adjetivo = demais. Útil no mercado!"
+        },
+        {
+          "id": "n-2026-12-09-rente-3",
+          "de": "Das Gesetz kommt später.",
+          "pt": "A lei vem mais tarde.",
+          "uso": "Verbo na 2ª posição: Gesetz (sujeito) + kommt.",
+          "vocab": [
+            {
+              "de": "Gesetz",
+              "art": "das",
+              "pt": "a lei",
+              "pl": "die Gesetze"
+            }
+          ]
+        }
+      ],
+      "fonte": {
+        "nome": "nachrichtenleicht.de",
+        "url": "https://www.nachrichtenleicht.de/rente-wird-verschoben-100.html"
+      }
+    },
+    {
       "id": "2026-12-08-israel-regierung",
       "data": "2026-12-08",
       "titulo": "Israel: Ein Oppositions-Politiker will regieren",
