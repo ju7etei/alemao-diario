@@ -1,56 +1,56 @@
 {
-  "data": "2026-12-09",
-  "foco": "pergunta-sim-nao",
-  "mensagem": "Hoje vamos treinar as perguntas com palavra interrogativa (W-Fragen): o verbo vem logo depois. Woher kommst du?",
+  "data": "2026-12-10",
+  "foco": "conectores",
+  "mensagem": "Hoje vamos treinar ordem das palavras em frases com aber e deshalb. Pequenas conexões deixam sua fala mais natural!",
   "escrita": {
-    "de": "Meine Fragen",
-    "pt": "Escreva 4 perguntas para um novo colega usando wo, woher, was e wie.",
-    "dica": "Wo wohnst du? Was machst du? Wie heißt du?"
+    "de": "Mein Wochenende",
+    "pt": "Escreva 4 frases sobre o seu fim de semana usando am Samstag, dann, aber e deshalb.",
+    "dica": "Am Samstag lerne ich Deutsch. Dann …"
   },
   "texto": null,
   "exercicios": [
     {
-      "id": "ld-2026-12-09-1",
+      "id": "ld-2026-12-10-1",
       "tipo": "ordenar",
-      "tema": "verbo-2",
-      "pt": "De onde você vem?",
-      "de": "Woher kommst du?",
+      "tema": "inversao",
+      "pt": "Hoje eu aprendo alemão.",
+      "de": "Heute lerne ich Deutsch.",
       "aceitas": []
     },
     {
-      "id": "ld-2026-12-09-2",
+      "id": "ld-2026-12-10-2",
       "tipo": "lacuna",
-      "tema": "verbo-2",
-      "pt": "O que você faz hoje?",
-      "frase": "Was ___ du heute?",
-      "resposta": "machst",
+      "tema": "conectores",
+      "pt": "Estou cansado, por isso durmo.",
+      "frase": "Ich bin müde, ___ schlafe ich.",
+      "resposta": "deshalb",
       "opcoes": [
-        "machst",
-        "mache",
-        "macht"
+        "deshalb",
+        "aber",
+        "und"
       ],
-      "explicacao": "Com du, o verbo termina em -st: machst."
+      "explicacao": "deshalb = por isso; depois dele o verbo vem logo em seguida."
     },
     {
-      "id": "ld-2026-12-09-3",
-      "tipo": "transformar",
-      "tema": "pergunta-sim-nao",
-      "de": "Du wohnst in Berlin.",
-      "instrucao": "Transforme em pergunta (sim/não)",
-      "resposta": "Wohnst du in Berlin?",
-      "aceitas": []
-    },
-    {
-      "id": "ld-2026-12-09-4",
+      "id": "ld-2026-12-10-3",
       "tipo": "escolher",
-      "tema": "verbo-2",
-      "pergunta": "Qual pergunta está correta?",
+      "tema": "conectores",
+      "pergunta": "Qual frase está correta?",
       "opcoes": [
-        "Wo wohnst du?",
-        "Wo du wohnst?",
-        "Wohnst wo du?"
+        "Ich bin müde, aber ich arbeite.",
+        "Ich bin müde, aber arbeite ich ich.",
+        "Ich müde bin, aber ich arbeite."
       ],
-      "resposta": "Wo wohnst du?"
+      "resposta": "Ich bin müde, aber ich arbeite."
+    },
+    {
+      "id": "ld-2026-12-10-4",
+      "tipo": "transformar",
+      "tema": "inversao",
+      "de": "Ich gehe morgen ins Kino.",
+      "instrucao": "Comece com „Morgen“",
+      "resposta": "Morgen gehe ich ins Kino.",
+      "aceitas": []
     }
   ],
   "revisoes": []

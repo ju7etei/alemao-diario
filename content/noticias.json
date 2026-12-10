@@ -1,6 +1,180 @@
 {
   "noticias": [
     {
+      "id": "2026-12-10-siegmund-wahl",
+      "data": "2026-12-10",
+      "titulo": "Ein AfD-Politiker wird Minister-Präsident",
+      "titulo_pt": "Um político da AfD se torna chefe de governo estadual",
+      "nivel": "A2",
+      "tema": "Política",
+      "paragrafos": [
+        {
+          "de": "In Sachsen-Anhalt gibt es einen neuen Minister-Präsidenten.",
+          "pt": "Na Saxônia-Anhalt há um novo ministro-presidente."
+        },
+        {
+          "de": "Er heißt Ulrich Siegmund und ist von der AfD.",
+          "pt": "Ele se chama Ulrich Siegmund e é da AfD."
+        },
+        {
+          "de": "Der Landtag hat ihn am 8. Dezember gewählt.",
+          "pt": "O parlamento estadual o elegeu em 8 de dezembro."
+        },
+        {
+          "de": "44 Abgeordnete haben für ihn gestimmt. Die AfD hat aber nur 39 Sitze.",
+          "pt": "44 deputados votaram nele. Mas a AfD tem só 39 cadeiras."
+        },
+        {
+          "de": "Die Wahl war geheim. Man weiß nicht, wer noch für ihn war.",
+          "pt": "A eleição foi secreta. Não se sabe quem mais votou nele."
+        },
+        {
+          "de": "Der Bundes-Kanzler Merz sagt: Das ist ein großer Einschnitt.",
+          "pt": "O chanceler federal Merz diz: isso é uma grande ruptura."
+        },
+        {
+          "de": "Viele Menschen haben protestiert.",
+          "pt": "Muitas pessoas protestaram."
+        }
+      ],
+      "glossario": [
+        {
+          "de": "Landtag",
+          "art": "der",
+          "pt": "o parlamento estadual",
+          "pl": "die Landtage"
+        },
+        {
+          "de": "Abgeordnete",
+          "art": "der",
+          "pt": "o deputado",
+          "pl": "die Abgeordneten"
+        },
+        {
+          "de": "Wahl",
+          "art": "die",
+          "pt": "a eleição",
+          "pl": "die Wahlen"
+        },
+        {
+          "de": "Sitz",
+          "art": "der",
+          "pt": "a cadeira (no parlamento)",
+          "pl": "die Sitze"
+        },
+        {
+          "de": "Mehrheit",
+          "art": "die",
+          "pt": "a maioria",
+          "pl": "die Mehrheiten"
+        },
+        {
+          "de": "Kanzler",
+          "art": "der",
+          "pt": "o chanceler",
+          "pl": "die Kanzler"
+        },
+        {
+          "de": "Protest",
+          "art": "der",
+          "pt": "o protesto",
+          "pl": "die Proteste"
+        },
+        {
+          "de": "wählen",
+          "art": null,
+          "pt": "eleger, escolher"
+        },
+        {
+          "de": "geheim",
+          "art": null,
+          "pt": "secreto"
+        },
+        {
+          "de": "protestieren",
+          "art": null,
+          "pt": "protestar"
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "De que partido é Ulrich Siegmund?",
+          "opcoes": [
+            "AfD",
+            "SPD",
+            "CDU"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "Quantos deputados votaram nele?",
+          "opcoes": [
+            "39",
+            "44",
+            "50"
+          ],
+          "resposta": 1
+        },
+        {
+          "pergunta": "Como foi a eleição?",
+          "opcoes": [
+            "Aberta",
+            "Secreta",
+            "Cancelada"
+          ],
+          "resposta": 1
+        }
+      ],
+      "cards": [
+        {
+          "id": "n-2026-12-10-siegmund-1",
+          "de": "Der Landtag hat ihn gewählt.",
+          "pt": "O parlamento estadual o elegeu.",
+          "uso": "Perfeito com haben: hat … gewählt. A palavra „ihn“ é o acusativo de „er“.",
+          "vocab": [
+            {
+              "de": "Landtag",
+              "art": "der",
+              "pt": "o parlamento estadual",
+              "pl": "die Landtage"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-10-siegmund-2",
+          "de": "Die Wahl war geheim.",
+          "pt": "A eleição foi secreta.",
+          "uso": "war = passado de sein (ich war, er war).",
+          "vocab": [
+            {
+              "de": "Wahl",
+              "art": "die",
+              "pt": "a eleição",
+              "pl": "die Wahlen"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-10-siegmund-3",
+          "de": "Viele Menschen haben protestiert.",
+          "pt": "Muitas pessoas protestaram.",
+          "uso": "Menschen é plural: por isso haben, não hat.",
+          "vocab": [
+            {
+              "de": "Mensch",
+              "art": "der",
+              "pt": "a pessoa, o ser humano",
+              "pl": "die Menschen"
+            }
+          ]
+        }
+      ],
+      "fonte": {
+        "nome": "nachrichtenleicht.de",
+        "url": "https://www.nachrichtenleicht.de/siegmund-afd-minister-praesident-100.html"
+      }
+    },
+    {
       "id": "2026-12-09-rente-reform",
       "data": "2026-12-09",
       "titulo": "Die Renten-Reform kommt später",
