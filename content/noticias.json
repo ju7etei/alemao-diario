@@ -1,6 +1,176 @@
 {
   "noticias": [
     {
+      "id": "2026-12-11-mercedes",
+      "data": "2026-12-11",
+      "titulo": "Mercedes-Benz: Mehr arbeiten für das gleiche Geld",
+      "titulo_pt": "Mercedes-Benz: trabalhar mais pelo mesmo dinheiro",
+      "nivel": "A2",
+      "tema": "Economia",
+      "paragrafos": [
+        {
+          "de": "Mercedes-Benz ist eine große Firma. Sie baut Autos.",
+          "pt": "A Mercedes-Benz é uma grande empresa. Ela fabrica carros."
+        },
+        {
+          "de": "Die Firma hat Geld-Sorgen. Sie muss sparen.",
+          "pt": "A empresa tem problemas financeiros. Ela precisa economizar."
+        },
+        {
+          "de": "Viele Arbeits-Plätze sind in Gefahr.",
+          "pt": "Muitos empregos estão em risco."
+        },
+        {
+          "de": "Die Beschäftigten arbeiten jetzt mehr: 37,5 Stunden pro Woche. Vorher waren es 35 Stunden.",
+          "pt": "Os funcionários agora trabalham mais: 37,5 horas por semana. Antes eram 35 horas."
+        },
+        {
+          "de": "Sie bekommen dafür nicht mehr Geld.",
+          "pt": "Por isso, eles não recebem mais dinheiro."
+        },
+        {
+          "de": "Dafür schließt die Firma in Deutschland keine Fabriken. Das gilt bis Ende 2031.",
+          "pt": "Em troca, a empresa não fecha fábricas na Alemanha. Isso vale até o fim de 2031."
+        }
+      ],
+      "glossario": [
+        {
+          "de": "Firma",
+          "art": "die",
+          "pt": "a empresa",
+          "pl": "die Firmen"
+        },
+        {
+          "de": "Fabrik",
+          "art": "die",
+          "pt": "a fábrica",
+          "pl": "die Fabriken"
+        },
+        {
+          "de": "Arbeits-Platz",
+          "art": "der",
+          "pt": "o emprego",
+          "pl": "die Arbeits-Plätze"
+        },
+        {
+          "de": "Beschäftigte",
+          "art": "der",
+          "pt": "o funcionário",
+          "pl": "die Beschäftigten"
+        },
+        {
+          "de": "Stunde",
+          "art": "die",
+          "pt": "a hora",
+          "pl": "die Stunden"
+        },
+        {
+          "de": "Gewerkschaft",
+          "art": "die",
+          "pt": "o sindicato",
+          "pl": "die Gewerkschaften"
+        },
+        {
+          "de": "sparen",
+          "art": null,
+          "pt": "economizar"
+        },
+        {
+          "de": "schließen",
+          "art": null,
+          "pt": "fechar"
+        },
+        {
+          "de": "gelten",
+          "art": null,
+          "pt": "valer"
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "Quantas horas por semana eles vão trabalhar agora?",
+          "opcoes": [
+            "35",
+            "37,5",
+            "40"
+          ],
+          "resposta": 1
+        },
+        {
+          "pergunta": "O que a empresa promete em troca?",
+          "opcoes": [
+            "Mais dinheiro",
+            "Não fechar fábricas na Alemanha",
+            "Carros mais baratos"
+          ],
+          "resposta": 1
+        },
+        {
+          "pergunta": "Por que a empresa quer economizar?",
+          "opcoes": [
+            "Tem problemas financeiros",
+            "Quer abrir fábricas",
+            "Tem poucos carros"
+          ],
+          "resposta": 0
+        }
+      ],
+      "cards": [
+        {
+          "id": "n-2026-12-11-mercedes-1",
+          "de": "Die Firma muss sparen.",
+          "pt": "A empresa precisa economizar.",
+          "uso": "müssen = ter que. O segundo verbo (sparen) vai para o fim da frase.",
+          "vocab": [
+            {
+              "de": "Firma",
+              "art": "die",
+              "pt": "a empresa",
+              "pl": "die Firmen"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-11-mercedes-2",
+          "de": "Wir arbeiten 37,5 Stunden pro Woche.",
+          "pt": "Nós trabalhamos 37,5 horas por semana.",
+          "uso": "pro Woche = por semana.",
+          "vocab": [
+            {
+              "de": "Stunde",
+              "art": "die",
+              "pt": "a hora",
+              "pl": "die Stunden"
+            },
+            {
+              "de": "Woche",
+              "art": "die",
+              "pt": "a semana",
+              "pl": "die Wochen"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-11-mercedes-3",
+          "de": "Die Fabrik bleibt offen.",
+          "pt": "A fábrica continua aberta.",
+          "uso": "bleiben = ficar, continuar. offen = aberto.",
+          "vocab": [
+            {
+              "de": "Fabrik",
+              "art": "die",
+              "pt": "a fábrica",
+              "pl": "die Fabriken"
+            }
+          ]
+        }
+      ],
+      "fonte": {
+        "nome": "nachrichtenleicht.de",
+        "url": "https://www.nachrichtenleicht.de/mercedes-beschaeftigte-arbeiten-laenger-100.html"
+      }
+    },
+    {
       "id": "2026-12-10-siegmund-wahl",
       "data": "2026-12-10",
       "titulo": "Ein AfD-Politiker wird Minister-Präsident",

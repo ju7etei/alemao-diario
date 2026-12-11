@@ -1,56 +1,58 @@
 {
-  "data": "2026-12-10",
-  "foco": "conectores",
-  "mensagem": "Hoje vamos treinar ordem das palavras em frases com aber e deshalb. Pequenas conexões deixam sua fala mais natural!",
+  "data": "2026-12-11",
+  "foco": "pergunta-sim-nao",
+  "mensagem": "Hoje vamos treinar perguntas de sim/não: o verbo vem em primeiro lugar. Uma regra simples que já abre muitas conversas!",
   "escrita": {
-    "de": "Mein Wochenende",
-    "pt": "Escreva 4 frases sobre o seu fim de semana usando am Samstag, dann, aber e deshalb.",
-    "dica": "Am Samstag lerne ich Deutsch. Dann …"
+    "de": "Meine Familie",
+    "pt": "Escreva 4 perguntas para um amigo sobre a família dele (ex.: Hast du Geschwister?).",
+    "dica": "Hast du …? Wohnt dein Bruder …?"
   },
   "texto": null,
   "exercicios": [
     {
-      "id": "ld-2026-12-10-1",
+      "id": "ld-2026-12-11-1",
       "tipo": "ordenar",
-      "tema": "inversao",
-      "pt": "Hoje eu aprendo alemão.",
-      "de": "Heute lerne ich Deutsch.",
+      "tema": "pergunta-sim-nao",
+      "pt": "Você fala alemão?",
+      "de": "Sprichst du Deutsch?",
       "aceitas": []
     },
     {
-      "id": "ld-2026-12-10-2",
+      "id": "ld-2026-12-11-2",
       "tipo": "lacuna",
-      "tema": "conectores",
-      "pt": "Estou cansado, por isso durmo.",
-      "frase": "Ich bin müde, ___ schlafe ich.",
-      "resposta": "deshalb",
+      "tema": "pergunta-sim-nao",
+      "pt": "Você mora em Berlim?",
+      "frase": "___ du in Berlin?",
+      "resposta": "Wohnst",
       "opcoes": [
-        "deshalb",
-        "aber",
-        "und"
+        "Wohnst",
+        "Wohne",
+        "Wohnt"
       ],
-      "explicacao": "deshalb = por isso; depois dele o verbo vem logo em seguida."
+      "explicacao": "Na pergunta de sim/não o verbo vem primeiro; com du, termina em -st."
     },
     {
-      "id": "ld-2026-12-10-3",
+      "id": "ld-2026-12-11-3",
       "tipo": "escolher",
-      "tema": "conectores",
+      "tema": "pergunta-sim-nao",
       "pergunta": "Qual frase está correta?",
       "opcoes": [
-        "Ich bin müde, aber ich arbeite.",
-        "Ich bin müde, aber arbeite ich ich.",
-        "Ich müde bin, aber ich arbeite."
+        "Kommst du aus Brasilien?",
+        "Du kommst aus Brasilien?",
+        "Aus Brasilien du kommst?"
       ],
-      "resposta": "Ich bin müde, aber ich arbeite."
+      "resposta": "Kommst du aus Brasilien?"
     },
     {
-      "id": "ld-2026-12-10-4",
+      "id": "ld-2026-12-11-4",
       "tipo": "transformar",
-      "tema": "inversao",
-      "de": "Ich gehe morgen ins Kino.",
-      "instrucao": "Comece com „Morgen“",
-      "resposta": "Morgen gehe ich ins Kino.",
-      "aceitas": []
+      "tema": "pergunta-sim-nao",
+      "de": "Du arbeitest heute.",
+      "instrucao": "Transforme em pergunta (sim/não)",
+      "resposta": "Arbeitest du heute?",
+      "aceitas": [
+        "Arbeitest du heute"
+      ]
     }
   ],
   "revisoes": []
