@@ -1,0 +1,360 @@
+{
+  "unidade": "u05",
+  "cards": [
+    {
+      "id": "u05-001",
+      "de": "Ich habe einen Hund.",
+      "pt": "Eu tenho um cachorro.",
+      "uso": "der Hund → einen Hund (masculino muda).",
+      "vocab": [
+        {
+          "de": "Hund",
+          "art": "der",
+          "pt": "o cachorro",
+          "pl": "die Hunde"
+        }
+      ]
+    },
+    {
+      "id": "u05-002",
+      "de": "Ich habe eine Katze.",
+      "pt": "Eu tenho uma gata.",
+      "uso": "die Katze → eine Katze (feminino não muda).",
+      "vocab": [
+        {
+          "de": "Katze",
+          "art": "die",
+          "pt": "a gata",
+          "pl": "die Katzen"
+        }
+      ]
+    },
+    {
+      "id": "u05-003",
+      "de": "Ich habe ein Auto.",
+      "pt": "Eu tenho um carro.",
+      "uso": "das Auto → ein Auto (neutro não muda).",
+      "vocab": [
+        {
+          "de": "Auto",
+          "art": "das",
+          "pt": "o carro",
+          "pl": "die Autos"
+        }
+      ]
+    },
+    {
+      "id": "u05-004",
+      "de": "Ich brauche einen Kaffee.",
+      "pt": "Eu preciso de um café.",
+      "uso": "brauchen + acusativo: der Kaffee → einen Kaffee.",
+      "vocab": [
+        {
+          "de": "Kaffee",
+          "art": "der",
+          "pt": "o café",
+          "pl": "die Kaffees"
+        }
+      ]
+    },
+    {
+      "id": "u05-005",
+      "de": "Ich brauche eine Tasche.",
+      "pt": "Eu preciso de uma bolsa.",
+      "uso": "Feminino: eine não muda.",
+      "vocab": [
+        {
+          "de": "Tasche",
+          "art": "die",
+          "pt": "a bolsa",
+          "pl": "die Taschen"
+        }
+      ]
+    },
+    {
+      "id": "u05-006",
+      "de": "Ich brauche ein Buch.",
+      "pt": "Eu preciso de um livro.",
+      "uso": "Neutro: ein não muda.",
+      "vocab": [
+        {
+          "de": "Buch",
+          "art": "das",
+          "pt": "o livro",
+          "pl": "die Bücher"
+        }
+      ]
+    },
+    {
+      "id": "u05-007",
+      "de": "Der Hund ist klein.",
+      "pt": "O cachorro é pequeno.",
+      "uso": "Sujeito = nominativo: der fica der."
+    },
+    {
+      "id": "u05-008",
+      "de": "Ich sehe den Hund.",
+      "pt": "Eu vejo o cachorro.",
+      "uso": "Objeto direto: der → den."
+    },
+    {
+      "id": "u05-009",
+      "de": "Ich kaufe den Apfel.",
+      "pt": "Eu compro a maçã.",
+      "uso": "der Apfel → den Apfel.",
+      "vocab": [
+        {
+          "de": "Apfel",
+          "art": "der",
+          "pt": "a maçã",
+          "pl": "die Äpfel"
+        }
+      ]
+    },
+    {
+      "id": "u05-010",
+      "de": "Ich kaufe das Brot.",
+      "pt": "Eu compro o pão.",
+      "uso": "das não muda no acusativo.",
+      "vocab": [
+        {
+          "de": "Brot",
+          "art": "das",
+          "pt": "o pão",
+          "pl": "die Brote"
+        }
+      ]
+    },
+    {
+      "id": "u05-011",
+      "de": "Ich kaufe die Tasche.",
+      "pt": "Eu compro a bolsa.",
+      "uso": "die não muda no acusativo."
+    },
+    {
+      "id": "u05-012",
+      "de": "Wir haben einen Tisch.",
+      "pt": "Nós temos uma mesa.",
+      "uso": "der Tisch → einen Tisch.",
+      "vocab": [
+        {
+          "de": "Tisch",
+          "art": "der",
+          "pt": "a mesa",
+          "pl": "die Tische"
+        }
+      ]
+    },
+    {
+      "id": "u05-013",
+      "de": "Hast du einen Bruder?",
+      "pt": "Você tem um irmão?",
+      "uso": "der Bruder → einen Bruder.",
+      "vocab": [
+        {
+          "de": "Bruder",
+          "art": "der",
+          "pt": "o irmão",
+          "pl": "die Brüder"
+        }
+      ]
+    },
+    {
+      "id": "u05-014",
+      "de": "Ja, ich habe einen Bruder.",
+      "pt": "Sim, eu tenho um irmão.",
+      "uso": "Resposta com einen."
+    },
+    {
+      "id": "u05-015",
+      "de": "Es gibt einen Bus.",
+      "pt": "Existe um ônibus.",
+      "uso": "es gibt + acusativo: einen Bus.",
+      "vocab": [
+        {
+          "de": "Bus",
+          "art": "der",
+          "pt": "o ônibus",
+          "pl": "die Busse"
+        }
+      ]
+    },
+    {
+      "id": "u05-016",
+      "de": "Gibt es hier einen Supermarkt?",
+      "pt": "Tem um supermercado aqui?",
+      "uso": "es gibt = há/existe; o masculino leva einen.",
+      "vocab": [
+        {
+          "de": "Supermarkt",
+          "art": "der",
+          "pt": "o supermercado",
+          "pl": "die Supermärkte"
+        }
+      ]
+    },
+    {
+      "id": "u05-017",
+      "de": "Es gibt hier eine Bäckerei.",
+      "pt": "Tem uma padaria aqui.",
+      "uso": "Feminino: eine não muda.",
+      "vocab": [
+        {
+          "de": "Bäckerei",
+          "art": "die",
+          "pt": "a padaria",
+          "pl": "die Bäckereien"
+        }
+      ]
+    },
+    {
+      "id": "u05-018",
+      "de": "Es gibt hier ein Café.",
+      "pt": "Tem um café aqui.",
+      "uso": "Neutro: ein não muda.",
+      "vocab": [
+        {
+          "de": "Café",
+          "art": "das",
+          "pt": "o café (lugar)",
+          "pl": "die Cafés"
+        }
+      ]
+    },
+    {
+      "id": "u05-019",
+      "de": "Ich möchte einen Tee, bitte.",
+      "pt": "Eu gostaria de um chá, por favor.",
+      "uso": "möchte + acusativo: einen Tee.",
+      "vocab": [
+        {
+          "de": "Tee",
+          "art": "der",
+          "pt": "o chá",
+          "pl": "die Tees"
+        }
+      ]
+    },
+    {
+      "id": "u05-020",
+      "de": "Ich suche den Bahnhof.",
+      "pt": "Eu procuro a estação de trem.",
+      "uso": "suchen + acusativo: den Bahnhof.",
+      "vocab": [
+        {
+          "de": "Bahnhof",
+          "art": "der",
+          "pt": "a estação de trem",
+          "pl": "die Bahnhöfe"
+        }
+      ]
+    },
+    {
+      "id": "u05-021",
+      "de": "Wo ist der Bahnhof?",
+      "pt": "Onde fica a estação de trem?",
+      "uso": "Com ist (sein), o sujeito fica no nominativo: der."
+    },
+    {
+      "id": "u05-022",
+      "de": "Ich trinke einen Kaffee.",
+      "pt": "Eu tomo um café.",
+      "uso": "trinken + acusativo."
+    },
+    {
+      "id": "u05-023",
+      "de": "Ich esse einen Apfel.",
+      "pt": "Eu como uma maçã.",
+      "uso": "essen + acusativo."
+    },
+    {
+      "id": "u05-024",
+      "de": "Ich lese ein Buch.",
+      "pt": "Eu leio um livro.",
+      "uso": "Neutro não muda."
+    },
+    {
+      "id": "u05-025",
+      "de": "Er hat einen Computer.",
+      "pt": "Ele tem um computador.",
+      "uso": "der Computer → einen Computer.",
+      "vocab": [
+        {
+          "de": "Computer",
+          "art": "der",
+          "pt": "o computador",
+          "pl": "die Computer"
+        }
+      ]
+    },
+    {
+      "id": "u05-026",
+      "de": "Sie hat eine Wohnung.",
+      "pt": "Ela tem um apartamento.",
+      "uso": "Feminino: eine.",
+      "vocab": [
+        {
+          "de": "Wohnung",
+          "art": "die",
+          "pt": "o apartamento",
+          "pl": "die Wohnungen"
+        }
+      ]
+    },
+    {
+      "id": "u05-027",
+      "de": "Ich kenne den Mann.",
+      "pt": "Eu conheço o homem.",
+      "uso": "der Mann → den Mann.",
+      "vocab": [
+        {
+          "de": "Mann",
+          "art": "der",
+          "pt": "o homem",
+          "pl": "die Männer"
+        }
+      ]
+    },
+    {
+      "id": "u05-028",
+      "de": "Ich mag die Stadt.",
+      "pt": "Eu gosto da cidade.",
+      "uso": "die Stadt não muda.",
+      "vocab": [
+        {
+          "de": "Stadt",
+          "art": "die",
+          "pt": "a cidade",
+          "pl": "die Städte"
+        }
+      ]
+    },
+    {
+      "id": "u05-029",
+      "de": "Wir brauchen einen Termin.",
+      "pt": "Nós precisamos de um horário marcado.",
+      "uso": "der Termin → einen Termin.",
+      "vocab": [
+        {
+          "de": "Termin",
+          "art": "der",
+          "pt": "o horário marcado",
+          "pl": "die Termine"
+        }
+      ]
+    },
+    {
+      "id": "u05-030",
+      "de": "Das Wasser ist kalt.",
+      "pt": "A água está fria.",
+      "uso": "Sujeito = nominativo: das Wasser.",
+      "vocab": [
+        {
+          "de": "Wasser",
+          "art": "das",
+          "pt": "a água"
+        }
+      ]
+    }
+  ]
+}

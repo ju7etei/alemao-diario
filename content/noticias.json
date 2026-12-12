@@ -1,6 +1,175 @@
 {
   "noticias": [
     {
+      "id": "2026-12-12-eisenkot-israel",
+      "data": "2026-12-12",
+      "titulo": "Israel hat einen neuen Regierungschef",
+      "titulo_pt": "Israel tem um novo chefe de governo",
+      "nivel": "A2",
+      "tema": "Geopolítica",
+      "paragrafos": [
+        {
+          "de": "In Israel gibt es einen neuen Regierungschef. Er heißt Gadi Eisenkot.",
+          "pt": "Em Israel há um novo chefe de governo. Ele se chama Gadi Eisenkot."
+        },
+        {
+          "de": "Vorher war Benjamin Netanjahu Regierungschef. Eisenkot will eine andere Politik machen.",
+          "pt": "Antes, Benjamin Netanjahu era o chefe de governo. Eisenkot quer fazer uma política diferente."
+        },
+        {
+          "de": "Das gilt vor allem für die Sicherheit. Er will auch den Angriff vom 7. Oktober 2023 untersuchen.",
+          "pt": "Isso vale sobretudo para a segurança. Ele também quer investigar o ataque de 7 de outubro de 2023."
+        },
+        {
+          "de": "Damals hat die Hamas Israel angegriffen. Danach gab es Krieg im Gazastreifen.",
+          "pt": "Naquela época, o Hamas atacou Israel. Depois houve guerra na Faixa de Gaza."
+        },
+        {
+          "de": "Die neue Regierung hat im Parlament keine Mehrheit. Sie braucht Hilfe von anderen Parteien.",
+          "pt": "O novo governo não tem maioria no Parlamento. Precisa da ajuda de outros partidos."
+        },
+        {
+          "de": "Netanjahu ist gegen die neue Regierung. Seine Anhänger sollen demonstrieren.",
+          "pt": "Netanjahu é contra o novo governo. Seus apoiadores devem fazer manifestações."
+        }
+      ],
+      "glossario": [
+        {
+          "de": "Regierungschef",
+          "art": "der",
+          "pt": "o chefe de governo",
+          "pl": "die Regierungschefs"
+        },
+        {
+          "de": "Regierung",
+          "art": "die",
+          "pt": "o governo",
+          "pl": "die Regierungen"
+        },
+        {
+          "de": "Sicherheit",
+          "art": "die",
+          "pt": "a segurança"
+        },
+        {
+          "de": "Angriff",
+          "art": "der",
+          "pt": "o ataque",
+          "pl": "die Angriffe"
+        },
+        {
+          "de": "Krieg",
+          "art": "der",
+          "pt": "a guerra",
+          "pl": "die Kriege"
+        },
+        {
+          "de": "Mehrheit",
+          "art": "die",
+          "pt": "a maioria",
+          "pl": "die Mehrheiten"
+        },
+        {
+          "de": "Partei",
+          "art": "die",
+          "pt": "o partido",
+          "pl": "die Parteien"
+        },
+        {
+          "de": "Anhänger",
+          "art": "der",
+          "pt": "o apoiador",
+          "pl": "die Anhänger"
+        },
+        {
+          "de": "untersuchen",
+          "art": null,
+          "pt": "investigar"
+        },
+        {
+          "de": "demonstrieren",
+          "art": null,
+          "pt": "fazer manifestação"
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "Quem é o novo chefe de governo de Israel?",
+          "opcoes": [
+            "Gadi Eisenkot",
+            "Benjamin Netanjahu",
+            "Lars Klingbeil"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "O que Eisenkot quer investigar?",
+          "opcoes": [
+            "O ataque de 7 de outubro de 2023",
+            "Os preços dos combustíveis",
+            "A eleição na Alemanha"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "Qual é o problema do novo governo no Parlamento?",
+          "opcoes": [
+            "Não tem maioria",
+            "Não tem prédio",
+            "Não tem ministros"
+          ],
+          "resposta": 0
+        }
+      ],
+      "cards": [
+        {
+          "id": "n-2026-12-12-eisenkot-1",
+          "de": "Israel hat einen neuen Regierungschef.",
+          "pt": "Israel tem um novo chefe de governo.",
+          "uso": "neu + artigo indefinido masculino no acusativo: einen neuen.",
+          "vocab": [
+            {
+              "de": "Regierungschef",
+              "art": "der",
+              "pt": "o chefe de governo",
+              "pl": "die Regierungschefs"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-12-eisenkot-2",
+          "de": "Die Regierung hat keine Mehrheit.",
+          "pt": "O governo não tem maioria.",
+          "uso": "keine Mehrheit: negação de substantivo feminino.",
+          "vocab": [
+            {
+              "de": "Mehrheit",
+              "art": "die",
+              "pt": "a maioria",
+              "pl": "die Mehrheiten"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-12-eisenkot-3",
+          "de": "Er will eine andere Politik machen.",
+          "pt": "Ele quer fazer uma política diferente.",
+          "uso": "will (querer) + infinitivo no fim da frase.",
+          "vocab": [
+            {
+              "de": "Politik",
+              "art": "die",
+              "pt": "a política"
+            }
+          ]
+        }
+      ],
+      "fonte": {
+        "nome": "nachrichtenleicht.de",
+        "url": "https://www.nachrichtenleicht.de/eisenkot-israel-regierungschef-100.html"
+      }
+    },
+    {
       "id": "2026-12-11-mercedes",
       "data": "2026-12-11",
       "titulo": "Mercedes-Benz: Mehr arbeiten für das gleiche Geld",

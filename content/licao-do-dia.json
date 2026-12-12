@@ -1,57 +1,56 @@
 {
-  "data": "2026-12-11",
-  "foco": "pergunta-sim-nao",
-  "mensagem": "Hoje vamos treinar perguntas de sim/não: o verbo vem em primeiro lugar. Uma regra simples que já abre muitas conversas!",
+  "data": "2026-12-12",
+  "foco": "acusativo",
+  "mensagem": "Hoje começa a unidade 5: só o masculino muda no acusativo (der → den, ein → einen). Decore isso e você já fala muito mais!",
   "escrita": {
-    "de": "Meine Familie",
-    "pt": "Escreva 4 perguntas para um amigo sobre a família dele (ex.: Hast du Geschwister?).",
-    "dica": "Hast du …? Wohnt dein Bruder …?"
+    "de": "Meine Wohnung",
+    "pt": "Escreva 4 frases sobre o que você tem em casa (ex.: Ich habe einen Tisch).",
+    "dica": "Ich habe einen … / eine … / ein …"
   },
   "texto": null,
   "exercicios": [
     {
-      "id": "ld-2026-12-11-1",
+      "id": "ld-2026-12-12-1",
       "tipo": "ordenar",
-      "tema": "pergunta-sim-nao",
-      "pt": "Você fala alemão?",
-      "de": "Sprichst du Deutsch?",
+      "tema": "acusativo",
+      "pt": "Eu preciso de um café.",
+      "de": "Ich brauche einen Kaffee.",
       "aceitas": []
     },
     {
-      "id": "ld-2026-12-11-2",
+      "id": "ld-2026-12-12-2",
       "tipo": "lacuna",
-      "tema": "pergunta-sim-nao",
-      "pt": "Você mora em Berlim?",
-      "frase": "___ du in Berlin?",
-      "resposta": "Wohnst",
+      "tema": "acusativo",
+      "pt": "Eu tenho um irmão.",
+      "frase": "Ich habe ___ Bruder.",
+      "resposta": "einen",
       "opcoes": [
-        "Wohnst",
-        "Wohne",
-        "Wohnt"
+        "einen",
+        "ein",
+        "eine"
       ],
-      "explicacao": "Na pergunta de sim/não o verbo vem primeiro; com du, termina em -st."
+      "explicacao": "der Bruder é masculino; no acusativo ein → einen."
     },
     {
-      "id": "ld-2026-12-11-3",
+      "id": "ld-2026-12-12-3",
       "tipo": "escolher",
-      "tema": "pergunta-sim-nao",
+      "tema": "acusativo",
       "pergunta": "Qual frase está correta?",
       "opcoes": [
-        "Kommst du aus Brasilien?",
-        "Du kommst aus Brasilien?",
-        "Aus Brasilien du kommst?"
+        "Ich kaufe den Apfel.",
+        "Ich kaufe der Apfel.",
+        "Ich kaufe das Apfel."
       ],
-      "resposta": "Kommst du aus Brasilien?"
+      "resposta": "Ich kaufe den Apfel."
     },
     {
-      "id": "ld-2026-12-11-4",
-      "tipo": "transformar",
-      "tema": "pergunta-sim-nao",
-      "de": "Du arbeitest heute.",
-      "instrucao": "Transforme em pergunta (sim/não)",
-      "resposta": "Arbeitest du heute?",
+      "id": "ld-2026-12-12-4",
+      "tipo": "traduzir",
+      "tema": "acusativo",
+      "pt": "Tem uma padaria aqui.",
+      "de": "Es gibt hier eine Bäckerei.",
       "aceitas": [
-        "Arbeitest du heute"
+        "Hier gibt es eine Bäckerei."
       ]
     }
   ],

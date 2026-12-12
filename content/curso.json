@@ -33,7 +33,9 @@
     {
       "id": "u05",
       "titulo": "Artigos e casos: nominativo e acusativo",
-      "disponivel": false
+      "disponivel": true,
+      "arquivo": "content/unidades/u05-artigos-casos.json",
+      "cards": "content/cards/u05.json"
     },
     {
       "id": "u06",
@@ -73,6 +75,8 @@
     "negacao": "Negação",
     "vocabulario": "Vocabulário",
     "compreensao": "Compreensão de texto",
-    "ditado": "Ditado (ouvir e escrever)"
+    "ditado": "Ditado (ouvir e escrever)",
+    "acusativo": "Acusativo (den, einen)",
+    "artigos": "Artigos der/die/das"
   }
 }

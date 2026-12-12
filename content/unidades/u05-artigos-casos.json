@@ -1,0 +1,449 @@
+{
+  "id": "u05",
+  "titulo": "Artigos e casos: nominativo e acusativo",
+  "resumo": "Quem faz a ação e quem recebe a ação: só o masculino muda (der → den, ein → einen).",
+  "gramatica": [
+    {
+      "titulo": "Nominativo: o sujeito",
+      "explicacao": "O <b>sujeito</b> (quem faz a ação ou de quem se fala) fica no <b>nominativo</b>: <b>der</b> / <b>die</b> / <b>das</b> e <b>ein</b> / <b>eine</b> / <b>ein</b>. É a forma que você vê no dicionário.",
+      "tabela": [
+        [
+          "gênero",
+          "definido",
+          "indefinido"
+        ],
+        [
+          "masculino",
+          "der Hund",
+          "ein Hund"
+        ],
+        [
+          "feminino",
+          "die Katze",
+          "eine Katze"
+        ],
+        [
+          "neutro",
+          "das Auto",
+          "ein Auto"
+        ],
+        [
+          "plural",
+          "die Hunde",
+          "– (sem artigo)"
+        ]
+      ],
+      "exemplos": [
+        {
+          "de": "Der Hund ist klein.",
+          "pt": "O cachorro é pequeno."
+        },
+        {
+          "de": "Das Wasser ist kalt.",
+          "pt": "A água está fria."
+        }
+      ],
+      "dica": "Depois de sein (ser/estar) também usamos o nominativo: Das ist ein Hund."
+    },
+    {
+      "titulo": "Acusativo: o objeto direto",
+      "explicacao": "O <b>objeto direto</b> (o que alguém tem, vê, compra, precisa) vai para o <b>acusativo</b>. Só o <b>masculino</b> muda: <b>der → den</b> e <b>ein → einen</b>. Feminino, neutro e plural ficam iguais.",
+      "tabela": [
+        [
+          "gênero",
+          "nominativo",
+          "acusativo"
+        ],
+        [
+          "masculino",
+          "der / ein Hund",
+          "den / einen Hund"
+        ],
+        [
+          "feminino",
+          "die / eine Katze",
+          "die / eine Katze"
+        ],
+        [
+          "neutro",
+          "das / ein Auto",
+          "das / ein Auto"
+        ],
+        [
+          "plural",
+          "die Hunde",
+          "die Hunde"
+        ]
+      ],
+      "exemplos": [
+        {
+          "de": "Ich sehe den Hund.",
+          "pt": "Eu vejo o cachorro."
+        },
+        {
+          "de": "Ich kaufe eine Tasche.",
+          "pt": "Eu compro uma bolsa."
+        }
+      ],
+      "dica": "Truque: decore só o masculino. Der Mann → Ich kenne den Mann. As outras formas você já sabe!"
+    },
+    {
+      "titulo": "Verbos que pedem acusativo: haben, brauchen, es gibt",
+      "explicacao": "Com <b>haben</b> (ter), <b>brauchen</b> (precisar), <b>suchen</b> (procurar), <b>kaufen</b> (comprar) e <b>es gibt</b> (há, existe) o objeto vai para o acusativo. Lembre: o verbo continua na posição 2.",
+      "tabela": [
+        [
+          "verbo",
+          "exemplo",
+          "significado"
+        ],
+        [
+          "haben",
+          "Ich habe einen Bruder.",
+          "Eu tenho um irmão."
+        ],
+        [
+          "brauchen",
+          "Ich brauche einen Kaffee.",
+          "Eu preciso de um café."
+        ],
+        [
+          "suchen",
+          "Ich suche den Bahnhof.",
+          "Eu procuro a estação."
+        ],
+        [
+          "es gibt",
+          "Es gibt einen Bus.",
+          "Existe um ônibus."
+        ]
+      ],
+      "exemplos": [
+        {
+          "de": "Gibt es hier einen Supermarkt?",
+          "pt": "Tem um supermercado aqui?"
+        },
+        {
+          "de": "Wir brauchen einen Termin.",
+          "pt": "Nós precisamos de um horário marcado."
+        }
+      ],
+      "dica": "Em es gibt, o „es“ é só um sujeito de enfeite; o que existe é o objeto, por isso einen Bus."
+    }
+  ],
+  "texto": {
+    "titulo": "Im Café",
+    "titulo_pt": "No café",
+    "linhas": [
+      {
+        "quem": "Ana",
+        "de": "Guten Tag! Ich möchte einen Kaffee, bitte.",
+        "pt": "Bom dia! Eu gostaria de um café, por favor."
+      },
+      {
+        "quem": "Paul",
+        "de": "Gern. Möchten Sie auch einen Kuchen?",
+        "pt": "Com prazer. A senhora também quer um bolo?"
+      },
+      {
+        "quem": "Ana",
+        "de": "Ja, ich nehme den Apfelkuchen.",
+        "pt": "Sim, eu pego o bolo de maçã."
+      },
+      {
+        "quem": "Paul",
+        "de": "Und ein Wasser?",
+        "pt": "E uma água?"
+      },
+      {
+        "quem": "Ana",
+        "de": "Nein, danke. Ich brauche nur einen Tisch.",
+        "pt": "Não, obrigada. Eu só preciso de uma mesa."
+      },
+      {
+        "quem": "Paul",
+        "de": "Es gibt einen Tisch am Fenster.",
+        "pt": "Tem uma mesa na janela."
+      },
+      {
+        "quem": "Ana",
+        "de": "Super, danke!",
+        "pt": "Ótimo, obrigada!"
+      }
+    ],
+    "perguntas": [
+      {
+        "pergunta": "O que Ana pede para beber?",
+        "opcoes": [
+          "Um café",
+          "Um chá",
+          "Uma água"
+        ],
+        "resposta": 0
+      },
+      {
+        "pergunta": "Qual bolo Ana escolhe?",
+        "opcoes": [
+          "De maçã",
+          "De chocolate",
+          "De queijo"
+        ],
+        "resposta": 0
+      },
+      {
+        "pergunta": "O que Ana precisa?",
+        "opcoes": [
+          "Uma mesa",
+          "Um livro",
+          "Uma bolsa"
+        ],
+        "resposta": 0
+      }
+    ]
+  },
+  "exercicios": [
+    {
+      "tipo": "ordenar",
+      "tema": "acusativo",
+      "pt": "Eu tenho um cachorro.",
+      "de": "Ich habe einen Hund.",
+      "aceitas": [],
+      "id": "u05-e01"
+    },
+    {
+      "tipo": "ordenar",
+      "tema": "acusativo",
+      "pt": "Eu preciso de um café.",
+      "de": "Ich brauche einen Kaffee.",
+      "aceitas": [],
+      "id": "u05-e02"
+    },
+    {
+      "tipo": "ordenar",
+      "tema": "acusativo",
+      "pt": "Hoje eu compro o pão.",
+      "de": "Heute kaufe ich das Brot.",
+      "aceitas": [
+        "Ich kaufe heute das Brot."
+      ],
+      "id": "u05-e03"
+    },
+    {
+      "tipo": "ordenar",
+      "tema": "acusativo",
+      "pt": "Você tem um irmão?",
+      "de": "Hast du einen Bruder?",
+      "aceitas": [],
+      "id": "u05-e04"
+    },
+    {
+      "tipo": "ordenar",
+      "tema": "acusativo",
+      "pt": "Tem um supermercado aqui?",
+      "de": "Gibt es hier einen Supermarkt?",
+      "aceitas": [],
+      "id": "u05-e05"
+    },
+    {
+      "tipo": "lacuna",
+      "tema": "acusativo",
+      "pt": "Eu tenho um cachorro.",
+      "frase": "Ich habe ___ Hund.",
+      "resposta": "einen",
+      "opcoes": [
+        "einen",
+        "ein",
+        "eine"
+      ],
+      "explicacao": "der Hund é masculino; no acusativo ein → einen.",
+      "id": "u05-e06"
+    },
+    {
+      "tipo": "lacuna",
+      "tema": "acusativo",
+      "pt": "Eu tenho uma gata.",
+      "frase": "Ich habe ___ Katze.",
+      "resposta": "eine",
+      "opcoes": [
+        "eine",
+        "einen",
+        "ein"
+      ],
+      "explicacao": "die Katze é feminino; eine não muda.",
+      "id": "u05-e07"
+    },
+    {
+      "tipo": "lacuna",
+      "tema": "acusativo",
+      "pt": "Eu tenho um carro.",
+      "frase": "Ich habe ___ Auto.",
+      "resposta": "ein",
+      "opcoes": [
+        "ein",
+        "einen",
+        "eine"
+      ],
+      "explicacao": "das Auto é neutro; ein não muda.",
+      "id": "u05-e08"
+    },
+    {
+      "tipo": "lacuna",
+      "tema": "acusativo",
+      "pt": "Eu vejo o homem.",
+      "frase": "Ich sehe ___ Mann.",
+      "resposta": "den",
+      "opcoes": [
+        "den",
+        "der",
+        "das"
+      ],
+      "explicacao": "der Mann é masculino; no acusativo der → den.",
+      "id": "u05-e09"
+    },
+    {
+      "tipo": "lacuna",
+      "tema": "artigos",
+      "pt": "O ônibus está aqui.",
+      "frase": "___ Bus ist hier.",
+      "resposta": "Der",
+      "opcoes": [
+        "Der",
+        "Den",
+        "Das"
+      ],
+      "explicacao": "Sujeito = nominativo, então Der Bus.",
+      "id": "u05-e10"
+    },
+    {
+      "tipo": "lacuna",
+      "tema": "acusativo",
+      "pt": "Tem uma padaria aqui.",
+      "frase": "Es gibt hier ___ Bäckerei.",
+      "resposta": "eine",
+      "opcoes": [
+        "eine",
+        "einen",
+        "ein"
+      ],
+      "explicacao": "die Bäckerei é feminino: eine.",
+      "id": "u05-e11"
+    },
+    {
+      "tipo": "escolher",
+      "tema": "acusativo",
+      "pergunta": "Qual frase está correta?",
+      "opcoes": [
+        "Ich brauche einen Tisch.",
+        "Ich brauche ein Tisch.",
+        "Ich brauche eine Tisch."
+      ],
+      "resposta": "Ich brauche einen Tisch.",
+      "id": "u05-e12"
+    },
+    {
+      "tipo": "escolher",
+      "tema": "acusativo",
+      "pergunta": "Qual frase está correta?",
+      "opcoes": [
+        "Ich suche den Bahnhof.",
+        "Ich suche der Bahnhof.",
+        "Ich suche das Bahnhof."
+      ],
+      "resposta": "Ich suche den Bahnhof.",
+      "id": "u05-e13"
+    },
+    {
+      "tipo": "escolher",
+      "tema": "artigos",
+      "pergunta": "Qual frase está correta?",
+      "opcoes": [
+        "Der Kaffee ist heiß.",
+        "Den Kaffee ist heiß.",
+        "Einen Kaffee ist heiß."
+      ],
+      "resposta": "Der Kaffee ist heiß.",
+      "id": "u05-e14"
+    },
+    {
+      "tipo": "escolher",
+      "tema": "acusativo",
+      "pergunta": "Qual artigo muda no acusativo?",
+      "opcoes": [
+        "der → den",
+        "die → den",
+        "das → den"
+      ],
+      "resposta": "der → den",
+      "id": "u05-e15"
+    },
+    {
+      "tipo": "traduzir",
+      "tema": "acusativo",
+      "pt": "Eu preciso de uma bolsa.",
+      "de": "Ich brauche eine Tasche.",
+      "aceitas": [],
+      "id": "u05-e16"
+    },
+    {
+      "tipo": "traduzir",
+      "tema": "acusativo",
+      "pt": "Eu compro um livro.",
+      "de": "Ich kaufe ein Buch.",
+      "aceitas": [],
+      "id": "u05-e17"
+    },
+    {
+      "tipo": "traduzir",
+      "tema": "acusativo",
+      "pt": "Ele tem um computador.",
+      "de": "Er hat einen Computer.",
+      "aceitas": [],
+      "id": "u05-e18"
+    },
+    {
+      "tipo": "traduzir",
+      "tema": "acusativo",
+      "pt": "Tem um café aqui.",
+      "de": "Es gibt hier ein Café.",
+      "aceitas": [
+        "Hier gibt es ein Café."
+      ],
+      "id": "u05-e19"
+    },
+    {
+      "tipo": "transformar",
+      "tema": "acusativo",
+      "de": "Ich habe einen Bruder.",
+      "instrucao": "Transforme em pergunta (sim/não)",
+      "resposta": "Habe ich einen Bruder?",
+      "aceitas": [],
+      "id": "u05-e20"
+    },
+    {
+      "tipo": "transformar",
+      "tema": "acusativo",
+      "de": "Du hast einen Hund.",
+      "instrucao": "Transforme em pergunta (sim/não)",
+      "resposta": "Hast du einen Hund?",
+      "aceitas": [],
+      "id": "u05-e21"
+    },
+    {
+      "tipo": "transformar",
+      "tema": "acusativo",
+      "de": "Ich kaufe das Brot.",
+      "instrucao": "Comece a frase com „Heute“",
+      "resposta": "Heute kaufe ich das Brot.",
+      "aceitas": [],
+      "id": "u05-e22"
+    },
+    {
+      "tipo": "transformar",
+      "tema": "acusativo",
+      "de": "Es gibt einen Bus.",
+      "instrucao": "Transforme em pergunta (sim/não)",
+      "resposta": "Gibt es einen Bus?",
+      "aceitas": [],
+      "id": "u05-e23"
+    }
+  ]
+}
