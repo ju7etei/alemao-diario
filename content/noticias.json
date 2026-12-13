@@ -1,6 +1,171 @@
 {
   "noticias": [
     {
+      "id": "2026-12-13-proteste-afd",
+      "data": "2026-12-13",
+      "titulo": "Proteste gegen die AfD in vielen Städten",
+      "titulo_pt": "Protestos contra a AfD em muitas cidades",
+      "nivel": "A2",
+      "tema": "Política",
+      "paragrafos": [
+        {
+          "de": "In vielen Städten gab es Demonstrationen. Die Menschen sind gegen die AfD.",
+          "pt": "Em muitas cidades houve manifestações. As pessoas são contra a AfD."
+        },
+        {
+          "de": "Die größte Kundgebung war in Berlin, am Brandenburger Tor.",
+          "pt": "O maior ato foi em Berlim, no Portão de Brandemburgo."
+        },
+        {
+          "de": "Auch in Hamburg, München und Leipzig gab es Proteste.",
+          "pt": "Também em Hamburgo, Munique e Leipzig houve protestos."
+        },
+        {
+          "de": "Der Grund: Die AfD stellt jetzt einen Ministerpräsidenten. Er heißt Ulrich Siegmund.",
+          "pt": "O motivo: a AfD agora tem um governador (ministro-presidente). Ele se chama Ulrich Siegmund."
+        },
+        {
+          "de": "Das ist neu in Deutschland. Das Land ist Sachsen-Anhalt.",
+          "pt": "Isso é novo na Alemanha. O estado é a Saxônia-Anhalt."
+        },
+        {
+          "de": "Die Organisatoren sagen: Wir wollen die Demokratie verteidigen.",
+          "pt": "Os organizadores dizem: queremos defender a democracia."
+        }
+      ],
+      "glossario": [
+        {
+          "de": "Demonstration",
+          "art": "die",
+          "pt": "a manifestação",
+          "pl": "die Demonstrationen"
+        },
+        {
+          "de": "Kundgebung",
+          "art": "die",
+          "pt": "o ato público",
+          "pl": "die Kundgebungen"
+        },
+        {
+          "de": "Stadt",
+          "art": "die",
+          "pt": "a cidade",
+          "pl": "die Städte"
+        },
+        {
+          "de": "Ministerpräsident",
+          "art": "der",
+          "pt": "o governador (ministro-presidente)",
+          "pl": "die Ministerpräsidenten"
+        },
+        {
+          "de": "Demokratie",
+          "art": "die",
+          "pt": "a democracia",
+          "pl": "die Demokratien"
+        },
+        {
+          "de": "Verfassung",
+          "art": "die",
+          "pt": "a constituição",
+          "pl": "die Verfassungen"
+        },
+        {
+          "de": "Grund",
+          "art": "der",
+          "pt": "o motivo",
+          "pl": "die Gründe"
+        },
+        {
+          "de": "verteidigen",
+          "art": null,
+          "pt": "defender"
+        },
+        {
+          "de": "stattfinden",
+          "art": null,
+          "pt": "acontecer"
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "Por que houve protestos?",
+          "opcoes": [
+            "A AfD agora tem um governador num estado",
+            "O preço da gasolina subiu",
+            "Um time perdeu a final"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "Onde foi o maior ato?",
+          "opcoes": [
+            "Em Berlim",
+            "Em Viena",
+            "Em Madri"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "O que os organizadores querem?",
+          "opcoes": [
+            "Defender a democracia",
+            "Fechar as escolas",
+            "Mudar o clima"
+          ],
+          "resposta": 0
+        }
+      ],
+      "cards": [
+        {
+          "id": "n-2026-12-13-afd-1",
+          "de": "Viele Menschen demonstrieren gegen die AfD.",
+          "pt": "Muitas pessoas protestam contra a AfD.",
+          "uso": "gegen + acusativo: gegen die AfD.",
+          "vocab": [
+            {
+              "de": "Demonstration",
+              "art": "die",
+              "pt": "a manifestação",
+              "pl": "die Demonstrationen"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-13-afd-2",
+          "de": "Wir wollen die Demokratie verteidigen.",
+          "pt": "Nós queremos defender a democracia.",
+          "uso": "wollen + infinitivo no fim da frase.",
+          "vocab": [
+            {
+              "de": "Demokratie",
+              "art": "die",
+              "pt": "a democracia",
+              "pl": "die Demokratien"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-13-afd-3",
+          "de": "Es gibt Proteste in vielen Städten.",
+          "pt": "Há protestos em muitas cidades.",
+          "uso": "es gibt + acusativo. Plural de Stadt: Städte.",
+          "vocab": [
+            {
+              "de": "Stadt",
+              "art": "die",
+              "pt": "a cidade",
+              "pl": "die Städte"
+            }
+          ]
+        }
+      ],
+      "fonte": {
+        "nome": "nachrichtenleicht.de",
+        "url": "https://www.nachrichtenleicht.de/proteste-gegen-afd-100.html"
+      }
+    },
+    {
       "id": "2026-12-12-eisenkot-israel",
       "data": "2026-12-12",
       "titulo": "Israel hat einen neuen Regierungschef",

@@ -1,57 +1,55 @@
 {
-  "data": "2026-12-12",
+  "data": "2026-12-13",
   "foco": "acusativo",
-  "mensagem": "Hoje começa a unidade 5: só o masculino muda no acusativo (der → den, ein → einen). Decore isso e você já fala muito mais!",
+  "mensagem": "Continue com a unidade 5: no acusativo só o masculino muda (der → den, ein → einen). Treine um pouquinho hoje!",
   "escrita": {
-    "de": "Meine Wohnung",
-    "pt": "Escreva 4 frases sobre o que você tem em casa (ex.: Ich habe einen Tisch).",
+    "de": "Mein Zimmer",
+    "pt": "Escreva 4 frases sobre o que você tem no seu quarto (ex.: Ich habe einen Stuhl).",
     "dica": "Ich habe einen … / eine … / ein …"
   },
   "texto": null,
   "exercicios": [
     {
-      "id": "ld-2026-12-12-1",
+      "id": "ld-2026-12-13-1",
       "tipo": "ordenar",
       "tema": "acusativo",
-      "pt": "Eu preciso de um café.",
-      "de": "Ich brauche einen Kaffee.",
+      "pt": "Eu preciso de um lápis.",
+      "de": "Ich brauche einen Stift.",
       "aceitas": []
     },
     {
-      "id": "ld-2026-12-12-2",
+      "id": "ld-2026-12-13-2",
       "tipo": "lacuna",
       "tema": "acusativo",
-      "pt": "Eu tenho um irmão.",
-      "frase": "Ich habe ___ Bruder.",
-      "resposta": "einen",
+      "pt": "Eu vejo o homem.",
+      "frase": "Ich sehe ___ Mann.",
+      "resposta": "den",
       "opcoes": [
-        "einen",
-        "ein",
-        "eine"
+        "den",
+        "der",
+        "dem"
       ],
-      "explicacao": "der Bruder é masculino; no acusativo ein → einen."
+      "explicacao": "der Mann é masculino; no acusativo der → den."
     },
     {
-      "id": "ld-2026-12-12-3",
+      "id": "ld-2026-12-13-3",
       "tipo": "escolher",
       "tema": "acusativo",
       "pergunta": "Qual frase está correta?",
       "opcoes": [
-        "Ich kaufe den Apfel.",
-        "Ich kaufe der Apfel.",
-        "Ich kaufe das Apfel."
+        "Wir kaufen einen Tisch.",
+        "Wir kaufen ein Tisch.",
+        "Wir kaufen eine Tisch."
       ],
-      "resposta": "Ich kaufe den Apfel."
+      "resposta": "Wir kaufen einen Tisch."
     },
     {
-      "id": "ld-2026-12-12-4",
+      "id": "ld-2026-12-13-4",
       "tipo": "traduzir",
       "tema": "acusativo",
-      "pt": "Tem uma padaria aqui.",
-      "de": "Es gibt hier eine Bäckerei.",
-      "aceitas": [
-        "Hier gibt es eine Bäckerei."
-      ]
+      "pt": "Eu tenho uma irmã.",
+      "de": "Ich habe eine Schwester.",
+      "aceitas": []
     }
   ],
   "revisoes": []
