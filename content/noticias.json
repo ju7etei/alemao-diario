@@ -1,6 +1,162 @@
 {
   "noticias": [
     {
+      "id": "2026-12-14-klingbeil-spd",
+      "data": "2026-12-14",
+      "titulo": "Klingbeil will nicht mehr SPD-Chef sein",
+      "titulo_pt": "Klingbeil não quer mais ser presidente do SPD",
+      "nivel": "A2",
+      "tema": "Política",
+      "paragrafos": [
+        {
+          "de": "Lars Klingbeil ist Chef der SPD. Er ist auch Finanzminister.",
+          "pt": "Lars Klingbeil é presidente do SPD. Ele também é ministro das Finanças."
+        },
+        {
+          "de": "Er sagt: Ich mache nicht mehr weiter als Parteichef.",
+          "pt": "Ele diz: não continuo mais como presidente do partido."
+        },
+        {
+          "de": "Das hat er in einem Video auf Instagram gesagt.",
+          "pt": "Ele disse isso num vídeo no Instagram."
+        },
+        {
+          "de": "Er möchte eine neue Spitze für die Partei.",
+          "pt": "Ele quer uma nova liderança para o partido."
+        },
+        {
+          "de": "Die SPD hat zuletzt viele Wahlen verloren.",
+          "pt": "O SPD perdeu muitas eleições recentemente."
+        },
+        {
+          "de": "Im Januar wählt die SPD neue Chefs. Manuela Schwesig und Hubertus Heil wollen den Posten.",
+          "pt": "Em janeiro o SPD elege novos líderes. Manuela Schwesig e Hubertus Heil querem o cargo."
+        }
+      ],
+      "glossario": [
+        {
+          "de": "Partei",
+          "art": "die",
+          "pt": "o partido",
+          "pl": "die Parteien"
+        },
+        {
+          "de": "Chef",
+          "art": "der",
+          "pt": "o chefe, o presidente",
+          "pl": "die Chefs"
+        },
+        {
+          "de": "Finanzminister",
+          "art": "der",
+          "pt": "o ministro das Finanças",
+          "pl": "die Finanzminister"
+        },
+        {
+          "de": "Wahl",
+          "art": "die",
+          "pt": "a eleição",
+          "pl": "die Wahlen"
+        },
+        {
+          "de": "Spitze",
+          "art": "die",
+          "pt": "a liderança, o topo",
+          "pl": "die Spitzen"
+        },
+        {
+          "de": "Posten",
+          "art": "der",
+          "pt": "o cargo",
+          "pl": "die Posten"
+        },
+        {
+          "de": "verlieren",
+          "art": null,
+          "pt": "perder"
+        },
+        {
+          "de": "wählen",
+          "art": null,
+          "pt": "eleger, votar"
+        },
+        {
+          "de": "neu",
+          "art": null,
+          "pt": "novo"
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "O que Klingbeil anunciou?",
+          "opcoes": [
+            "Que não será mais presidente do SPD",
+            "Que vai viajar",
+            "Que vai criar um novo partido"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "Quando o SPD elege os novos líderes?",
+          "opcoes": [
+            "Em janeiro",
+            "Em julho",
+            "Ontem"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "Onde ele deu a notícia?",
+          "opcoes": [
+            "Num vídeo no Instagram",
+            "Na televisão",
+            "Num jornal"
+          ],
+          "resposta": 0
+        }
+      ],
+      "cards": [
+        {
+          "id": "n-2026-12-14-klingbeil-1",
+          "de": "Er macht nicht mehr weiter.",
+          "pt": "Ele não continua mais.",
+          "uso": "nicht mehr = não mais. weitermachen = continuar."
+        },
+        {
+          "id": "n-2026-12-14-klingbeil-2",
+          "de": "Im Januar wählt die Partei neue Chefs.",
+          "pt": "Em janeiro o partido elege novos chefes.",
+          "uso": "Tempo na 1ª posição: o verbo vem logo depois (wählt).",
+          "vocab": [
+            {
+              "de": "Partei",
+              "art": "die",
+              "pt": "o partido",
+              "pl": "die Parteien"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-14-klingbeil-3",
+          "de": "Ich möchte eine neue Wohnung.",
+          "pt": "Eu quero um apartamento novo.",
+          "uso": "möchte = gostaria de. eine neue Wohnung: feminino no acusativo não muda.",
+          "vocab": [
+            {
+              "de": "Wohnung",
+              "art": "die",
+              "pt": "o apartamento",
+              "pl": "die Wohnungen"
+            }
+          ]
+        }
+      ],
+      "fonte": {
+        "nome": "nachrichtenleicht.de",
+        "url": "https://www.nachrichtenleicht.de/klingbeil-spd-chef-100.html"
+      }
+    },
+    {
       "id": "2026-12-13-proteste-afd",
       "data": "2026-12-13",
       "titulo": "Proteste gegen die AfD in vielen Städten",

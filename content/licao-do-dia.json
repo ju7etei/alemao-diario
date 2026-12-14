@@ -1,54 +1,54 @@
 {
-  "data": "2026-12-13",
-  "foco": "acusativo",
-  "mensagem": "Continue com a unidade 5: no acusativo só o masculino muda (der → den, ein → einen). Treine um pouquinho hoje!",
+  "data": "2026-12-14",
+  "foco": "artigos",
+  "mensagem": "Hoje é revisão de artigos: der, die ou das? Aprenda o substantivo sempre junto com o artigo!",
   "escrita": {
-    "de": "Mein Zimmer",
-    "pt": "Escreva 4 frases sobre o que você tem no seu quarto (ex.: Ich habe einen Stuhl).",
-    "dica": "Ich habe einen … / eine … / ein …"
+    "de": "Meine Küche",
+    "pt": "Escreva 4 frases sobre o que tem na sua cozinha (ex.: Ich habe einen Tisch).",
+    "dica": "Ich habe einen … / eine … / ein …  Es gibt …"
   },
   "texto": null,
   "exercicios": [
     {
-      "id": "ld-2026-12-13-1",
+      "id": "ld-2026-12-14-1",
+      "tipo": "lacuna",
+      "tema": "artigos",
+      "pt": "A mulher é professora.",
+      "frase": "___ Frau ist Lehrerin.",
+      "resposta": "Die",
+      "opcoes": [
+        "Die",
+        "Der",
+        "Das"
+      ],
+      "explicacao": "Frau é feminino: die Frau."
+    },
+    {
+      "id": "ld-2026-12-14-2",
+      "tipo": "escolher",
+      "tema": "artigos",
+      "pergunta": "Qual frase está correta?",
+      "opcoes": [
+        "Ich brauche einen Computer.",
+        "Ich brauche ein Computer.",
+        "Ich brauche eine Computer."
+      ],
+      "resposta": "Ich brauche einen Computer."
+    },
+    {
+      "id": "ld-2026-12-14-3",
       "tipo": "ordenar",
       "tema": "acusativo",
-      "pt": "Eu preciso de um lápis.",
-      "de": "Ich brauche einen Stift.",
+      "pt": "Eu tenho um cachorro.",
+      "de": "Ich habe einen Hund.",
       "aceitas": []
     },
     {
-      "id": "ld-2026-12-13-2",
-      "tipo": "lacuna",
-      "tema": "acusativo",
-      "pt": "Eu vejo o homem.",
-      "frase": "Ich sehe ___ Mann.",
-      "resposta": "den",
-      "opcoes": [
-        "den",
-        "der",
-        "dem"
-      ],
-      "explicacao": "der Mann é masculino; no acusativo der → den."
-    },
-    {
-      "id": "ld-2026-12-13-3",
-      "tipo": "escolher",
-      "tema": "acusativo",
-      "pergunta": "Qual frase está correta?",
-      "opcoes": [
-        "Wir kaufen einen Tisch.",
-        "Wir kaufen ein Tisch.",
-        "Wir kaufen eine Tisch."
-      ],
-      "resposta": "Wir kaufen einen Tisch."
-    },
-    {
-      "id": "ld-2026-12-13-4",
+      "id": "ld-2026-12-14-4",
       "tipo": "traduzir",
-      "tema": "acusativo",
-      "pt": "Eu tenho uma irmã.",
-      "de": "Ich habe eine Schwester.",
+      "tema": "artigos",
+      "pt": "Nós temos uma casa.",
+      "de": "Wir haben ein Haus.",
       "aceitas": []
     }
   ],
