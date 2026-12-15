@@ -1,6 +1,154 @@
 {
   "noticias": [
     {
+      "id": "2026-12-15-sport-russland",
+      "data": "2026-12-15",
+      "titulo": "Keine russischen Sport-Teams in der EU",
+      "titulo_pt": "Sem equipes esportivas russas na UE",
+      "nivel": "A2",
+      "tema": "Geopolítica",
+      "paragrafos": [
+        {
+          "de": "Die EU-Außenminister haben etwas entschieden.",
+          "pt": "Os ministros das Relações Exteriores da UE decidiram algo."
+        },
+        {
+          "de": "Russische Sport-Mannschaften dürfen nicht mehr in der EU spielen.",
+          "pt": "Equipes esportivas russas não podem mais competir na UE."
+        },
+        {
+          "de": "Das gilt auch für die Eishockey-Weltmeisterschaft in Deutschland.",
+          "pt": "Isso vale também para o Mundial de hóquei no gelo na Alemanha."
+        },
+        {
+          "de": "Einzelne Sportler dürfen weiter mitmachen.",
+          "pt": "Atletas individuais podem continuar participando."
+        },
+        {
+          "de": "Sie sind dann neutrale Sportler, ohne Flagge von Russland.",
+          "pt": "Eles competem como atletas neutros, sem a bandeira da Rússia."
+        },
+        {
+          "de": "Der Grund: Russland greift die Ukraine seit fast fünf Jahren an.",
+          "pt": "O motivo: a Rússia ataca a Ucrânia há quase cinco anos."
+        }
+      ],
+      "glossario": [
+        {
+          "de": "Mannschaft",
+          "art": "die",
+          "pt": "a equipe",
+          "pl": "die Mannschaften"
+        },
+        {
+          "de": "Außenminister",
+          "art": "der",
+          "pt": "o ministro das Relações Exteriores",
+          "pl": "die Außenminister"
+        },
+        {
+          "de": "Wettbewerb",
+          "art": "der",
+          "pt": "a competição",
+          "pl": "die Wettbewerbe"
+        },
+        {
+          "de": "Sportler",
+          "art": "der",
+          "pt": "o atleta",
+          "pl": "die Sportler"
+        },
+        {
+          "de": "Flagge",
+          "art": "die",
+          "pt": "a bandeira",
+          "pl": "die Flaggen"
+        },
+        {
+          "de": "Grund",
+          "art": "der",
+          "pt": "o motivo",
+          "pl": "die Gründe"
+        },
+        {
+          "de": "entscheiden",
+          "art": null,
+          "pt": "decidir"
+        },
+        {
+          "de": "angreifen",
+          "art": null,
+          "pt": "atacar"
+        },
+        {
+          "de": "neutral",
+          "art": null,
+          "pt": "neutro"
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "Quem decidiu a proibição?",
+          "opcoes": [
+            "Os ministros das Relações Exteriores da UE",
+            "Os jogadores",
+            "A TV"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "O que os atletas individuais podem fazer?",
+          "opcoes": [
+            "Competir como neutros",
+            "Nada, estão proibidos",
+            "Competir com a bandeira russa"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "Qual é o motivo da decisão?",
+          "opcoes": [
+            "A guerra da Rússia contra a Ucrânia",
+            "O clima",
+            "O dinheiro"
+          ],
+          "resposta": 0
+        }
+      ],
+      "cards": [
+        {
+          "id": "n-2026-12-15-sport-1",
+          "de": "Die Mannschaft darf nicht spielen.",
+          "pt": "A equipe não pode jogar.",
+          "uso": "dürfen = poder (ter permissão). O verbo no infinitivo vai para o fim."
+        },
+        {
+          "id": "n-2026-12-15-sport-2",
+          "de": "Russland greift die Ukraine an.",
+          "pt": "A Rússia ataca a Ucrânia.",
+          "uso": "angreifen é separável: greift … an. O prefixo vai para o fim."
+        },
+        {
+          "id": "n-2026-12-15-sport-3",
+          "de": "Der Grund ist der Krieg.",
+          "pt": "O motivo é a guerra.",
+          "uso": "Krieg = guerra (der Krieg, die Kriege).",
+          "vocab": [
+            {
+              "de": "Krieg",
+              "art": "der",
+              "pt": "a guerra",
+              "pl": "die Kriege"
+            }
+          ]
+        }
+      ],
+      "fonte": {
+        "nome": "nachrichtenleicht.de",
+        "url": "https://www.nachrichtenleicht.de/sport-russland-100.html"
+      }
+    },
+    {
       "id": "2026-12-14-klingbeil-spd",
       "data": "2026-12-14",
       "titulo": "Klingbeil will nicht mehr SPD-Chef sein",

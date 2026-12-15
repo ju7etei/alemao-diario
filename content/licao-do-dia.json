@@ -1,55 +1,57 @@
 {
-  "data": "2026-12-14",
-  "foco": "artigos",
-  "mensagem": "Hoje é revisão de artigos: der, die ou das? Aprenda o substantivo sempre junto com o artigo!",
+  "data": "2026-12-15",
+  "foco": "verbo-2",
+  "mensagem": "Hoje o foco é o verbo na 2ª posição: depois da primeira ideia da frase, vem sempre o verbo!",
   "escrita": {
-    "de": "Meine Küche",
-    "pt": "Escreva 4 frases sobre o que tem na sua cozinha (ex.: Ich habe einen Tisch).",
-    "dica": "Ich habe einen … / eine … / ein …  Es gibt …"
+    "de": "Mein Morgen",
+    "pt": "Escreva 4 frases sobre sua manhã, começando algumas com Am Morgen… ou Dann…",
+    "dica": "Am Morgen trinke ich Kaffee. Dann arbeite ich."
   },
   "texto": null,
   "exercicios": [
     {
-      "id": "ld-2026-12-14-1",
-      "tipo": "lacuna",
-      "tema": "artigos",
-      "pt": "A mulher é professora.",
-      "frase": "___ Frau ist Lehrerin.",
-      "resposta": "Die",
-      "opcoes": [
-        "Die",
-        "Der",
-        "Das"
-      ],
-      "explicacao": "Frau é feminino: die Frau."
+      "id": "ld-2026-12-15-1",
+      "tipo": "ordenar",
+      "tema": "inversao",
+      "pt": "Hoje eu aprendo alemão.",
+      "de": "Heute lerne ich Deutsch.",
+      "aceitas": []
     },
     {
-      "id": "ld-2026-12-14-2",
+      "id": "ld-2026-12-15-2",
+      "tipo": "lacuna",
+      "tema": "verbo-2",
+      "pt": "Depois, ele trabalha.",
+      "frase": "Dann ___ er.",
+      "resposta": "arbeitet",
+      "opcoes": [
+        "arbeitet",
+        "arbeite",
+        "arbeiten"
+      ],
+      "explicacao": "Com er/sie/es o verbo termina em -t: er arbeitet."
+    },
+    {
+      "id": "ld-2026-12-15-3",
       "tipo": "escolher",
-      "tema": "artigos",
+      "tema": "verbo-2",
       "pergunta": "Qual frase está correta?",
       "opcoes": [
-        "Ich brauche einen Computer.",
-        "Ich brauche ein Computer.",
-        "Ich brauche eine Computer."
+        "Am Montag habe ich Unterricht.",
+        "Am Montag ich habe Unterricht.",
+        "Am Montag Unterricht habe ich."
       ],
-      "resposta": "Ich brauche einen Computer."
+      "resposta": "Am Montag habe ich Unterricht."
     },
     {
-      "id": "ld-2026-12-14-3",
-      "tipo": "ordenar",
-      "tema": "acusativo",
-      "pt": "Eu tenho um cachorro.",
-      "de": "Ich habe einen Hund.",
-      "aceitas": []
-    },
-    {
-      "id": "ld-2026-12-14-4",
+      "id": "ld-2026-12-15-4",
       "tipo": "traduzir",
-      "tema": "artigos",
-      "pt": "Nós temos uma casa.",
-      "de": "Wir haben ein Haus.",
-      "aceitas": []
+      "tema": "inversao",
+      "pt": "Amanhã eu estou em casa.",
+      "de": "Morgen bin ich zu Hause.",
+      "aceitas": [
+        "Morgen bin ich zuhause."
+      ]
     }
   ],
   "revisoes": []
