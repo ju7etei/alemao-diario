@@ -1,0 +1,246 @@
+{
+  "unidade": "u06",
+  "cards": [
+    {
+      "id": "u06-001",
+      "de": "Ich kann Deutsch sprechen.",
+      "pt": "Eu sei falar alemão.",
+      "uso": "können = poder/saber; o infinitivo sprechen vai para o fim."
+    },
+    {
+      "id": "u06-002",
+      "de": "Kannst du mir helfen?",
+      "pt": "Você pode me ajudar?",
+      "uso": "Pergunta: o modal vem em 1º, o infinitivo no fim."
+    },
+    {
+      "id": "u06-003",
+      "de": "Er kann gut kochen.",
+      "pt": "Ele cozinha bem.",
+      "uso": "er/sie/es: kann (sem -t)."
+    },
+    {
+      "id": "u06-004",
+      "de": "Wir können heute kommen.",
+      "pt": "Nós podemos vir hoje.",
+      "uso": "wir/sie: können (igual ao infinitivo)."
+    },
+    {
+      "id": "u06-005",
+      "de": "Ich muss heute arbeiten.",
+      "pt": "Eu preciso trabalhar hoje.",
+      "uso": "müssen = ter que (obrigação)."
+    },
+    {
+      "id": "u06-006",
+      "de": "Du musst viel lernen.",
+      "pt": "Você tem que estudar muito.",
+      "uso": "du musst; ich muss (sem terminação)."
+    },
+    {
+      "id": "u06-007",
+      "de": "Wir müssen jetzt gehen.",
+      "pt": "Nós temos que ir agora.",
+      "uso": "müssen: wir müssen."
+    },
+    {
+      "id": "u06-008",
+      "de": "Muss ich einen Termin machen?",
+      "pt": "Eu preciso marcar um horário?",
+      "uso": "Pergunta: Muss ich…? + infinitivo no fim.",
+      "vocab": [
+        {
+          "de": "Termin",
+          "art": "der",
+          "pt": "o horário marcado",
+          "pl": "die Termine"
+        }
+      ]
+    },
+    {
+      "id": "u06-009",
+      "de": "Ich will Deutsch lernen.",
+      "pt": "Eu quero aprender alemão.",
+      "uso": "wollen = querer (vontade forte)."
+    },
+    {
+      "id": "u06-010",
+      "de": "Willst du einen Kaffee trinken?",
+      "pt": "Você quer tomar um café?",
+      "uso": "du willst; ich will.",
+      "vocab": [
+        {
+          "de": "Kaffee",
+          "art": "der",
+          "pt": "o café"
+        }
+      ]
+    },
+    {
+      "id": "u06-011",
+      "de": "Sie wollen nach Berlin fahren.",
+      "pt": "Eles querem ir para Berlim.",
+      "uso": "wollen + infinitivo no fim."
+    },
+    {
+      "id": "u06-012",
+      "de": "Ich möchte ein Wasser, bitte.",
+      "pt": "Eu gostaria de uma água, por favor.",
+      "uso": "möchten = gostaria; educado para pedir.",
+      "vocab": [
+        {
+          "de": "Wasser",
+          "art": "das",
+          "pt": "a água"
+        }
+      ]
+    },
+    {
+      "id": "u06-013",
+      "de": "Möchten Sie einen Tee?",
+      "pt": "A senhora gostaria de um chá?",
+      "uso": "Möchten Sie…? é a forma educada de oferecer.",
+      "vocab": [
+        {
+          "de": "Tee",
+          "art": "der",
+          "pt": "o chá"
+        }
+      ]
+    },
+    {
+      "id": "u06-014",
+      "de": "Er möchte nach Hause gehen.",
+      "pt": "Ele gostaria de ir para casa.",
+      "uso": "er möchte (sem -t extra)."
+    },
+    {
+      "id": "u06-015",
+      "de": "Hier darf man nicht rauchen.",
+      "pt": "Aqui não se pode fumar.",
+      "uso": "dürfen = ter permissão."
+    },
+    {
+      "id": "u06-016",
+      "de": "Darf ich hier sitzen?",
+      "pt": "Posso me sentar aqui?",
+      "uso": "Darf ich…? pede permissão, muito usado."
+    },
+    {
+      "id": "u06-017",
+      "de": "Du darfst jetzt gehen.",
+      "pt": "Você pode ir agora.",
+      "uso": "du darfst; ich darf."
+    },
+    {
+      "id": "u06-018",
+      "de": "Kinder dürfen hier spielen.",
+      "pt": "As crianças podem brincar aqui.",
+      "uso": "dürfen: sie dürfen.",
+      "vocab": [
+        {
+          "de": "Kind",
+          "art": "das",
+          "pt": "a criança",
+          "pl": "die Kinder"
+        }
+      ]
+    },
+    {
+      "id": "u06-019",
+      "de": "Du sollst mehr schlafen.",
+      "pt": "Você deve dormir mais.",
+      "uso": "sollen = dever (conselho ou ordem de outro)."
+    },
+    {
+      "id": "u06-020",
+      "de": "Ich soll Frau Weber anrufen.",
+      "pt": "Eu devo ligar para a Frau Weber.",
+      "uso": "soll = alguém me pediu."
+    },
+    {
+      "id": "u06-021",
+      "de": "Was soll ich kaufen?",
+      "pt": "O que devo comprar?",
+      "uso": "Pergunta com was + modal na posição 2."
+    },
+    {
+      "id": "u06-022",
+      "de": "Ich kann heute nicht kommen.",
+      "pt": "Eu não posso vir hoje.",
+      "uso": "nicht vem antes do infinitivo no fim."
+    },
+    {
+      "id": "u06-023",
+      "de": "Am Montag muss ich arbeiten.",
+      "pt": "Na segunda eu tenho que trabalhar.",
+      "uso": "Inversão: o modal continua na posição 2."
+    },
+    {
+      "id": "u06-024",
+      "de": "Heute will ich nichts kochen.",
+      "pt": "Hoje não quero cozinhar nada.",
+      "uso": "Heute + modal + sujeito…"
+    },
+    {
+      "id": "u06-025",
+      "de": "Wo kann ich ein Ticket kaufen?",
+      "pt": "Onde posso comprar um bilhete?",
+      "uso": "W-Frage + modal na posição 2.",
+      "vocab": [
+        {
+          "de": "Ticket",
+          "art": "das",
+          "pt": "o bilhete",
+          "pl": "die Tickets"
+        }
+      ]
+    },
+    {
+      "id": "u06-026",
+      "de": "Wann müssen wir da sein?",
+      "pt": "Quando temos que estar lá?",
+      "uso": "wann + modal; sein no fim."
+    },
+    {
+      "id": "u06-027",
+      "de": "Kann ich bitte bezahlen?",
+      "pt": "Posso pagar, por favor?",
+      "uso": "Frase útil no restaurante."
+    },
+    {
+      "id": "u06-028",
+      "de": "Ich möchte einen Tisch reservieren.",
+      "pt": "Eu gostaria de reservar uma mesa.",
+      "uso": "reservieren no fim da frase.",
+      "vocab": [
+        {
+          "de": "Tisch",
+          "art": "der",
+          "pt": "a mesa",
+          "pl": "die Tische"
+        }
+      ]
+    },
+    {
+      "id": "u06-029",
+      "de": "Wir wollen am Samstag ins Kino gehen.",
+      "pt": "Queremos ir ao cinema no sábado.",
+      "uso": "Dois blocos antes do infinitivo; gehen no fim.",
+      "vocab": [
+        {
+          "de": "Kino",
+          "art": "das",
+          "pt": "o cinema",
+          "pl": "die Kinos"
+        }
+      ]
+    },
+    {
+      "id": "u06-030",
+      "de": "Ich kann leider nicht kommen.",
+      "pt": "Infelizmente não posso vir.",
+      "uso": "leider = infelizmente; educado para recusar."
+    }
+  ]
+}

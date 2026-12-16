@@ -40,7 +40,9 @@
     {
       "id": "u06",
       "titulo": "Verbos modais",
-      "disponivel": false
+      "disponivel": true,
+      "arquivo": "content/unidades/u06-modais.json",
+      "cards": "content/cards/u06.json"
     },
     {
       "id": "u07",
@@ -77,6 +79,7 @@
     "compreensao": "Compreensão de texto",
     "ditado": "Ditado (ouvir e escrever)",
     "acusativo": "Acusativo (den, einen)",
-    "artigos": "Artigos der/die/das"
+    "artigos": "Artigos der/die/das",
+    "modais": "Verbos modais (können, müssen…)"
   }
 }

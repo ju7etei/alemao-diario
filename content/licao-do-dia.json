@@ -1,56 +1,58 @@
 {
-  "data": "2026-12-15",
-  "foco": "verbo-2",
-  "mensagem": "Hoje o foco é o verbo na 2ª posição: depois da primeira ideia da frase, vem sempre o verbo!",
+  "data": "2026-12-16",
+  "foco": "modais",
+  "mensagem": "Hoje o foco é o verbo modal: ele fica na posição 2 e o outro verbo vai para o fim!",
   "escrita": {
-    "de": "Mein Morgen",
-    "pt": "Escreva 4 frases sobre sua manhã, começando algumas com Am Morgen… ou Dann…",
-    "dica": "Am Morgen trinke ich Kaffee. Dann arbeite ich."
+    "de": "Was ich möchte",
+    "pt": "Escreva 4 frases sobre o que você quer, pode e tem que fazer esta semana.",
+    "dica": "Ich möchte… Ich muss… Am Samstag kann ich…"
   },
   "texto": null,
   "exercicios": [
     {
-      "id": "ld-2026-12-15-1",
+      "id": "ld-2026-12-16-1",
       "tipo": "ordenar",
-      "tema": "inversao",
-      "pt": "Hoje eu aprendo alemão.",
-      "de": "Heute lerne ich Deutsch.",
-      "aceitas": []
+      "tema": "modais",
+      "pt": "Eu preciso trabalhar hoje.",
+      "de": "Ich muss heute arbeiten.",
+      "aceitas": [
+        "Heute muss ich arbeiten."
+      ]
     },
     {
-      "id": "ld-2026-12-15-2",
+      "id": "ld-2026-12-16-2",
       "tipo": "lacuna",
-      "tema": "verbo-2",
-      "pt": "Depois, ele trabalha.",
-      "frase": "Dann ___ er.",
-      "resposta": "arbeitet",
+      "tema": "modais",
+      "pt": "Você pode me ajudar?",
+      "frase": "___ du mir helfen?",
+      "resposta": "Kannst",
       "opcoes": [
-        "arbeitet",
-        "arbeite",
-        "arbeiten"
+        "Kannst",
+        "Kann",
+        "Können"
       ],
-      "explicacao": "Com er/sie/es o verbo termina em -t: er arbeitet."
+      "explicacao": "Na pergunta o modal vem em 1º: Kannst du…?"
     },
     {
-      "id": "ld-2026-12-15-3",
+      "id": "ld-2026-12-16-3",
       "tipo": "escolher",
-      "tema": "verbo-2",
+      "tema": "modais",
       "pergunta": "Qual frase está correta?",
       "opcoes": [
-        "Am Montag habe ich Unterricht.",
-        "Am Montag ich habe Unterricht.",
-        "Am Montag Unterricht habe ich."
+        "Ich möchte einen Kaffee trinken.",
+        "Ich möchte trinken einen Kaffee.",
+        "Ich möchte einen Kaffee trinke."
       ],
-      "resposta": "Am Montag habe ich Unterricht."
+      "resposta": "Ich möchte einen Kaffee trinken."
     },
     {
-      "id": "ld-2026-12-15-4",
+      "id": "ld-2026-12-16-4",
       "tipo": "traduzir",
-      "tema": "inversao",
-      "pt": "Amanhã eu estou em casa.",
-      "de": "Morgen bin ich zu Hause.",
+      "tema": "modais",
+      "pt": "Hoje eu não posso vir.",
+      "de": "Heute kann ich nicht kommen.",
       "aceitas": [
-        "Morgen bin ich zuhause."
+        "Ich kann heute nicht kommen."
       ]
     }
   ],

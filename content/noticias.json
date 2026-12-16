@@ -1,6 +1,154 @@
 {
   "noticias": [
     {
+      "id": "2026-12-16-g20-merz",
+      "data": "2026-12-16",
+      "titulo": "Merz kritisiert Russland beim G20-Treffen",
+      "titulo_pt": "Merz critica a Rússia na reunião do G20",
+      "nivel": "A2",
+      "tema": "Geopolítica",
+      "paragrafos": [
+        {
+          "de": "Es gibt ein wichtiges Treffen in den USA.",
+          "pt": "Há uma reunião importante nos EUA."
+        },
+        {
+          "de": "Dort treffen sich die G20-Länder.",
+          "pt": "Lá se reúnem os países do G20."
+        },
+        {
+          "de": "Bundeskanzler Merz spricht über den Krieg in der Ukraine.",
+          "pt": "O chanceler Merz fala sobre a guerra na Ucrânia."
+        },
+        {
+          "de": "Er sagt: Der Krieg ist sinnlos.",
+          "pt": "Ele diz: a guerra não faz sentido."
+        },
+        {
+          "de": "Er fragt den russischen Außenminister: Wann beenden Sie den Krieg?",
+          "pt": "Ele pergunta ao ministro das Relações Exteriores russo: quando o senhor vai acabar com a guerra?"
+        },
+        {
+          "de": "Der russische Minister antwortet nicht.",
+          "pt": "O ministro russo não responde."
+        }
+      ],
+      "glossario": [
+        {
+          "de": "Treffen",
+          "art": "das",
+          "pt": "a reunião",
+          "pl": "die Treffen"
+        },
+        {
+          "de": "Krieg",
+          "art": "der",
+          "pt": "a guerra",
+          "pl": "die Kriege"
+        },
+        {
+          "de": "Bundeskanzler",
+          "art": "der",
+          "pt": "o chanceler federal",
+          "pl": "die Bundeskanzler"
+        },
+        {
+          "de": "Außenminister",
+          "art": "der",
+          "pt": "o ministro das Relações Exteriores",
+          "pl": "die Außenminister"
+        },
+        {
+          "de": "Land",
+          "art": "das",
+          "pt": "o país",
+          "pl": "die Länder"
+        },
+        {
+          "de": "Soldat",
+          "art": "der",
+          "pt": "o soldado",
+          "pl": "die Soldaten"
+        },
+        {
+          "de": "beenden",
+          "art": null,
+          "pt": "terminar, acabar com"
+        },
+        {
+          "de": "antworten",
+          "art": null,
+          "pt": "responder"
+        },
+        {
+          "de": "sinnlos",
+          "art": null,
+          "pt": "sem sentido"
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "Onde acontece a reunião do G20?",
+          "opcoes": [
+            "Nos EUA",
+            "Na Alemanha",
+            "Na Rússia"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "Sobre o que Merz fala?",
+          "opcoes": [
+            "A guerra na Ucrânia",
+            "O clima",
+            "O futebol"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "O que o ministro russo faz?",
+          "opcoes": [
+            "Não responde",
+            "Pede desculpas",
+            "Vai embora feliz"
+          ],
+          "resposta": 0
+        }
+      ],
+      "cards": [
+        {
+          "id": "n-2026-12-16-g20-1",
+          "de": "Der Krieg ist sinnlos.",
+          "pt": "A guerra não faz sentido.",
+          "uso": "sinnlos = sem sentido; sein na posição 2.",
+          "vocab": [
+            {
+              "de": "Krieg",
+              "art": "der",
+              "pt": "a guerra",
+              "pl": "die Kriege"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-16-g20-2",
+          "de": "Wann beenden Sie den Krieg?",
+          "pt": "Quando o senhor vai acabar com a guerra?",
+          "uso": "W-Frage: wann + verbo na posição 2; den Krieg = acusativo."
+        },
+        {
+          "id": "n-2026-12-16-g20-3",
+          "de": "Er antwortet nicht.",
+          "pt": "Ele não responde.",
+          "uso": "nicht no fim, depois do verbo."
+        }
+      ],
+      "fonte": {
+        "nome": "nachrichtenleicht.de",
+        "url": "https://www.nachrichtenleicht.de/g20-gipfel-merz-russland-100.html"
+      }
+    },
+    {
       "id": "2026-12-15-sport-russland",
       "data": "2026-12-15",
       "titulo": "Keine russischen Sport-Teams in der EU",

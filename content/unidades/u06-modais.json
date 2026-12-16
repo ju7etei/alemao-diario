@@ -1,0 +1,448 @@
+{
+  "id": "u06",
+  "titulo": "Verbos modais",
+  "resumo": "können, müssen, wollen, möchten, dürfen, sollen: o modal fica na posição 2 e o outro verbo vai para o fim.",
+  "gramatica": [
+    {
+      "titulo": "Modais: ich kann, ich muss, ich will…",
+      "explicacao": "Os <b>verbos modais</b> mudam o sentido: <b>können</b> (poder/saber), <b>müssen</b> (ter que), <b>wollen</b> (querer). Eles ficam na <b>posição 2</b> e o outro verbo vai para o <b>fim</b>, no infinitivo.",
+      "tabela": [
+        [
+          "",
+          "können",
+          "müssen",
+          "wollen"
+        ],
+        [
+          "ich",
+          "kann",
+          "muss",
+          "will"
+        ],
+        [
+          "du",
+          "kannst",
+          "musst",
+          "willst"
+        ],
+        [
+          "er/sie/es",
+          "kann",
+          "muss",
+          "will"
+        ],
+        [
+          "wir / sie / Sie",
+          "können",
+          "müssen",
+          "wollen"
+        ]
+      ],
+      "exemplos": [
+        {
+          "de": "Ich kann Deutsch sprechen.",
+          "pt": "Eu sei falar alemão."
+        },
+        {
+          "de": "Wir müssen heute arbeiten.",
+          "pt": "Nós temos que trabalhar hoje."
+        }
+      ],
+      "dica": "Ich e er têm a mesma forma (ich kann, er kann): sem terminação!"
+    },
+    {
+      "titulo": "möchten, dürfen, sollen",
+      "explicacao": "<b>möchten</b> = gostaria (educado), <b>dürfen</b> = ter permissão, <b>sollen</b> = dever (alguém pediu). Mesma regra: modal na posição 2, infinitivo no fim.",
+      "tabela": [
+        [
+          "",
+          "möchten",
+          "dürfen",
+          "sollen"
+        ],
+        [
+          "ich",
+          "möchte",
+          "darf",
+          "soll"
+        ],
+        [
+          "du",
+          "möchtest",
+          "darfst",
+          "sollst"
+        ],
+        [
+          "er/sie/es",
+          "möchte",
+          "darf",
+          "soll"
+        ],
+        [
+          "wir / sie / Sie",
+          "möchten",
+          "dürfen",
+          "sollen"
+        ]
+      ],
+      "exemplos": [
+        {
+          "de": "Ich möchte einen Tee.",
+          "pt": "Eu gostaria de um chá."
+        },
+        {
+          "de": "Darf ich hier sitzen?",
+          "pt": "Posso me sentar aqui?"
+        }
+      ],
+      "dica": "Para pedir algo com educação, use sempre „Ich möchte …“."
+    },
+    {
+      "titulo": "Perguntas e negação com modais",
+      "explicacao": "Na pergunta de sim/não o <b>modal vai para a posição 1</b>. Na negação, <b>nicht</b> fica antes do infinitivo final. Com W-Frage: o modal fica na posição 2.",
+      "tabela": [
+        [
+          "tipo",
+          "exemplo",
+          "significado"
+        ],
+        [
+          "sim/não",
+          "Kannst du kommen?",
+          "Você pode vir?"
+        ],
+        [
+          "negação",
+          "Ich kann nicht kommen.",
+          "Eu não posso vir."
+        ],
+        [
+          "W-Frage",
+          "Wann musst du arbeiten?",
+          "Quando você tem que trabalhar?"
+        ],
+        [
+          "inversão",
+          "Heute muss ich lernen.",
+          "Hoje eu tenho que estudar."
+        ]
+      ],
+      "exemplos": [
+        {
+          "de": "Wo kann ich bezahlen?",
+          "pt": "Onde posso pagar?"
+        },
+        {
+          "de": "Ich will nicht warten.",
+          "pt": "Eu não quero esperar."
+        }
+      ],
+      "dica": "Só o modal muda de forma; o segundo verbo fica sempre no infinitivo (igual ao português: quero comer)."
+    }
+  ],
+  "texto": {
+    "titulo": "Im Café",
+    "titulo_pt": "No café",
+    "linhas": [
+      {
+        "quem": "Lucas",
+        "de": "Entschuldigung, kann ich hier sitzen?",
+        "pt": "Com licença, posso me sentar aqui?"
+      },
+      {
+        "quem": "Ana",
+        "de": "Ja, natürlich. Der Platz ist frei.",
+        "pt": "Sim, claro. O lugar está livre."
+      },
+      {
+        "quem": "Lucas",
+        "de": "Danke. Ich möchte einen Kaffee bestellen.",
+        "pt": "Obrigado. Eu gostaria de pedir um café."
+      },
+      {
+        "quem": "Ana",
+        "de": "Du musst an der Theke bestellen.",
+        "pt": "Você tem que pedir no balcão."
+      },
+      {
+        "quem": "Lucas",
+        "de": "Ach so. Kann man auch mit Karte bezahlen?",
+        "pt": "Ah, entendi. Dá para pagar com cartão também?"
+      },
+      {
+        "quem": "Ana",
+        "de": "Ja, das kann man. Aber ich will bar zahlen.",
+        "pt": "Sim, dá. Mas eu quero pagar em dinheiro."
+      },
+      {
+        "quem": "Lucas",
+        "de": "Okay. Ich soll auch einen Kuchen holen.",
+        "pt": "Certo. Eu também devo pegar um bolo."
+      },
+      {
+        "quem": "Ana",
+        "de": "Viel Spaß! Der Kuchen ist super.",
+        "pt": "Divirta-se! O bolo é ótimo."
+      }
+    ],
+    "perguntas": [
+      {
+        "pergunta": "O que Lucas quer pedir?",
+        "opcoes": [
+          "Um café",
+          "Um chá",
+          "Uma água"
+        ],
+        "resposta": 0
+      },
+      {
+        "pergunta": "Onde Lucas tem que pedir?",
+        "opcoes": [
+          "No balcão",
+          "Na mesa",
+          "Na rua"
+        ],
+        "resposta": 0
+      },
+      {
+        "pergunta": "Como Ana quer pagar?",
+        "opcoes": [
+          "Em dinheiro",
+          "Com cartão",
+          "Pelo celular"
+        ],
+        "resposta": 0
+      }
+    ]
+  },
+  "exercicios": [
+    {
+      "tipo": "ordenar",
+      "tema": "modais",
+      "pt": "Eu posso ajudar.",
+      "de": "Ich kann helfen.",
+      "aceitas": [],
+      "id": "u06-e01"
+    },
+    {
+      "tipo": "ordenar",
+      "tema": "modais",
+      "pt": "Nós temos que trabalhar hoje.",
+      "de": "Wir müssen heute arbeiten.",
+      "aceitas": [
+        "Heute müssen wir arbeiten."
+      ],
+      "id": "u06-e02"
+    },
+    {
+      "tipo": "ordenar",
+      "tema": "modais",
+      "pt": "Você quer comer pizza?",
+      "de": "Willst du Pizza essen?",
+      "aceitas": [],
+      "id": "u06-e03"
+    },
+    {
+      "tipo": "ordenar",
+      "tema": "modais",
+      "pt": "Posso sentar aqui?",
+      "de": "Darf ich hier sitzen?",
+      "aceitas": [],
+      "id": "u06-e04"
+    },
+    {
+      "tipo": "ordenar",
+      "tema": "modais",
+      "pt": "Ele gostaria de um café.",
+      "de": "Er möchte einen Kaffee.",
+      "aceitas": [],
+      "id": "u06-e05"
+    },
+    {
+      "tipo": "lacuna",
+      "tema": "modais",
+      "pt": "Eu sei nadar.",
+      "frase": "Ich ___ schwimmen.",
+      "resposta": "kann",
+      "opcoes": [
+        "kann",
+        "kannst",
+        "können"
+      ],
+      "explicacao": "Com ich o modal fica sem terminação: ich kann.",
+      "id": "u06-e06"
+    },
+    {
+      "tipo": "lacuna",
+      "tema": "modais",
+      "pt": "Você tem que dormir.",
+      "frase": "Du ___ schlafen.",
+      "resposta": "musst",
+      "opcoes": [
+        "musst",
+        "muss",
+        "müssen"
+      ],
+      "explicacao": "du → musst.",
+      "id": "u06-e07"
+    },
+    {
+      "tipo": "lacuna",
+      "tema": "modais",
+      "pt": "Nós queremos viajar.",
+      "frase": "Wir ___ reisen.",
+      "resposta": "wollen",
+      "opcoes": [
+        "wollen",
+        "will",
+        "willst"
+      ],
+      "explicacao": "wir → wollen.",
+      "id": "u06-e08"
+    },
+    {
+      "tipo": "lacuna",
+      "tema": "modais",
+      "pt": "Aqui não se pode fumar.",
+      "frase": "Hier ___ man nicht rauchen.",
+      "resposta": "darf",
+      "opcoes": [
+        "darf",
+        "darfst",
+        "dürfen"
+      ],
+      "explicacao": "man usa a forma de er: darf.",
+      "id": "u06-e09"
+    },
+    {
+      "tipo": "lacuna",
+      "tema": "modais",
+      "pt": "Você deve ligar para a Ana.",
+      "frase": "Du ___ Ana anrufen.",
+      "resposta": "sollst",
+      "opcoes": [
+        "sollst",
+        "soll",
+        "sollen"
+      ],
+      "explicacao": "du → sollst.",
+      "id": "u06-e10"
+    },
+    {
+      "tipo": "escolher",
+      "tema": "modais",
+      "pergunta": "Qual frase está correta?",
+      "opcoes": [
+        "Ich muss heute lernen.",
+        "Ich muss heute lerne.",
+        "Ich muss lernen heute."
+      ],
+      "resposta": "Ich muss heute lernen.",
+      "id": "u06-e11"
+    },
+    {
+      "tipo": "escolher",
+      "tema": "modais",
+      "pergunta": "Qual frase está correta?",
+      "opcoes": [
+        "Kann ich hier bezahlen?",
+        "Ich kann hier bezahlen?",
+        "Kann ich bezahle hier?"
+      ],
+      "resposta": "Kann ich hier bezahlen?",
+      "id": "u06-e12"
+    },
+    {
+      "tipo": "escolher",
+      "tema": "modais",
+      "pergunta": "Qual modal significa „ter permissão“?",
+      "opcoes": [
+        "dürfen",
+        "müssen",
+        "wollen"
+      ],
+      "resposta": "dürfen",
+      "id": "u06-e13"
+    },
+    {
+      "tipo": "traduzir",
+      "tema": "modais",
+      "pt": "Eu quero aprender alemão.",
+      "de": "Ich will Deutsch lernen.",
+      "aceitas": [
+        "Ich möchte Deutsch lernen."
+      ],
+      "id": "u06-e14"
+    },
+    {
+      "tipo": "traduzir",
+      "tema": "modais",
+      "pt": "Ele não pode vir hoje.",
+      "de": "Er kann heute nicht kommen.",
+      "aceitas": [
+        "Heute kann er nicht kommen."
+      ],
+      "id": "u06-e15"
+    },
+    {
+      "tipo": "traduzir",
+      "tema": "modais",
+      "pt": "Posso pagar, por favor?",
+      "de": "Kann ich bitte bezahlen?",
+      "aceitas": [
+        "Darf ich bitte bezahlen?"
+      ],
+      "id": "u06-e16"
+    },
+    {
+      "tipo": "traduzir",
+      "tema": "modais",
+      "pt": "Nós temos que ir agora.",
+      "de": "Wir müssen jetzt gehen.",
+      "aceitas": [
+        "Jetzt müssen wir gehen."
+      ],
+      "id": "u06-e17"
+    },
+    {
+      "tipo": "transformar",
+      "tema": "pergunta-sim-nao",
+      "de": "Du kannst helfen.",
+      "instrucao": "Transforme em pergunta (sim/não)",
+      "resposta": "Kannst du helfen?",
+      "aceitas": [],
+      "id": "u06-e18"
+    },
+    {
+      "tipo": "transformar",
+      "tema": "pergunta-sim-nao",
+      "de": "Sie müssen heute arbeiten.",
+      "instrucao": "Transforme em pergunta (sim/não)",
+      "resposta": "Müssen sie heute arbeiten?",
+      "aceitas": [
+        "Müssen Sie heute arbeiten?"
+      ],
+      "id": "u06-e19"
+    },
+    {
+      "tipo": "transformar",
+      "tema": "negacao",
+      "de": "Ich kann heute kommen.",
+      "instrucao": "Transforme em negativa (nicht)",
+      "resposta": "Ich kann heute nicht kommen.",
+      "aceitas": [],
+      "id": "u06-e20"
+    },
+    {
+      "tipo": "transformar",
+      "tema": "negacao",
+      "de": "Ich will heute arbeiten.",
+      "instrucao": "Transforme em negativa (nicht)",
+      "resposta": "Ich will heute nicht arbeiten.",
+      "aceitas": [
+        "Heute will ich nicht arbeiten."
+      ],
+      "id": "u06-e21"
+    }
+  ]
+}

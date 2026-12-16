@@ -1,11 +1,12 @@
 {
-  "ultimaExecucao": "2026-12-15",
+  "ultimaExecucao": "2026-12-16",
   "ultimaUnidadeCriada": {
-    "id": "u05",
-    "data": "2026-12-12"
+    "id": "u06",
+    "data": "2026-12-16"
   },
   "documentosProcessados": [],
   "noticiasUsadas": [
+    "https://www.nachrichtenleicht.de/g20-gipfel-merz-russland-100.html",
     "https://www.nachrichtenleicht.de/siegmund-afd-minister-praesident-100.html",
     "https://www.nachrichtenleicht.de/gambia-104.html",
     "https://www.nachrichtenleicht.de/unwetter-machen-die-not-im-gaza-streifen-schlimmer-100.html",
