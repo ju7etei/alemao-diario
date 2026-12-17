@@ -1,59 +1,55 @@
 {
-  "data": "2026-12-16",
-  "foco": "modais",
-  "mensagem": "Hoje o foco é o verbo modal: ele fica na posição 2 e o outro verbo vai para o fim!",
+  "data": "2026-12-17",
+  "foco": "acusativo",
+  "mensagem": "Hoje o foco é o acusativo: o objeto direto muda! der → den, ein → einen.",
   "escrita": {
-    "de": "Was ich möchte",
-    "pt": "Escreva 4 frases sobre o que você quer, pode e tem que fazer esta semana.",
-    "dica": "Ich möchte… Ich muss… Am Samstag kann ich…"
+    "de": "Meine Wohnung",
+    "pt": "Escreva 4 frases sobre o que você tem e precisa em casa.",
+    "dica": "Ich habe einen… Ich brauche eine… In der Küche gibt es…"
   },
   "texto": null,
   "exercicios": [
     {
-      "id": "ld-2026-12-16-1",
-      "tipo": "ordenar",
-      "tema": "modais",
-      "pt": "Eu preciso trabalhar hoje.",
-      "de": "Ich muss heute arbeiten.",
-      "aceitas": [
-        "Heute muss ich arbeiten."
-      ]
-    },
-    {
-      "id": "ld-2026-12-16-2",
+      "id": "ld-2026-12-17-1",
       "tipo": "lacuna",
-      "tema": "modais",
-      "pt": "Você pode me ajudar?",
-      "frase": "___ du mir helfen?",
-      "resposta": "Kannst",
+      "tema": "acusativo",
+      "pt": "Eu tenho um irmão.",
+      "frase": "Ich habe ___ Bruder.",
+      "resposta": "einen",
       "opcoes": [
-        "Kannst",
-        "Kann",
-        "Können"
+        "einen",
+        "ein",
+        "eine"
       ],
-      "explicacao": "Na pergunta o modal vem em 1º: Kannst du…?"
+      "explicacao": "Bruder é masculino: no acusativo ein vira einen."
     },
     {
-      "id": "ld-2026-12-16-3",
+      "id": "ld-2026-12-17-2",
       "tipo": "escolher",
-      "tema": "modais",
+      "tema": "acusativo",
       "pergunta": "Qual frase está correta?",
       "opcoes": [
-        "Ich möchte einen Kaffee trinken.",
-        "Ich möchte trinken einen Kaffee.",
-        "Ich möchte einen Kaffee trinke."
+        "Ich brauche den Schlüssel.",
+        "Ich brauche der Schlüssel.",
+        "Ich brauche die Schlüssel der."
       ],
-      "resposta": "Ich möchte einen Kaffee trinken."
+      "resposta": "Ich brauche den Schlüssel."
     },
     {
-      "id": "ld-2026-12-16-4",
+      "id": "ld-2026-12-17-3",
+      "tipo": "ordenar",
+      "tema": "acusativo",
+      "pt": "Eu preciso de um carro.",
+      "de": "Ich brauche ein Auto.",
+      "aceitas": []
+    },
+    {
+      "id": "ld-2026-12-17-4",
       "tipo": "traduzir",
-      "tema": "modais",
-      "pt": "Hoje eu não posso vir.",
-      "de": "Heute kann ich nicht kommen.",
-      "aceitas": [
-        "Ich kann heute nicht kommen."
-      ]
+      "tema": "acusativo",
+      "pt": "Eu como o pão.",
+      "de": "Ich esse das Brot.",
+      "aceitas": []
     }
   ],
   "revisoes": []

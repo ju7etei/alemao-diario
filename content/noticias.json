@@ -1,6 +1,163 @@
 {
   "noticias": [
     {
+      "id": "2026-12-17-miete",
+      "data": "2026-12-17",
+      "titulo": "Neue Regeln für Mieten?",
+      "titulo_pt": "Novas regras para os aluguéis?",
+      "nivel": "A2",
+      "tema": "Sociedade",
+      "paragrafos": [
+        {
+          "de": "Viele Menschen in Deutschland wohnen zur Miete.",
+          "pt": "Muitas pessoas na Alemanha moram de aluguel."
+        },
+        {
+          "de": "Die Mieten sind in vielen Städten sehr teuer.",
+          "pt": "Os aluguéis estão muito caros em muitas cidades."
+        },
+        {
+          "de": "Eine Gruppe von Fachleuten hat Vorschläge gemacht.",
+          "pt": "Um grupo de especialistas fez propostas."
+        },
+        {
+          "de": "Sie hat ein Jahr lang gearbeitet.",
+          "pt": "Ele trabalhou durante um ano."
+        },
+        {
+          "de": "Vermieter sollen Strafen zahlen, wenn die Miete zu hoch ist.",
+          "pt": "Os locadores devem pagar multas se o aluguel for alto demais."
+        },
+        {
+          "de": "Die Ministerin will jetzt ein neues Gesetz machen.",
+          "pt": "A ministra agora quer fazer uma nova lei."
+        }
+      ],
+      "glossario": [
+        {
+          "de": "Miete",
+          "art": "die",
+          "pt": "o aluguel",
+          "pl": "die Mieten"
+        },
+        {
+          "de": "Vermieter",
+          "art": "der",
+          "pt": "o locador",
+          "pl": "die Vermieter"
+        },
+        {
+          "de": "Mieter",
+          "art": "der",
+          "pt": "o inquilino",
+          "pl": "die Mieter"
+        },
+        {
+          "de": "Wohnung",
+          "art": "die",
+          "pt": "o apartamento",
+          "pl": "die Wohnungen"
+        },
+        {
+          "de": "Vorschlag",
+          "art": "der",
+          "pt": "a proposta",
+          "pl": "die Vorschläge"
+        },
+        {
+          "de": "Gesetz",
+          "art": "das",
+          "pt": "a lei",
+          "pl": "die Gesetze"
+        },
+        {
+          "de": "Strafe",
+          "art": "die",
+          "pt": "a multa, a punição",
+          "pl": "die Strafen"
+        },
+        {
+          "de": "wohnen",
+          "art": null,
+          "pt": "morar"
+        },
+        {
+          "de": "teuer",
+          "art": null,
+          "pt": "caro"
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "Qual é o problema principal?",
+          "opcoes": [
+            "Os aluguéis estão caros",
+            "Faltam professores",
+            "Há muito trânsito"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "Quanto tempo o grupo trabalhou?",
+          "opcoes": [
+            "Um ano",
+            "Um mês",
+            "Uma semana"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "O que a ministra quer fazer?",
+          "opcoes": [
+            "Uma nova lei",
+            "Uma viagem",
+            "Uma festa"
+          ],
+          "resposta": 0
+        }
+      ],
+      "cards": [
+        {
+          "id": "n-2026-12-17-miete-1",
+          "de": "Die Wohnung ist zu teuer.",
+          "pt": "O apartamento é caro demais.",
+          "uso": "zu + adjetivo = demais. Ex.: zu teuer, zu klein.",
+          "vocab": [
+            {
+              "de": "Wohnung",
+              "art": "die",
+              "pt": "o apartamento",
+              "pl": "die Wohnungen"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-17-miete-2",
+          "de": "Ich wohne zur Miete.",
+          "pt": "Eu moro de aluguel.",
+          "uso": "zur Miete wohnen = morar de aluguel.",
+          "vocab": [
+            {
+              "de": "Miete",
+              "art": "die",
+              "pt": "o aluguel",
+              "pl": "die Mieten"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-17-miete-3",
+          "de": "Wie hoch ist die Miete?",
+          "pt": "Quanto custa o aluguel?",
+          "uso": "Wie hoch…? pergunta o valor de algo como aluguel ou preço."
+        }
+      ],
+      "fonte": {
+        "nome": "nachrichtenleicht.de",
+        "url": "https://www.nachrichtenleicht.de/miet-vorschlaege-100.html"
+      }
+    },
+    {
       "id": "2026-12-16-g20-merz",
       "data": "2026-12-16",
       "titulo": "Merz kritisiert Russland beim G20-Treffen",
