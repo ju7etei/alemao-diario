@@ -1,54 +1,54 @@
 {
-  "data": "2026-12-17",
-  "foco": "acusativo",
-  "mensagem": "Hoje o foco é o acusativo: o objeto direto muda! der → den, ein → einen.",
+  "data": "2026-12-18",
+  "foco": "modais",
+  "mensagem": "Hoje o foco são os verbos modais: können, müssen, wollen… e o outro verbo vai para o fim da frase!",
   "escrita": {
-    "de": "Meine Wohnung",
-    "pt": "Escreva 4 frases sobre o que você tem e precisa em casa.",
-    "dica": "Ich habe einen… Ich brauche eine… In der Küche gibt es…"
+    "de": "Was ich kann",
+    "pt": "Escreva 4 frases sobre o que você sabe fazer e o que você quer aprender.",
+    "dica": "Ich kann… Ich will… lernen. Ich muss…"
   },
   "texto": null,
   "exercicios": [
     {
-      "id": "ld-2026-12-17-1",
+      "id": "ld-2026-12-18-1",
       "tipo": "lacuna",
-      "tema": "acusativo",
-      "pt": "Eu tenho um irmão.",
-      "frase": "Ich habe ___ Bruder.",
-      "resposta": "einen",
+      "tema": "modais",
+      "pt": "Eu posso ajudar você.",
+      "frase": "Ich ___ dir helfen.",
+      "resposta": "kann",
       "opcoes": [
-        "einen",
-        "ein",
-        "eine"
+        "kann",
+        "kannst",
+        "können"
       ],
-      "explicacao": "Bruder é masculino: no acusativo ein vira einen."
+      "explicacao": "Com ich: ich kann. Modais não levam -e na 1ª pessoa."
     },
     {
-      "id": "ld-2026-12-17-2",
-      "tipo": "escolher",
-      "tema": "acusativo",
-      "pergunta": "Qual frase está correta?",
-      "opcoes": [
-        "Ich brauche den Schlüssel.",
-        "Ich brauche der Schlüssel.",
-        "Ich brauche die Schlüssel der."
-      ],
-      "resposta": "Ich brauche den Schlüssel."
-    },
-    {
-      "id": "ld-2026-12-17-3",
+      "id": "ld-2026-12-18-2",
       "tipo": "ordenar",
-      "tema": "acusativo",
-      "pt": "Eu preciso de um carro.",
-      "de": "Ich brauche ein Auto.",
+      "tema": "modais",
+      "pt": "Eu quero aprender alemão.",
+      "de": "Ich will Deutsch lernen.",
       "aceitas": []
     },
     {
-      "id": "ld-2026-12-17-4",
+      "id": "ld-2026-12-18-3",
+      "tipo": "escolher",
+      "tema": "modais",
+      "pergunta": "Qual frase está correta?",
+      "opcoes": [
+        "Du musst heute arbeiten.",
+        "Du musst arbeiten heute.",
+        "Du arbeiten musst heute."
+      ],
+      "resposta": "Du musst heute arbeiten."
+    },
+    {
+      "id": "ld-2026-12-18-4",
       "tipo": "traduzir",
-      "tema": "acusativo",
-      "pt": "Eu como o pão.",
-      "de": "Ich esse das Brot.",
+      "tema": "modais",
+      "pt": "Nós temos que comprar pão.",
+      "de": "Wir müssen Brot kaufen.",
       "aceitas": []
     }
   ],

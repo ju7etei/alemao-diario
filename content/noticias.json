@@ -1,6 +1,171 @@
 {
   "noticias": [
     {
+      "id": "2026-12-18-tiktok",
+      "data": "2026-12-18",
+      "titulo": "Hohe Strafe für TikTok",
+      "titulo_pt": "Multa alta para o TikTok",
+      "nivel": "A2",
+      "tema": "Economia",
+      "paragrafos": [
+        {
+          "de": "TikTok ist ein Video-Portal aus China.",
+          "pt": "O TikTok é um portal de vídeos da China."
+        },
+        {
+          "de": "Die EU-Kommission hat eine Entscheidung getroffen.",
+          "pt": "A Comissão Europeia tomou uma decisão."
+        },
+        {
+          "de": "TikTok muss 1,9 Milliarden Euro Strafe bezahlen.",
+          "pt": "O TikTok precisa pagar 1,9 bilhão de euros de multa."
+        },
+        {
+          "de": "Die EU sagt: TikTok kann süchtig machen.",
+          "pt": "A UE diz: o TikTok pode viciar."
+        },
+        {
+          "de": "Das ist besonders für Kinder und Jugendliche ein Problem.",
+          "pt": "Isso é um problema especialmente para crianças e jovens."
+        },
+        {
+          "de": "TikTok will gegen die Entscheidung klagen.",
+          "pt": "O TikTok quer entrar na justiça contra a decisão."
+        }
+      ],
+      "glossario": [
+        {
+          "de": "Strafe",
+          "art": "die",
+          "pt": "a multa",
+          "pl": "die Strafen"
+        },
+        {
+          "de": "Entscheidung",
+          "art": "die",
+          "pt": "a decisão",
+          "pl": "die Entscheidungen"
+        },
+        {
+          "de": "Kind",
+          "art": "das",
+          "pt": "a criança",
+          "pl": "die Kinder"
+        },
+        {
+          "de": "Jugendliche",
+          "art": "der",
+          "pt": "o jovem",
+          "pl": "die Jugendlichen"
+        },
+        {
+          "de": "Unternehmen",
+          "art": "das",
+          "pt": "a empresa",
+          "pl": "die Unternehmen"
+        },
+        {
+          "de": "Problem",
+          "art": "das",
+          "pt": "o problema",
+          "pl": "die Probleme"
+        },
+        {
+          "de": "bezahlen",
+          "art": null,
+          "pt": "pagar"
+        },
+        {
+          "de": "süchtig",
+          "art": null,
+          "pt": "viciado"
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "Quanto o TikTok deve pagar?",
+          "opcoes": [
+            "1,9 bilhão de euros",
+            "1,9 milhão de euros",
+            "19 euros"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "Quem decidiu a multa?",
+          "opcoes": [
+            "A Comissão Europeia",
+            "O governo da China",
+            "O TikTok"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "O que o TikTok quer fazer?",
+          "opcoes": [
+            "Entrar na justiça",
+            "Pagar logo",
+            "Fechar o aplicativo"
+          ],
+          "resposta": 0
+        }
+      ],
+      "cards": [
+        {
+          "id": "n-2026-12-18-tiktok-1",
+          "de": "Die Firma muss eine Strafe bezahlen.",
+          "pt": "A empresa precisa pagar uma multa.",
+          "uso": "müssen + infinitivo no fim da frase.",
+          "vocab": [
+            {
+              "de": "Strafe",
+              "art": "die",
+              "pt": "a multa",
+              "pl": "die Strafen"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-18-tiktok-2",
+          "de": "Das Handy kann süchtig machen.",
+          "pt": "O celular pode viciar.",
+          "uso": "können + infinitivo: machen vai para o fim.",
+          "vocab": [
+            {
+              "de": "Handy",
+              "art": "das",
+              "pt": "o celular",
+              "pl": "die Handys"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-18-tiktok-3",
+          "de": "Die Kinder sehen viele Videos.",
+          "pt": "As crianças veem muitos vídeos.",
+          "uso": "sehen: ich sehe, du siehst, die Kinder sehen.",
+          "vocab": [
+            {
+              "de": "Kind",
+              "art": "das",
+              "pt": "a criança",
+              "pl": "die Kinder"
+            },
+            {
+              "de": "Video",
+              "art": "das",
+              "pt": "o vídeo",
+              "pl": "die Videos"
+            }
+          ]
+        }
+      ],
+      "fonte": {
+        "nome": "nachrichtenleicht.de",
+        "url": "https://www.nachrichtenleicht.de/eu-tiktok-100.html"
+      }
+    },
+    {
       "id": "2026-12-17-miete",
       "data": "2026-12-17",
       "titulo": "Neue Regeln für Mieten?",
