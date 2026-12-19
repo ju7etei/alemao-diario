@@ -1,6 +1,170 @@
 {
   "noticias": [
     {
+      "id": "2026-12-19-usa-parlament",
+      "data": "2026-12-19",
+      "titulo": "Niederlage für Trump im Parlament",
+      "titulo_pt": "Derrota de Trump no Parlamento",
+      "nivel": "A2",
+      "tema": "Geopolítica",
+      "paragrafos": [
+        {
+          "de": "In den USA gibt es ein neues Gesetz.",
+          "pt": "Nos EUA há uma nova lei."
+        },
+        {
+          "de": "Es geht um den Fall Epstein.",
+          "pt": "Trata-se do caso Epstein."
+        },
+        {
+          "de": "Präsident Trump wollte das Gesetz verhindern.",
+          "pt": "O presidente Trump queria impedir a lei."
+        },
+        {
+          "de": "Aber das Parlament hat es beschlossen.",
+          "pt": "Mas o Parlamento a aprovou."
+        },
+        {
+          "de": "Fast alle haben dafür gestimmt, auch die Partei von Trump.",
+          "pt": "Quase todos votaram a favor, inclusive o partido de Trump."
+        },
+        {
+          "de": "Jetzt kann man mehr Akten veröffentlichen.",
+          "pt": "Agora é possível publicar mais documentos."
+        }
+      ],
+      "glossario": [
+        {
+          "de": "Parlament",
+          "art": "das",
+          "pt": "o parlamento",
+          "pl": "die Parlamente"
+        },
+        {
+          "de": "Gesetz",
+          "art": "das",
+          "pt": "a lei",
+          "pl": "die Gesetze"
+        },
+        {
+          "de": "Präsident",
+          "art": "der",
+          "pt": "o presidente",
+          "pl": "die Präsidenten"
+        },
+        {
+          "de": "Partei",
+          "art": "die",
+          "pt": "o partido",
+          "pl": "die Parteien"
+        },
+        {
+          "de": "Akte",
+          "art": "die",
+          "pt": "o documento, o dossiê",
+          "pl": "die Akten"
+        },
+        {
+          "de": "Niederlage",
+          "art": "die",
+          "pt": "a derrota",
+          "pl": "die Niederlagen"
+        },
+        {
+          "de": "verhindern",
+          "art": null,
+          "pt": "impedir"
+        },
+        {
+          "de": "veröffentlichen",
+          "art": null,
+          "pt": "publicar"
+        },
+        {
+          "de": "beschließen",
+          "art": null,
+          "pt": "aprovar, decidir"
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "Quem queria impedir a lei?",
+          "opcoes": [
+            "O presidente Trump",
+            "O Parlamento",
+            "A Comissão Europeia"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "O que o Parlamento fez?",
+          "opcoes": [
+            "Aprovou a lei",
+            "Rejeitou a lei",
+            "Adiou a votação"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "O que a lei facilita?",
+          "opcoes": [
+            "Publicar mais documentos",
+            "Aumentar impostos",
+            "Trocar o presidente"
+          ],
+          "resposta": 0
+        }
+      ],
+      "cards": [
+        {
+          "id": "n-2026-12-19-usa-1",
+          "de": "Das Parlament beschließt ein Gesetz.",
+          "pt": "O parlamento aprova uma lei.",
+          "uso": "beschließen: er/sie beschließt (verbo com prefixo inseparável).",
+          "vocab": [
+            {
+              "de": "Gesetz",
+              "art": "das",
+              "pt": "a lei",
+              "pl": "die Gesetze"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-19-usa-2",
+          "de": "Der Präsident will das nicht.",
+          "pt": "O presidente não quer isso.",
+          "uso": "wollen: ich will, er will (sem -t). nicht fica no fim.",
+          "vocab": [
+            {
+              "de": "Präsident",
+              "art": "der",
+              "pt": "o presidente",
+              "pl": "die Präsidenten"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-19-usa-3",
+          "de": "Wir können die Akten lesen.",
+          "pt": "Nós podemos ler os documentos.",
+          "uso": "können + infinitivo no fim.",
+          "vocab": [
+            {
+              "de": "Akte",
+              "art": "die",
+              "pt": "o documento",
+              "pl": "die Akten"
+            }
+          ]
+        }
+      ],
+      "fonte": {
+        "nome": "nachrichtenleicht.de",
+        "url": "https://www.nachrichtenleicht.de/usa-trump-epstein-100.html"
+      }
+    },
+    {
       "id": "2026-12-18-tiktok",
       "data": "2026-12-18",
       "titulo": "Hohe Strafe für TikTok",
