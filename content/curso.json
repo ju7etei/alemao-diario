@@ -47,7 +47,9 @@
     {
       "id": "u07",
       "titulo": "Verbos separáveis",
-      "disponivel": false
+      "disponivel": true,
+      "arquivo": "content/unidades/u07-separaveis.json",
+      "cards": "content/cards/u07.json"
     },
     {
       "id": "u08",
@@ -80,6 +82,7 @@
     "ditado": "Ditado (ouvir e escrever)",
     "acusativo": "Acusativo (den, einen)",
     "artigos": "Artigos der/die/das",
-    "modais": "Verbos modais (können, müssen…)"
+    "modais": "Verbos modais (können, müssen…)",
+    "separaveis": "Verbos separáveis (anrufen, aufstehen…)"
   }
 }

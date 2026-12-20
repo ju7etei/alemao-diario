@@ -1,6 +1,157 @@
 {
   "noticias": [
     {
+      "id": "2026-12-20-ukraine-vermisste",
+      "data": "2026-12-20",
+      "titulo": "Viele Vermisste im Ukraine-Krieg",
+      "titulo_pt": "Muitos desaparecidos na guerra da Ucrânia",
+      "nivel": "A2",
+      "tema": "Geopolítica",
+      "paragrafos": [
+        {
+          "de": "Der Krieg in der Ukraine dauert schon fast fünf Jahre.",
+          "pt": "A guerra na Ucrânia já dura quase cinco anos."
+        },
+        {
+          "de": "Sehr viele Menschen sind vermisst.",
+          "pt": "Muitas pessoas estão desaparecidas."
+        },
+        {
+          "de": "Es sind etwa 315.000 Menschen.",
+          "pt": "São cerca de 315.000 pessoas."
+        },
+        {
+          "de": "Jeden Monat kommen etwa 10.000 dazu.",
+          "pt": "A cada mês, cerca de 10.000 se somam."
+        },
+        {
+          "de": "Das Rote Kreuz sagt: So viele Vermisste gab es seit dem Zweiten Weltkrieg nicht mehr.",
+          "pt": "A Cruz Vermelha diz: não havia tantos desaparecidos desde a Segunda Guerra Mundial."
+        },
+        {
+          "de": "Die Suche wird wahrscheinlich viele Jahre dauern.",
+          "pt": "A busca provavelmente vai durar muitos anos."
+        }
+      ],
+      "glossario": [
+        {
+          "de": "Krieg",
+          "art": "der",
+          "pt": "a guerra",
+          "pl": "die Kriege"
+        },
+        {
+          "de": "Soldat",
+          "art": "der",
+          "pt": "o soldado",
+          "pl": "die Soldaten"
+        },
+        {
+          "de": "Mensch",
+          "art": "der",
+          "pt": "a pessoa, o ser humano",
+          "pl": "die Menschen"
+        },
+        {
+          "de": "Suche",
+          "art": "die",
+          "pt": "a busca",
+          "pl": "die Suchen"
+        },
+        {
+          "de": "Rotes Kreuz",
+          "art": "das",
+          "pt": "a Cruz Vermelha",
+          "pl": null
+        },
+        {
+          "de": "Monat",
+          "art": "der",
+          "pt": "o mês",
+          "pl": "die Monate"
+        },
+        {
+          "de": "vermisst",
+          "art": null,
+          "pt": "desaparecido"
+        },
+        {
+          "de": "dauern",
+          "art": null,
+          "pt": "durar"
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "Quantos desaparecidos há, aproximadamente?",
+          "opcoes": [
+            "315.000",
+            "10.000",
+            "50.000"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "Quantos novos casos por mês?",
+          "opcoes": [
+            "Cerca de 10.000",
+            "Cerca de 100",
+            "Cerca de 1 milhão"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "Quanto tempo a busca deve durar?",
+          "opcoes": [
+            "Muitos anos",
+            "Uma semana",
+            "Um dia"
+          ],
+          "resposta": 0
+        }
+      ],
+      "cards": [
+        {
+          "id": "n-2026-12-20-vermisste-1",
+          "de": "Der Krieg dauert schon lange.",
+          "pt": "A guerra já dura há muito tempo.",
+          "uso": "dauern = durar; schon lange = há muito tempo.",
+          "vocab": [
+            {
+              "de": "Krieg",
+              "art": "der",
+              "pt": "a guerra",
+              "pl": "die Kriege"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-20-vermisste-2",
+          "de": "Viele Menschen sind vermisst.",
+          "pt": "Muitas pessoas estão desaparecidas.",
+          "uso": "vermisst sein = estar desaparecido."
+        },
+        {
+          "id": "n-2026-12-20-vermisste-3",
+          "de": "Jeden Monat kommen neue Fälle dazu.",
+          "pt": "A cada mês surgem novos casos.",
+          "uso": "dazukommen é separável: kommen … dazu.",
+          "vocab": [
+            {
+              "de": "Fall",
+              "art": "der",
+              "pt": "o caso",
+              "pl": "die Fälle"
+            }
+          ]
+        }
+      ],
+      "fonte": {
+        "nome": "nachrichtenleicht.de",
+        "url": "https://www.nachrichtenleicht.de/viele-vermisste-im-ukraine-krieg-100.html"
+      }
+    },
+    {
       "id": "2026-12-19-usa-parlament",
       "data": "2026-12-19",
       "titulo": "Niederlage für Trump im Parlament",

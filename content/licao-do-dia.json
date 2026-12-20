@@ -1,55 +1,59 @@
 {
-  "data": "2026-12-19",
-  "foco": "acusativo",
-  "mensagem": "Hoje o foco é o acusativo: o artigo der vira den (ein vira einen) quando é o objeto da frase!",
+  "data": "2026-12-20",
+  "foco": "separaveis",
+  "mensagem": "Hoje o foco são os verbos separáveis: o verbo fica na posição 2 e o prefixo (auf, an, ein, mit…) vai para o fim!",
   "escrita": {
-    "de": "Was ich brauche",
-    "pt": "Escreva 4 frases sobre o que você tem e o que você precisa.",
-    "dica": "Ich habe einen… Ich brauche eine… Ich kaufe ein…"
+    "de": "Mein Morgen",
+    "pt": "Escreva 4 frases sobre a sua manhã com verbos separáveis.",
+    "dica": "Ich stehe um … auf. Dann … ich … ein. Ich rufe … an."
   },
   "texto": null,
   "exercicios": [
     {
-      "id": "ld-2026-12-19-1",
+      "id": "ld-2026-12-20-1",
       "tipo": "lacuna",
-      "tema": "acusativo",
-      "pt": "Eu tenho um irmão.",
-      "frase": "Ich habe ___ Bruder.",
-      "resposta": "einen",
+      "tema": "separaveis",
+      "pt": "Eu me levanto às seis.",
+      "frase": "Ich stehe um sechs Uhr ___.",
+      "resposta": "auf",
       "opcoes": [
-        "einen",
-        "ein",
-        "eine"
+        "auf",
+        "an",
+        "mit"
       ],
-      "explicacao": "Bruder é masculino (der). No acusativo: ein → einen."
+      "explicacao": "aufstehen: auf vai para o fim."
     },
     {
-      "id": "ld-2026-12-19-2",
+      "id": "ld-2026-12-20-2",
       "tipo": "ordenar",
-      "tema": "acusativo",
-      "pt": "Eu preciso de um carro.",
-      "de": "Ich brauche einen Wagen.",
-      "aceitas": []
+      "tema": "separaveis",
+      "pt": "Eu ligo para você hoje.",
+      "de": "Ich rufe dich heute an.",
+      "aceitas": [
+        "Heute rufe ich dich an."
+      ]
     },
     {
-      "id": "ld-2026-12-19-3",
+      "id": "ld-2026-12-20-3",
       "tipo": "escolher",
-      "tema": "acusativo",
+      "tema": "separaveis",
       "pergunta": "Qual frase está correta?",
       "opcoes": [
-        "Ich kaufe den Tisch.",
-        "Ich kaufe der Tisch.",
-        "Ich kaufe dem Tischen."
+        "Kommst du heute mit?",
+        "Mitkommst du heute?",
+        "Kommst mit du heute?"
       ],
-      "resposta": "Ich kaufe den Tisch."
+      "resposta": "Kommst du heute mit?"
     },
     {
-      "id": "ld-2026-12-19-4",
+      "id": "ld-2026-12-20-4",
       "tipo": "traduzir",
-      "tema": "acusativo",
-      "pt": "Eu vejo o homem.",
-      "de": "Ich sehe den Mann.",
-      "aceitas": []
+      "tema": "separaveis",
+      "pt": "O filme começa às oito.",
+      "de": "Der Film fängt um acht Uhr an.",
+      "aceitas": [
+        "Um acht Uhr fängt der Film an."
+      ]
     }
   ],
   "revisoes": []

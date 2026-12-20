@@ -1,0 +1,430 @@
+{
+  "id": "u07",
+  "titulo": "Verbos separáveis",
+  "resumo": "anrufen, aufstehen, einkaufen, ankommen, mitkommen: o verbo fica na posição 2 e o prefixo vai para o fim.",
+  "gramatica": [
+    {
+      "titulo": "Verbos separáveis: o prefixo vai para o fim",
+      "explicacao": "Alguns verbos têm um <b>prefixo</b> (auf-, an-, ein-, mit-, ab-) que se separa. O verbo conjugado fica na <b>posição 2</b> e o <b>prefixo vai para o fim</b> da frase. Em português é parecido com “levantar-se”: o sentido vem do conjunto.",
+      "tabela": [
+        [
+          "infinitivo",
+          "frase",
+          "significado"
+        ],
+        [
+          "aufstehen",
+          "Ich stehe um sieben auf.",
+          "Eu me levanto às sete."
+        ],
+        [
+          "anrufen",
+          "Ich rufe dich an.",
+          "Eu ligo para você."
+        ],
+        [
+          "einkaufen",
+          "Wir kaufen ein.",
+          "Nós fazemos compras."
+        ],
+        [
+          "mitkommen",
+          "Er kommt mit.",
+          "Ele vem junto."
+        ]
+      ],
+      "exemplos": [
+        {
+          "de": "Ich stehe früh auf.",
+          "pt": "Eu me levanto cedo."
+        },
+        {
+          "de": "Sie ruft mich an.",
+          "pt": "Ela me liga."
+        }
+      ],
+      "dica": "Pense em duas peças: verbo na posição 2 e prefixo como “ponto final” da frase."
+    },
+    {
+      "titulo": "Perguntas e inversão",
+      "explicacao": "Na pergunta de sim/não o verbo vai para a posição 1, mas o <b>prefixo continua no fim</b>. Com tempo na frente (Heute…), o verbo fica na posição 2 e o prefixo no fim.",
+      "tabela": [
+        [
+          "tipo",
+          "exemplo",
+          "significado"
+        ],
+        [
+          "sim/não",
+          "Kommst du mit?",
+          "Você vem junto?"
+        ],
+        [
+          "W-Frage",
+          "Wann stehst du auf?",
+          "Quando você se levanta?"
+        ],
+        [
+          "inversão",
+          "Heute kaufe ich ein.",
+          "Hoje eu faço compras."
+        ],
+        [
+          "imperativo",
+          "Ruf mich an!",
+          "Ligue para mim!"
+        ]
+      ],
+      "exemplos": [
+        {
+          "de": "Wann kommt der Zug an?",
+          "pt": "Quando o trem chega?"
+        },
+        {
+          "de": "Morgen fange ich an.",
+          "pt": "Amanhã eu começo."
+        }
+      ],
+      "dica": "A última palavra da frase é quase sempre o prefixo."
+    },
+    {
+      "titulo": "Com modais e verbos que mudam a vogal",
+      "explicacao": "Com um <b>modal</b>, o verbo volta inteiro (sem separar) e vai para o fim: <i>Ich kann dich anrufen.</i> Alguns verbos mudam a vogal com er/sie: <b>fernsehen → er sieht fern</b>, <b>anfangen → er fängt an</b>, <b>einladen → er lädt ein</b>. E atenção: <b>verstehen</b> e <b>besuchen</b> NÃO se separam.",
+      "tabela": [
+        [
+          "infinitivo",
+          "ich",
+          "er/sie/es"
+        ],
+        [
+          "fernsehen",
+          "sehe … fern",
+          "sieht … fern"
+        ],
+        [
+          "anfangen",
+          "fange … an",
+          "fängt … an"
+        ],
+        [
+          "einladen",
+          "lade … ein",
+          "lädt … ein"
+        ],
+        [
+          "mitnehmen",
+          "nehme … mit",
+          "nimmt … mit"
+        ]
+      ],
+      "exemplos": [
+        {
+          "de": "Ich kann heute nicht mitkommen.",
+          "pt": "Hoje eu não posso vir junto."
+        },
+        {
+          "de": "Er sieht abends fern.",
+          "pt": "Ele vê TV à noite."
+        }
+      ],
+      "dica": "Prefixos be-, ver-, ent-, ge- nunca se separam."
+    }
+  ],
+  "texto": {
+    "titulo": "Mein Tag",
+    "titulo_pt": "Meu dia",
+    "linhas": [
+      {
+        "quem": "Paul",
+        "de": "Ich stehe um sieben Uhr auf.",
+        "pt": "Eu me levanto às sete."
+      },
+      {
+        "quem": "Ana",
+        "de": "So früh? Ich stehe erst um acht auf.",
+        "pt": "Tão cedo? Eu só me levanto às oito."
+      },
+      {
+        "quem": "Paul",
+        "de": "Dann kaufe ich im Supermarkt ein.",
+        "pt": "Depois faço compras no supermercado."
+      },
+      {
+        "quem": "Ana",
+        "de": "Kommst du heute Abend mit?",
+        "pt": "Você vem junto hoje à noite?"
+      },
+      {
+        "quem": "Paul",
+        "de": "Gern. Wann fängt der Film an?",
+        "pt": "Com prazer. Quando começa o filme?"
+      },
+      {
+        "quem": "Ana",
+        "de": "Er fängt um acht Uhr an.",
+        "pt": "Ele começa às oito."
+      },
+      {
+        "quem": "Paul",
+        "de": "Gut. Ich hole dich ab.",
+        "pt": "Ótimo. Eu busco você."
+      },
+      {
+        "quem": "Ana",
+        "de": "Super! Ruf mich bitte an.",
+        "pt": "Legal! Ligue para mim, por favor."
+      }
+    ],
+    "perguntas": [
+      {
+        "pergunta": "A que horas Paul se levanta?",
+        "opcoes": [
+          "Às sete",
+          "Às oito",
+          "Às nove"
+        ],
+        "resposta": 0
+      },
+      {
+        "pergunta": "O que Paul faz no supermercado?",
+        "opcoes": [
+          "Faz compras",
+          "Trabalha",
+          "Come"
+        ],
+        "resposta": 0
+      },
+      {
+        "pergunta": "Quando o filme começa?",
+        "opcoes": [
+          "Às oito",
+          "Às sete",
+          "Às dez"
+        ],
+        "resposta": 0
+      },
+      {
+        "pergunta": "Quem busca a Ana?",
+        "opcoes": [
+          "Paul",
+          "Ninguém",
+          "O ônibus"
+        ],
+        "resposta": 0
+      }
+    ]
+  },
+  "exercicios": [
+    {
+      "tipo": "ordenar",
+      "tema": "separaveis",
+      "pt": "Eu me levanto às sete horas.",
+      "de": "Ich stehe um sieben Uhr auf.",
+      "aceitas": [],
+      "id": "u07-e01"
+    },
+    {
+      "tipo": "ordenar",
+      "tema": "separaveis",
+      "pt": "Eu ligo para você amanhã.",
+      "de": "Ich rufe dich morgen an.",
+      "aceitas": [
+        "Morgen rufe ich dich an."
+      ],
+      "id": "u07-e02"
+    },
+    {
+      "tipo": "ordenar",
+      "tema": "separaveis",
+      "pt": "Nós fazemos compras no sábado.",
+      "de": "Wir kaufen am Samstag ein.",
+      "aceitas": [
+        "Am Samstag kaufen wir ein."
+      ],
+      "id": "u07-e03"
+    },
+    {
+      "tipo": "ordenar",
+      "tema": "separaveis",
+      "pt": "Você vem junto?",
+      "de": "Kommst du mit?",
+      "aceitas": [],
+      "id": "u07-e04"
+    },
+    {
+      "tipo": "ordenar",
+      "tema": "separaveis",
+      "pt": "O trem chega às oito.",
+      "de": "Der Zug kommt um acht Uhr an.",
+      "aceitas": [
+        "Um acht Uhr kommt der Zug an."
+      ],
+      "id": "u07-e05"
+    },
+    {
+      "tipo": "lacuna",
+      "tema": "separaveis",
+      "pt": "Ela se levanta cedo.",
+      "frase": "Sie steht früh ___.",
+      "resposta": "auf",
+      "opcoes": [
+        "auf",
+        "an",
+        "ein"
+      ],
+      "explicacao": "aufstehen: o prefixo auf vai para o fim.",
+      "id": "u07-e06"
+    },
+    {
+      "tipo": "lacuna",
+      "tema": "separaveis",
+      "pt": "Eu ligo para a Ana.",
+      "frase": "Ich rufe Ana ___.",
+      "resposta": "an",
+      "opcoes": [
+        "an",
+        "auf",
+        "mit"
+      ],
+      "explicacao": "anrufen: an vai para o fim.",
+      "id": "u07-e07"
+    },
+    {
+      "tipo": "lacuna",
+      "tema": "separaveis",
+      "pt": "Quando você chega?",
+      "frase": "Wann ___ du an?",
+      "resposta": "kommst",
+      "opcoes": [
+        "kommst",
+        "komme",
+        "kommt"
+      ],
+      "explicacao": "Com du: kommst. O prefixo an fica no fim.",
+      "id": "u07-e08"
+    },
+    {
+      "tipo": "lacuna",
+      "tema": "separaveis",
+      "pt": "Ele vê televisão.",
+      "frase": "Er ___ fern.",
+      "resposta": "sieht",
+      "opcoes": [
+        "sieht",
+        "sehen",
+        "siehst"
+      ],
+      "explicacao": "sehen muda a vogal: er sieht … fern.",
+      "id": "u07-e09"
+    },
+    {
+      "tipo": "escolher",
+      "tema": "separaveis",
+      "pergunta": "Qual frase está correta?",
+      "opcoes": [
+        "Ich kaufe heute ein.",
+        "Ich einkaufe heute.",
+        "Ich kaufe ein heute."
+      ],
+      "resposta": "Ich kaufe heute ein.",
+      "id": "u07-e10"
+    },
+    {
+      "tipo": "escolher",
+      "tema": "separaveis",
+      "pergunta": "Qual frase está correta?",
+      "opcoes": [
+        "Wir fangen um neun Uhr an.",
+        "Wir anfangen um neun Uhr.",
+        "Wir fangen an um neun Uhr."
+      ],
+      "resposta": "Wir fangen um neun Uhr an.",
+      "id": "u07-e11"
+    },
+    {
+      "tipo": "escolher",
+      "tema": "separaveis",
+      "pergunta": "Qual verbo NÃO é separável?",
+      "opcoes": [
+        "verstehen",
+        "aufstehen",
+        "anrufen"
+      ],
+      "resposta": "verstehen",
+      "explicacao": "ver- é um prefixo inseparável.",
+      "id": "u07-e12"
+    },
+    {
+      "tipo": "traduzir",
+      "tema": "separaveis",
+      "pt": "Eu abro a janela.",
+      "de": "Ich mache das Fenster auf.",
+      "aceitas": [],
+      "id": "u07-e13"
+    },
+    {
+      "tipo": "traduzir",
+      "tema": "separaveis",
+      "pt": "Eu venho junto.",
+      "de": "Ich komme mit.",
+      "aceitas": [],
+      "id": "u07-e14"
+    },
+    {
+      "tipo": "traduzir",
+      "tema": "separaveis",
+      "pt": "O ônibus parte às dez horas.",
+      "de": "Der Bus fährt um zehn Uhr ab.",
+      "aceitas": [
+        "Um zehn Uhr fährt der Bus ab."
+      ],
+      "id": "u07-e15"
+    },
+    {
+      "tipo": "traduzir",
+      "tema": "separaveis",
+      "pt": "Eu busco você na estação.",
+      "de": "Ich hole dich am Bahnhof ab.",
+      "aceitas": [
+        "Ich hole dich vom Bahnhof ab."
+      ],
+      "id": "u07-e16"
+    },
+    {
+      "tipo": "transformar",
+      "tema": "pergunta-sim-nao",
+      "de": "Du kommst mit.",
+      "instrucao": "Transforme em pergunta (sim/não)",
+      "resposta": "Kommst du mit?",
+      "aceitas": [],
+      "id": "u07-e17"
+    },
+    {
+      "tipo": "transformar",
+      "tema": "pergunta-sim-nao",
+      "de": "Du stehst früh auf.",
+      "instrucao": "Transforme em pergunta (sim/não)",
+      "resposta": "Stehst du früh auf?",
+      "aceitas": [],
+      "id": "u07-e18"
+    },
+    {
+      "tipo": "transformar",
+      "tema": "inversao",
+      "de": "Ich kaufe heute ein.",
+      "instrucao": "Comece com „Heute“",
+      "resposta": "Heute kaufe ich ein.",
+      "aceitas": [],
+      "id": "u07-e19"
+    },
+    {
+      "tipo": "transformar",
+      "tema": "modais",
+      "de": "Ich rufe dich an.",
+      "instrucao": "Use „möchten“ (Ich möchte …)",
+      "resposta": "Ich möchte dich anrufen.",
+      "aceitas": [],
+      "id": "u07-e20"
+    }
+  ]
+}

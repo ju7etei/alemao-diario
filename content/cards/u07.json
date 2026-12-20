@@ -1,0 +1,281 @@
+{
+  "unidade": "u07",
+  "cards": [
+    {
+      "id": "u07-001",
+      "de": "Ich stehe um sieben Uhr auf.",
+      "pt": "Eu me levanto às sete horas.",
+      "uso": "aufstehen: o prefixo auf vai para o fim."
+    },
+    {
+      "id": "u07-002",
+      "de": "Wann stehst du auf?",
+      "pt": "Quando você se levanta?",
+      "uso": "Na pergunta, auf continua no fim."
+    },
+    {
+      "id": "u07-003",
+      "de": "Er steht früh auf.",
+      "pt": "Ele se levanta cedo.",
+      "uso": "er/sie/es: steht … auf."
+    },
+    {
+      "id": "u07-004",
+      "de": "Ich rufe dich morgen an.",
+      "pt": "Eu te ligo amanhã.",
+      "uso": "anrufen: an vai para o fim."
+    },
+    {
+      "id": "u07-005",
+      "de": "Kannst du mich bitte anrufen?",
+      "pt": "Você pode me ligar, por favor?",
+      "uso": "Com modal, o verbo fica inteiro no fim: anrufen."
+    },
+    {
+      "id": "u07-006",
+      "de": "Ich kaufe im Supermarkt ein.",
+      "pt": "Eu faço compras no supermercado.",
+      "uso": "einkaufen: ein vai para o fim.",
+      "vocab": [
+        {
+          "de": "Supermarkt",
+          "art": "der",
+          "pt": "o supermercado",
+          "pl": "die Supermärkte"
+        }
+      ]
+    },
+    {
+      "id": "u07-007",
+      "de": "Wir kaufen heute Brot ein.",
+      "pt": "Hoje nós compramos pão.",
+      "uso": "einkaufen: ein no fim.",
+      "vocab": [
+        {
+          "de": "Brot",
+          "art": "das",
+          "pt": "o pão",
+          "pl": "die Brote"
+        }
+      ]
+    },
+    {
+      "id": "u07-008",
+      "de": "Der Zug kommt um acht Uhr an.",
+      "pt": "O trem chega às oito horas.",
+      "uso": "ankommen = chegar.",
+      "vocab": [
+        {
+          "de": "Zug",
+          "art": "der",
+          "pt": "o trem",
+          "pl": "die Züge"
+        }
+      ]
+    },
+    {
+      "id": "u07-009",
+      "de": "Wann kommst du an?",
+      "pt": "Quando você chega?",
+      "uso": "ankommen: kommst … an."
+    },
+    {
+      "id": "u07-010",
+      "de": "Kommst du mit?",
+      "pt": "Você vem junto?",
+      "uso": "mitkommen: mit vai para o fim."
+    },
+    {
+      "id": "u07-011",
+      "de": "Ich komme gern mit.",
+      "pt": "Eu venho junto com prazer.",
+      "uso": "gern = com prazer."
+    },
+    {
+      "id": "u07-012",
+      "de": "Sie macht das Fenster auf.",
+      "pt": "Ela abre a janela.",
+      "uso": "aufmachen = abrir.",
+      "vocab": [
+        {
+          "de": "Fenster",
+          "art": "das",
+          "pt": "a janela",
+          "pl": "die Fenster"
+        }
+      ]
+    },
+    {
+      "id": "u07-013",
+      "de": "Mach bitte die Tür zu!",
+      "pt": "Feche a porta, por favor!",
+      "uso": "No imperativo o prefixo também vai para o fim.",
+      "vocab": [
+        {
+          "de": "Tür",
+          "art": "die",
+          "pt": "a porta",
+          "pl": "die Türen"
+        }
+      ]
+    },
+    {
+      "id": "u07-014",
+      "de": "Ich mache das Licht aus.",
+      "pt": "Eu apago a luz.",
+      "uso": "ausmachen = apagar/desligar.",
+      "vocab": [
+        {
+          "de": "Licht",
+          "art": "das",
+          "pt": "a luz",
+          "pl": "die Lichter"
+        }
+      ]
+    },
+    {
+      "id": "u07-015",
+      "de": "Wir fangen um neun Uhr an.",
+      "pt": "Nós começamos às nove horas.",
+      "uso": "anfangen = começar; fangen … an."
+    },
+    {
+      "id": "u07-016",
+      "de": "Der Film fängt gleich an.",
+      "pt": "O filme começa já já.",
+      "uso": "anfangen muda a vogal: er fängt an.",
+      "vocab": [
+        {
+          "de": "Film",
+          "art": "der",
+          "pt": "o filme",
+          "pl": "die Filme"
+        }
+      ]
+    },
+    {
+      "id": "u07-017",
+      "de": "Ich sehe abends fern.",
+      "pt": "Eu vejo televisão à noite.",
+      "uso": "fernsehen = ver TV; fern vai para o fim."
+    },
+    {
+      "id": "u07-018",
+      "de": "Er sieht nie fern.",
+      "pt": "Ele nunca vê televisão.",
+      "uso": "sehen muda a vogal: er sieht … fern."
+    },
+    {
+      "id": "u07-019",
+      "de": "Ich räume die Wohnung auf.",
+      "pt": "Eu arrumo o apartamento.",
+      "uso": "aufräumen = arrumar.",
+      "vocab": [
+        {
+          "de": "Wohnung",
+          "art": "die",
+          "pt": "o apartamento",
+          "pl": "die Wohnungen"
+        }
+      ]
+    },
+    {
+      "id": "u07-020",
+      "de": "Wir laden Freunde ein.",
+      "pt": "Nós convidamos amigos.",
+      "uso": "einladen = convidar.",
+      "vocab": [
+        {
+          "de": "Freund",
+          "art": "der",
+          "pt": "o amigo",
+          "pl": "die Freunde"
+        }
+      ]
+    },
+    {
+      "id": "u07-021",
+      "de": "Sie lädt mich zum Essen ein.",
+      "pt": "Ela me convida para comer.",
+      "uso": "einladen muda a vogal: sie lädt … ein."
+    },
+    {
+      "id": "u07-022",
+      "de": "Ich nehme einen Kaffee mit.",
+      "pt": "Eu levo um café.",
+      "uso": "mitnehmen = levar junto; einen = acusativo."
+    },
+    {
+      "id": "u07-023",
+      "de": "Nimmst du den Bus?",
+      "pt": "Você pega o ônibus?",
+      "uso": "nehmen (não separável): nimmst."
+    },
+    {
+      "id": "u07-024",
+      "de": "Der Bus fährt um zehn Uhr ab.",
+      "pt": "O ônibus parte às dez horas.",
+      "uso": "abfahren = partir.",
+      "vocab": [
+        {
+          "de": "Bus",
+          "art": "der",
+          "pt": "o ônibus",
+          "pl": "die Busse"
+        }
+      ]
+    },
+    {
+      "id": "u07-025",
+      "de": "Ich hole dich vom Bahnhof ab.",
+      "pt": "Eu te busco na estação.",
+      "uso": "abholen = buscar.",
+      "vocab": [
+        {
+          "de": "Bahnhof",
+          "art": "der",
+          "pt": "a estação de trem",
+          "pl": "die Bahnhöfe"
+        }
+      ]
+    },
+    {
+      "id": "u07-026",
+      "de": "Ruf mich bitte an!",
+      "pt": "Ligue para mim, por favor!",
+      "uso": "Imperativo: Ruf … an!"
+    },
+    {
+      "id": "u07-027",
+      "de": "Heute stehe ich spät auf.",
+      "pt": "Hoje eu me levanto tarde.",
+      "uso": "Inversão: o verbo continua na posição 2, auf no fim."
+    },
+    {
+      "id": "u07-028",
+      "de": "Am Samstag kaufen wir ein.",
+      "pt": "No sábado nós fazemos compras.",
+      "uso": "Inversão com verbo separável."
+    },
+    {
+      "id": "u07-029",
+      "de": "Ich verstehe das nicht.",
+      "pt": "Eu não entendo isso.",
+      "uso": "verstehen NÃO é separável: ver- fica colado ao verbo."
+    },
+    {
+      "id": "u07-030",
+      "de": "Ich besuche meine Oma.",
+      "pt": "Eu visito minha avó.",
+      "uso": "besuchen NÃO é separável: be- fica colado.",
+      "vocab": [
+        {
+          "de": "Oma",
+          "art": "die",
+          "pt": "a vovó",
+          "pl": "die Omas"
+        }
+      ]
+    }
+  ]
+}

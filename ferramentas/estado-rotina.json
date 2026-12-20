@@ -1,8 +1,8 @@
 {
-  "ultimaExecucao": "2026-12-19",
+  "ultimaExecucao": "2026-12-20",
   "ultimaUnidadeCriada": {
-    "id": "u06",
-    "data": "2026-12-16"
+    "id": "u07",
+    "data": "2026-12-20"
   },
   "documentosProcessados": [],
   "noticiasUsadas": [
@@ -21,6 +21,7 @@
     "https://www.nachrichtenleicht.de/klingbeil-spd-chef-100.html",
     "https://www.nachrichtenleicht.de/sport-russland-100.html",
     "https://www.nachrichtenleicht.de/miet-vorschlaege-100.html",
-    "https://www.nachrichtenleicht.de/eu-tiktok-100.html"
+    "https://www.nachrichtenleicht.de/eu-tiktok-100.html",
+    "https://www.nachrichtenleicht.de/viele-vermisste-im-ukraine-krieg-100.html"
   ]
 }
