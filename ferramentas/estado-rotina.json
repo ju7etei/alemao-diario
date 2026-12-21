@@ -1,11 +1,12 @@
 {
-  "ultimaExecucao": "2026-12-20",
+  "ultimaExecucao": "2026-12-21",
   "ultimaUnidadeCriada": {
     "id": "u07",
     "data": "2026-12-20"
   },
   "documentosProcessados": [],
   "noticiasUsadas": [
+    "https://www.nachrichtenleicht.de/afd-bundesrat-100.html",
     "https://www.nachrichtenleicht.de/usa-trump-epstein-100.html",
     "https://www.nachrichtenleicht.de/g20-gipfel-merz-russland-100.html",
     "https://www.nachrichtenleicht.de/siegmund-afd-minister-praesident-100.html",

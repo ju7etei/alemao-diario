@@ -1,58 +1,56 @@
 {
-  "data": "2026-12-20",
-  "foco": "separaveis",
-  "mensagem": "Hoje o foco são os verbos separáveis: o verbo fica na posição 2 e o prefixo (auf, an, ein, mit…) vai para o fim!",
+  "data": "2026-12-21",
+  "foco": "modais",
+  "mensagem": "Hoje o foco são os verbos modais: o modal fica na posição 2 e o outro verbo vai para o fim no infinitivo!",
   "escrita": {
-    "de": "Mein Morgen",
-    "pt": "Escreva 4 frases sobre a sua manhã com verbos separáveis.",
-    "dica": "Ich stehe um … auf. Dann … ich … ein. Ich rufe … an."
+    "de": "Mein Wochenende",
+    "pt": "Escreva 4 frases sobre o fim de semana com können, wollen ou möchten.",
+    "dica": "Am Samstag möchte ich … Ich kann …"
   },
   "texto": null,
   "exercicios": [
     {
-      "id": "ld-2026-12-20-1",
+      "id": "ld-2026-12-21-1",
       "tipo": "lacuna",
-      "tema": "separaveis",
-      "pt": "Eu me levanto às seis.",
-      "frase": "Ich stehe um sechs Uhr ___.",
-      "resposta": "auf",
+      "tema": "modais",
+      "pt": "Eu quero aprender alemão.",
+      "frase": "Ich ___ Deutsch lernen.",
+      "resposta": "will",
       "opcoes": [
-        "auf",
-        "an",
-        "mit"
+        "will",
+        "willst",
+        "wollen"
       ],
-      "explicacao": "aufstehen: auf vai para o fim."
+      "explicacao": "ich will: wollen não leva -e na 1ª pessoa."
     },
     {
-      "id": "ld-2026-12-20-2",
+      "id": "ld-2026-12-21-2",
       "tipo": "ordenar",
-      "tema": "separaveis",
-      "pt": "Eu ligo para você hoje.",
-      "de": "Ich rufe dich heute an.",
-      "aceitas": [
-        "Heute rufe ich dich an."
-      ]
+      "tema": "modais",
+      "pt": "Eu posso falar um pouco de alemão.",
+      "de": "Ich kann ein bisschen Deutsch sprechen.",
+      "aceitas": []
     },
     {
-      "id": "ld-2026-12-20-3",
+      "id": "ld-2026-12-21-3",
       "tipo": "escolher",
-      "tema": "separaveis",
+      "tema": "modais",
       "pergunta": "Qual frase está correta?",
       "opcoes": [
-        "Kommst du heute mit?",
-        "Mitkommst du heute?",
-        "Kommst mit du heute?"
+        "Kannst du mir helfen?",
+        "Du kannst helfen mir?",
+        "Kannst du helfen mir?"
       ],
-      "resposta": "Kommst du heute mit?"
+      "resposta": "Kannst du mir helfen?"
     },
     {
-      "id": "ld-2026-12-20-4",
+      "id": "ld-2026-12-21-4",
       "tipo": "traduzir",
-      "tema": "separaveis",
-      "pt": "O filme começa às oito.",
-      "de": "Der Film fängt um acht Uhr an.",
+      "tema": "modais",
+      "pt": "Hoje eu preciso trabalhar.",
+      "de": "Heute muss ich arbeiten.",
       "aceitas": [
-        "Um acht Uhr fängt der Film an."
+        "Ich muss heute arbeiten."
       ]
     }
   ],

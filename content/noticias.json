@@ -1,6 +1,176 @@
 {
   "noticias": [
     {
+      "id": "2026-12-21-afd-verbot",
+      "data": "2026-12-21",
+      "titulo": "Prüfung für ein AfD-Verbot",
+      "titulo_pt": "Exame de uma possível proibição da AfD",
+      "nivel": "A2",
+      "tema": "Política",
+      "paragrafos": [
+        {
+          "de": "Der Bundesrat will prüfen, ob man die AfD verbieten kann.",
+          "pt": "O Bundesrat quer examinar se é possível proibir a AfD."
+        },
+        {
+          "de": "Eine Arbeitsgruppe soll die Chancen für ein Verbot prüfen.",
+          "pt": "Um grupo de trabalho deve examinar as chances de uma proibição."
+        },
+        {
+          "de": "Der Verfassungsschutz sagt: Teile der AfD sind rechtsextrem.",
+          "pt": "O Serviço de Proteção da Constituição diz: partes da AfD são de extrema direita."
+        },
+        {
+          "de": "Über ein Verbot entscheidet das Bundesverfassungsgericht. Die Regeln sind streng.",
+          "pt": "Quem decide sobre uma proibição é o Tribunal Constitucional Federal. As regras são rígidas."
+        },
+        {
+          "de": "Viele Politiker von SPD, CDU und Grünen sind dafür.",
+          "pt": "Muitos políticos do SPD, da CDU e dos Verdes são a favor."
+        },
+        {
+          "de": "Andere sagen: Wir sollten lieber bessere Politik machen. Ein Verfahren kann Jahre dauern.",
+          "pt": "Outros dizem: é melhor fazer uma política melhor. Um processo pode durar anos."
+        }
+      ],
+      "glossario": [
+        {
+          "de": "Bundesrat",
+          "art": "der",
+          "pt": "o Bundesrat (conselho dos estados)",
+          "pl": null
+        },
+        {
+          "de": "Partei",
+          "art": "die",
+          "pt": "o partido",
+          "pl": "die Parteien"
+        },
+        {
+          "de": "Verbot",
+          "art": "das",
+          "pt": "a proibição",
+          "pl": "die Verbote"
+        },
+        {
+          "de": "Arbeitsgruppe",
+          "art": "die",
+          "pt": "o grupo de trabalho",
+          "pl": "die Arbeitsgruppen"
+        },
+        {
+          "de": "Demokratie",
+          "art": "die",
+          "pt": "a democracia",
+          "pl": "die Demokratien"
+        },
+        {
+          "de": "Gericht",
+          "art": "das",
+          "pt": "o tribunal",
+          "pl": "die Gerichte"
+        },
+        {
+          "de": "Politiker",
+          "art": "der",
+          "pt": "o político",
+          "pl": "die Politiker"
+        },
+        {
+          "de": "prüfen",
+          "art": null,
+          "pt": "examinar, verificar"
+        },
+        {
+          "de": "verbieten",
+          "art": null,
+          "pt": "proibir"
+        },
+        {
+          "de": "streng",
+          "art": null,
+          "pt": "rígido, severo"
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "O que o Bundesrat quer?",
+          "opcoes": [
+            "Um grupo de trabalho para examinar uma proibição da AfD",
+            "Eleições novas na Alemanha",
+            "Uma nova lei de trânsito"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "Quem decide sobre a proibição de um partido?",
+          "opcoes": [
+            "O Tribunal Constitucional Federal",
+            "O Bundesrat sozinho",
+            "A polícia"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "O que alguns políticos preferem?",
+          "opcoes": [
+            "Fazer uma política melhor",
+            "Proibir todos os partidos",
+            "Não fazer nada nunca"
+          ],
+          "resposta": 0
+        }
+      ],
+      "cards": [
+        {
+          "id": "n-2026-12-21-afd-1",
+          "de": "Der Bundesrat prüft ein Verbot.",
+          "pt": "O Bundesrat examina uma proibição.",
+          "uso": "prüfen = examinar. Verbo na posição 2, como sempre.",
+          "vocab": [
+            {
+              "de": "Verbot",
+              "art": "das",
+              "pt": "a proibição",
+              "pl": "die Verbote"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-21-afd-2",
+          "de": "Die Regeln sind sehr streng.",
+          "pt": "As regras são muito rígidas.",
+          "uso": "streng = rígido. Com sein, o adjetivo não muda.",
+          "vocab": [
+            {
+              "de": "Regel",
+              "art": "die",
+              "pt": "a regra",
+              "pl": "die Regeln"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-21-afd-3",
+          "de": "Ein Verfahren kann Jahre dauern.",
+          "pt": "Um processo pode durar anos.",
+          "uso": "Modal können + infinitivo no fim: dauern.",
+          "vocab": [
+            {
+              "de": "Verfahren",
+              "art": "das",
+              "pt": "o processo",
+              "pl": "die Verfahren"
+            }
+          ]
+        }
+      ],
+      "fonte": {
+        "nome": "nachrichtenleicht.de",
+        "url": "https://www.nachrichtenleicht.de/afd-bundesrat-100.html"
+      }
+    },
+    {
       "id": "2026-12-20-ukraine-vermisste",
       "data": "2026-12-20",
       "titulo": "Viele Vermisste im Ukraine-Krieg",
