@@ -1,6 +1,166 @@
 {
   "noticias": [
     {
+      "id": "2026-12-22-serbien-explosion",
+      "data": "2026-12-22",
+      "titulo": "Explosion in Serbien: Verdacht gegen Russland",
+      "titulo_pt": "Explosão na Sérvia: suspeita contra a Rússia",
+      "nivel": "A2",
+      "tema": "Geopolítica",
+      "paragrafos": [
+        {
+          "de": "In Serbien ist eine Fabrik explodiert. 16 Menschen sind gestorben.",
+          "pt": "Na Sérvia, uma fábrica explodiu. 16 pessoas morreram."
+        },
+        {
+          "de": "Mehr als 1.700 Menschen sind verletzt.",
+          "pt": "Mais de 1.700 pessoas ficaram feridas."
+        },
+        {
+          "de": "Die Fabrik hat Sprengstoff gemacht.",
+          "pt": "A fábrica fabricava explosivos."
+        },
+        {
+          "de": "Zeitungen schreiben: Ein russischer Geheimdienst ist vielleicht schuld.",
+          "pt": "Jornais escrevem: um serviço secreto russo talvez seja o culpado."
+        },
+        {
+          "de": "Es gibt aber noch keine Beweise. Die USA bestätigen es nicht.",
+          "pt": "Mas ainda não há provas. Os EUA não confirmam."
+        },
+        {
+          "de": "Serbische Firmen verkaufen Munition an die Ukraine. Russland findet das nicht gut.",
+          "pt": "Empresas sérvias vendem munição à Ucrânia. A Rússia não gosta disso."
+        }
+      ],
+      "glossario": [
+        {
+          "de": "Fabrik",
+          "art": "die",
+          "pt": "a fábrica",
+          "pl": "die Fabriken"
+        },
+        {
+          "de": "Sprengstoff",
+          "art": "der",
+          "pt": "o explosivo",
+          "pl": "die Sprengstoffe"
+        },
+        {
+          "de": "Geheimdienst",
+          "art": "der",
+          "pt": "o serviço secreto",
+          "pl": "die Geheimdienste"
+        },
+        {
+          "de": "Beweis",
+          "art": "der",
+          "pt": "a prova",
+          "pl": "die Beweise"
+        },
+        {
+          "de": "Munition",
+          "art": "die",
+          "pt": "a munição",
+          "pl": null
+        },
+        {
+          "de": "Anschlag",
+          "art": "der",
+          "pt": "o atentado",
+          "pl": "die Anschläge"
+        },
+        {
+          "de": "explodieren",
+          "art": null,
+          "pt": "explodir",
+          "pl": null
+        },
+        {
+          "de": "bestätigen",
+          "art": null,
+          "pt": "confirmar",
+          "pl": null
+        },
+        {
+          "de": "verletzt",
+          "art": null,
+          "pt": "ferido",
+          "pl": null
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "O que aconteceu na Sérvia?",
+          "opcoes": [
+            "Uma fábrica explodiu",
+            "Houve uma eleição",
+            "Uma ponte caiu"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "O que dizem os jornais?",
+          "opcoes": [
+            "Um serviço secreto russo talvez seja culpado",
+            "A explosão foi um acidente confirmado",
+            "A Ucrânia é a culpada"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "Já existem provas?",
+          "opcoes": [
+            "Não, ainda não",
+            "Sim, muitas",
+            "Sim, os EUA confirmaram"
+          ],
+          "resposta": 0
+        }
+      ],
+      "cards": [
+        {
+          "id": "n-2026-12-22-serbien-1",
+          "de": "Eine Fabrik ist explodiert.",
+          "pt": "Uma fábrica explodiu.",
+          "uso": "Perfeito com sein: ist explodiert (verbo de mudança de estado).",
+          "vocab": [
+            {
+              "de": "Fabrik",
+              "art": "die",
+              "pt": "a fábrica",
+              "pl": "die Fabriken"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-22-serbien-2",
+          "de": "Es gibt noch keine Beweise.",
+          "pt": "Ainda não há provas.",
+          "uso": "es gibt + acusativo. Plural: keine Beweise.",
+          "vocab": [
+            {
+              "de": "Beweis",
+              "art": "der",
+              "pt": "a prova",
+              "pl": "die Beweise"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-22-serbien-3",
+          "de": "Die USA bestätigen das nicht.",
+          "pt": "Os EUA não confirmam isso.",
+          "uso": "nicht no fim da frase nega o verbo.",
+          "vocab": []
+        }
+      ],
+      "fonte": {
+        "nome": "nachrichtenleicht.de",
+        "url": "https://www.nachrichtenleicht.de/explosion-in-serbien-verdacht-gegen-russland-100.html"
+      }
+    },
+    {
       "id": "2026-12-21-afd-verbot",
       "data": "2026-12-21",
       "titulo": "Prüfung für ein AfD-Verbot",
