@@ -1,6 +1,173 @@
 {
   "noticias": [
     {
+      "id": "2026-12-23-uno-generalsekretaerin",
+      "data": "2026-12-23",
+      "titulo": "Neue UNO-Chefin für zwei Monate",
+      "titulo_pt": "Nova chefe da ONU por dois meses",
+      "nivel": "A2",
+      "tema": "Geopolítica",
+      "paragrafos": [
+        {
+          "de": "Antonio Guterres hört Ende Dezember auf. Er war zehn Jahre UNO-Chef.",
+          "pt": "Antonio Guterres sai no fim de dezembro. Ele foi chefe da ONU por dez anos."
+        },
+        {
+          "de": "Die UNO hat noch keinen Nachfolger gefunden.",
+          "pt": "A ONU ainda não encontrou um sucessor."
+        },
+        {
+          "de": "Deshalb gibt es eine Übergangslösung.",
+          "pt": "Por isso há uma solução provisória."
+        },
+        {
+          "de": "Catherine Pollard aus Guyana übernimmt das Amt für zwei Monate.",
+          "pt": "Catherine Pollard, de Guiana, assume o cargo por dois meses."
+        },
+        {
+          "de": "Sie arbeitet schon lange für die UNO.",
+          "pt": "Ela trabalha há muito tempo para a ONU."
+        },
+        {
+          "de": "Der Sicherheitsrat kann Kandidaten vorschlagen. Die Länder sind aber uneinig.",
+          "pt": "O Conselho de Segurança pode propor candidatos. Mas os países não concordam."
+        }
+      ],
+      "glossario": [
+        {
+          "de": "Nachfolger",
+          "art": "der",
+          "pt": "o sucessor",
+          "pl": "die Nachfolger"
+        },
+        {
+          "de": "Amt",
+          "art": "das",
+          "pt": "o cargo",
+          "pl": "die Ämter"
+        },
+        {
+          "de": "Sicherheitsrat",
+          "art": "der",
+          "pt": "o Conselho de Segurança",
+          "pl": null
+        },
+        {
+          "de": "Land",
+          "art": "das",
+          "pt": "o país",
+          "pl": "die Länder"
+        },
+        {
+          "de": "Übergangslösung",
+          "art": "die",
+          "pt": "a solução provisória",
+          "pl": "die Übergangslösungen"
+        },
+        {
+          "de": "Kandidat",
+          "art": "der",
+          "pt": "o candidato",
+          "pl": "die Kandidaten"
+        },
+        {
+          "de": "übernehmen",
+          "art": null,
+          "pt": "assumir",
+          "pl": null
+        },
+        {
+          "de": "vorschlagen",
+          "art": null,
+          "pt": "propor",
+          "pl": null
+        },
+        {
+          "de": "uneinig",
+          "art": null,
+          "pt": "em desacordo",
+          "pl": null
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "Quanto tempo Pollard fica no cargo?",
+          "opcoes": [
+            "Dois meses",
+            "Dez anos",
+            "Um dia"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "De que país ela vem?",
+          "opcoes": [
+            "Guiana",
+            "Alemanha",
+            "Brasil"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "Por que há uma solução provisória?",
+          "opcoes": [
+            "Não há sucessor ainda",
+            "Guterres ficou doente",
+            "Houve uma guerra"
+          ],
+          "resposta": 0
+        }
+      ],
+      "cards": [
+        {
+          "id": "n-2026-12-23-uno-1",
+          "de": "Er hört im Dezember auf.",
+          "pt": "Ele para em dezembro.",
+          "uso": "aufhören é separável: Er hört auf.",
+          "vocab": [
+            {
+              "de": "Dezember",
+              "art": "der",
+              "pt": "dezembro",
+              "pl": null
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-23-uno-2",
+          "de": "Sie übernimmt das Amt.",
+          "pt": "Ela assume o cargo.",
+          "uso": "übernehmen não é separável; sie übernimmt.",
+          "vocab": [
+            {
+              "de": "Amt",
+              "art": "das",
+              "pt": "o cargo",
+              "pl": "die Ämter"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-23-uno-3",
+          "de": "Die Länder sind uneinig.",
+          "pt": "Os países estão em desacordo.",
+          "uso": "Plural de das Land: die Länder.",
+          "vocab": [
+            {
+              "de": "Land",
+              "art": "das",
+              "pt": "o país",
+              "pl": "die Länder"
+            }
+          ]
+        }
+      ],
+      "fonte": {
+        "nome": "nachrichtenleicht.de",
+        "url": "https://www.nachrichtenleicht.de/catherine-pollard-uno-100.html"
+      }
+    },
+    {
       "id": "2026-12-22-serbien-explosion",
       "data": "2026-12-22",
       "titulo": "Explosion in Serbien: Verdacht gegen Russland",

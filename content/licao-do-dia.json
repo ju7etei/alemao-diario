@@ -1,56 +1,58 @@
 {
-  "data": "2026-12-22",
-  "foco": "separaveis",
-  "mensagem": "Hoje o foco são os verbos separáveis: o prefixo vai para o fim da frase (Ich stehe um 7 Uhr auf)!",
+  "data": "2026-12-23",
+  "foco": "inversao",
+  "mensagem": "Hoje o foco é a inversão: com Heute, Morgen, Dann… o verbo continua na 2ª posição (Heute lerne ich Deutsch)!",
   "escrita": {
-    "de": "Mein Morgen",
-    "pt": "Escreva 4 frases sobre a sua manhã com verbos separáveis.",
-    "dica": "Ich stehe um … auf. Dann rufe ich … an."
+    "de": "Mein Wochenende",
+    "pt": "Escreva 4 frases sobre o fim de semana começando com Am Samstag, Dann, Am Sonntag.",
+    "dica": "Am Samstag gehe ich… Dann koche ich…"
   },
   "texto": null,
   "exercicios": [
     {
-      "id": "ld-2026-12-22-1",
-      "tipo": "lacuna",
-      "tema": "separaveis",
-      "pt": "Eu acordo às sete horas.",
-      "frase": "Ich stehe um sieben Uhr ___.",
-      "resposta": "auf",
-      "opcoes": [
-        "auf",
-        "an",
-        "ein"
-      ],
-      "explicacao": "aufstehen: o prefixo auf vai para o fim."
-    },
-    {
-      "id": "ld-2026-12-22-2",
+      "id": "ld-2026-12-23-1",
       "tipo": "ordenar",
-      "tema": "separaveis",
-      "pt": "Eu ligo para a Ana.",
-      "de": "Ich rufe Ana an.",
+      "tema": "inversao",
+      "pt": "Hoje eu aprendo alemão.",
+      "de": "Heute lerne ich Deutsch.",
       "aceitas": []
     },
     {
-      "id": "ld-2026-12-22-3",
-      "tipo": "escolher",
-      "tema": "separaveis",
-      "pergunta": "Qual frase está correta?",
+      "id": "ld-2026-12-23-2",
+      "tipo": "lacuna",
+      "tema": "inversao",
+      "pt": "Amanhã eu trabalho.",
+      "frase": "Morgen ___ ich.",
+      "resposta": "arbeite",
       "opcoes": [
-        "Kommst du mit?",
-        "Mitkommst du?",
-        "Kommst mit du?"
+        "arbeite",
+        "ich",
+        "arbeitest"
       ],
-      "resposta": "Kommst du mit?"
+      "explicacao": "Depois de Morgen, o verbo vem logo em seguida: Morgen arbeite ich."
     },
     {
-      "id": "ld-2026-12-22-4",
+      "id": "ld-2026-12-23-3",
+      "tipo": "escolher",
+      "tema": "inversao",
+      "pergunta": "Qual frase está correta?",
+      "opcoes": [
+        "Dann gehe ich nach Hause.",
+        "Dann ich gehe nach Hause.",
+        "Dann nach Hause gehe ich."
+      ],
+      "resposta": "Dann gehe ich nach Hause."
+    },
+    {
+      "id": "ld-2026-12-23-4",
       "tipo": "traduzir",
-      "tema": "separaveis",
-      "pt": "Hoje eu faço compras.",
-      "de": "Heute kaufe ich ein.",
+      "tema": "inversao",
+      "pt": "Agora eu estou em casa.",
+      "de": "Jetzt bin ich zu Hause.",
       "aceitas": [
-        "Ich kaufe heute ein."
+        "Jetzt bin ich zuhause.",
+        "Ich bin jetzt zu Hause.",
+        "Ich bin jetzt zuhause."
       ]
     }
   ],
