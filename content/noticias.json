@@ -1,6 +1,165 @@
 {
   "noticias": [
     {
+      "id": "2026-12-24-twitch-eu-recht",
+      "data": "2026-12-24",
+      "titulo": "Ärger für Twitch in Europa",
+      "titulo_pt": "Problemas para a Twitch na Europa",
+      "nivel": "A2",
+      "tema": "Sociedade",
+      "paragrafos": [
+        {
+          "de": "Twitch ist eine Internet-Plattform. Dort spielen Menschen Computerspiele und andere schauen zu.",
+          "pt": "A Twitch é uma plataforma de internet. Lá as pessoas jogam e outras assistem."
+        },
+        {
+          "de": "In Deutschland nutzen etwa vier Millionen Menschen Twitch.",
+          "pt": "Na Alemanha, cerca de quatro milhões de pessoas usam a Twitch."
+        },
+        {
+          "de": "Die Bundesnetzagentur prüft Internet-Plattformen. Sie sagt: Twitch hält sich nicht an das europäische Recht.",
+          "pt": "A Agência Federal de Redes controla plataformas. Ela diz: a Twitch não cumpre a lei europeia."
+        },
+        {
+          "de": "Es ist zu schwer, verbotene Inhalte zu melden.",
+          "pt": "É difícil demais denunciar conteúdos proibidos."
+        },
+        {
+          "de": "Außerdem erfahren Nutzer nicht, warum ein Konto gesperrt wurde.",
+          "pt": "Além disso, os usuários não descobrem por que uma conta foi bloqueada."
+        },
+        {
+          "de": "Twitch muss das ändern. Sonst droht eine Strafe.",
+          "pt": "A Twitch precisa mudar isso. Senão, pode haver multa."
+        }
+      ],
+      "glossario": [
+        {
+          "de": "Plattform",
+          "art": "die",
+          "pt": "a plataforma",
+          "pl": "die Plattformen"
+        },
+        {
+          "de": "Recht",
+          "art": "das",
+          "pt": "a lei, o direito",
+          "pl": null
+        },
+        {
+          "de": "Inhalt",
+          "art": "der",
+          "pt": "o conteúdo",
+          "pl": "die Inhalte"
+        },
+        {
+          "de": "Nutzer",
+          "art": "der",
+          "pt": "o usuário",
+          "pl": "die Nutzer"
+        },
+        {
+          "de": "Konto",
+          "art": "das",
+          "pt": "a conta",
+          "pl": "die Konten"
+        },
+        {
+          "de": "Strafe",
+          "art": "die",
+          "pt": "a multa, a pena",
+          "pl": "die Strafen"
+        },
+        {
+          "de": "prüfen",
+          "art": null,
+          "pt": "verificar",
+          "pl": null
+        },
+        {
+          "de": "melden",
+          "art": null,
+          "pt": "denunciar, informar",
+          "pl": null
+        },
+        {
+          "de": "verboten",
+          "art": null,
+          "pt": "proibido",
+          "pl": null
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "Quem controla a Twitch neste caso?",
+          "opcoes": [
+            "A Bundesnetzagentur",
+            "Um jornal",
+            "A polícia"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "Qual é um problema apontado?",
+          "opcoes": [
+            "Difícil denunciar conteúdo proibido",
+            "A Twitch é cara",
+            "Não há jogos"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "O que pode acontecer se nada mudar?",
+          "opcoes": [
+            "Uma multa",
+            "Um prêmio",
+            "Nada"
+          ],
+          "resposta": 0
+        }
+      ],
+      "cards": [
+        {
+          "id": "n-2026-12-24-twitch-1",
+          "de": "Ich spiele gern am Computer.",
+          "pt": "Eu gosto de jogar no computador.",
+          "uso": "gern = com prazer; fica depois do verbo.",
+          "vocab": [
+            {
+              "de": "Computer",
+              "art": "der",
+              "pt": "o computador",
+              "pl": "die Computer"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-24-twitch-2",
+          "de": "Ich habe kein Konto.",
+          "pt": "Eu não tenho conta.",
+          "uso": "kein nega substantivo sem artigo ou com ein.",
+          "vocab": [
+            {
+              "de": "Konto",
+              "art": "das",
+              "pt": "a conta",
+              "pl": "die Konten"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-24-twitch-3",
+          "de": "Das ist nicht erlaubt.",
+          "pt": "Isso não é permitido.",
+          "uso": "nicht antes do adjetivo erlaubt."
+        }
+      ],
+      "fonte": {
+        "nome": "nachrichtenleicht.de",
+        "url": "https://www.nachrichtenleicht.de/bundes-netz-agentur-twitch-100.html"
+      }
+    },
+    {
       "id": "2026-12-23-uno-generalsekretaerin",
       "data": "2026-12-23",
       "titulo": "Neue UNO-Chefin für zwei Monate",

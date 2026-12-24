@@ -1,8 +1,8 @@
 {
-  "ultimaExecucao": "2026-12-23",
+  "ultimaExecucao": "2026-12-24",
   "ultimaUnidadeCriada": {
-    "id": "u07",
-    "data": "2026-12-20"
+    "id": "u08",
+    "data": "2026-12-24"
   },
   "documentosProcessados": [],
   "noticiasUsadas": [
@@ -25,6 +25,7 @@
     "https://www.nachrichtenleicht.de/eu-tiktok-100.html",
     "https://www.nachrichtenleicht.de/viele-vermisste-im-ukraine-krieg-100.html",
     "https://www.nachrichtenleicht.de/explosion-in-serbien-verdacht-gegen-russland-100.html",
-    "https://www.nachrichtenleicht.de/catherine-pollard-uno-100.html"
+    "https://www.nachrichtenleicht.de/catherine-pollard-uno-100.html",
+    "https://www.nachrichtenleicht.de/bundes-netz-agentur-twitch-100.html"
   ]
 }

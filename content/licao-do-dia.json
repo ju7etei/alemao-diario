@@ -1,59 +1,58 @@
 {
-  "data": "2026-12-23",
-  "foco": "inversao",
-  "mensagem": "Hoje o foco é a inversão: com Heute, Morgen, Dann… o verbo continua na 2ª posição (Heute lerne ich Deutsch)!",
+  "data": "2026-12-24",
+  "foco": "negacao",
+  "mensagem": "Hoje o foco é a negação: kein para substantivos (Ich habe keine Zeit) e nicht para verbos e adjetivos (Ich bin nicht müde).",
   "escrita": {
-    "de": "Mein Wochenende",
-    "pt": "Escreva 4 frases sobre o fim de semana começando com Am Samstag, Dann, Am Sonntag.",
-    "dica": "Am Samstag gehe ich… Dann koche ich…"
+    "de": "Was ich nicht habe",
+    "pt": "Escreva 4 frases dizendo o que você não tem, não gosta ou não faz, usando kein e nicht.",
+    "dica": "Ich habe kein… Ich esse nicht… Heute habe ich keine…"
   },
   "texto": null,
   "exercicios": [
     {
-      "id": "ld-2026-12-23-1",
+      "id": "ld-2026-12-24-1",
       "tipo": "ordenar",
-      "tema": "inversao",
-      "pt": "Hoje eu aprendo alemão.",
-      "de": "Heute lerne ich Deutsch.",
-      "aceitas": []
+      "tema": "negacao",
+      "pt": "Eu não tenho tempo hoje.",
+      "de": "Ich habe heute keine Zeit.",
+      "aceitas": [
+        "Heute habe ich keine Zeit."
+      ]
     },
     {
-      "id": "ld-2026-12-23-2",
+      "id": "ld-2026-12-24-2",
       "tipo": "lacuna",
-      "tema": "inversao",
-      "pt": "Amanhã eu trabalho.",
-      "frase": "Morgen ___ ich.",
-      "resposta": "arbeite",
+      "tema": "negacao",
+      "pt": "Eu não bebo café.",
+      "frase": "Ich trinke ___ Kaffee.",
+      "resposta": "keinen",
       "opcoes": [
-        "arbeite",
-        "ich",
-        "arbeitest"
+        "keinen",
+        "kein",
+        "nicht"
       ],
-      "explicacao": "Depois de Morgen, o verbo vem logo em seguida: Morgen arbeite ich."
+      "explicacao": "der Kaffee é masculino, acusativo: keinen."
     },
     {
-      "id": "ld-2026-12-23-3",
+      "id": "ld-2026-12-24-3",
       "tipo": "escolher",
-      "tema": "inversao",
+      "tema": "negacao",
       "pergunta": "Qual frase está correta?",
       "opcoes": [
-        "Dann gehe ich nach Hause.",
-        "Dann ich gehe nach Hause.",
-        "Dann nach Hause gehe ich."
+        "Ich bin nicht müde.",
+        "Ich bin kein müde.",
+        "Ich nicht bin müde."
       ],
-      "resposta": "Dann gehe ich nach Hause."
+      "resposta": "Ich bin nicht müde."
     },
     {
-      "id": "ld-2026-12-23-4",
-      "tipo": "traduzir",
-      "tema": "inversao",
-      "pt": "Agora eu estou em casa.",
-      "de": "Jetzt bin ich zu Hause.",
-      "aceitas": [
-        "Jetzt bin ich zuhause.",
-        "Ich bin jetzt zu Hause.",
-        "Ich bin jetzt zuhause."
-      ]
+      "id": "ld-2026-12-24-4",
+      "tipo": "transformar",
+      "tema": "negacao",
+      "de": "Ich habe eine Schwester.",
+      "instrucao": "Transforme em negativa (kein)",
+      "resposta": "Ich habe keine Schwester.",
+      "aceitas": []
     }
   ],
   "revisoes": []

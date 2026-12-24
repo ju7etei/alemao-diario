@@ -54,7 +54,9 @@
     {
       "id": "u08",
       "titulo": "Negação: nicht e kein",
-      "disponivel": false
+      "disponivel": true,
+      "arquivo": "content/unidades/u08-negacao.json",
+      "cards": "content/cards/u08.json"
     },
     {
       "id": "u09",

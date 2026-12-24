@@ -1,0 +1,281 @@
+{
+  "unidade": "u08",
+  "cards": [
+    {
+      "id": "u08-001",
+      "de": "Ich bin nicht müde.",
+      "pt": "Eu não estou cansado.",
+      "uso": "nicht nega o adjetivo: fica depois de bin."
+    },
+    {
+      "id": "u08-002",
+      "de": "Ich habe kein Auto.",
+      "pt": "Eu não tenho carro.",
+      "uso": "kein nega substantivo sem artigo: kein Auto."
+    },
+    {
+      "id": "u08-003",
+      "de": "Das ist kein Hund.",
+      "pt": "Isso não é um cachorro.",
+      "uso": "kein = nicht ein."
+    },
+    {
+      "id": "u08-004",
+      "de": "Ich komme heute nicht.",
+      "pt": "Eu não venho hoje.",
+      "uso": "nicht nega o verbo: vai depois de heute."
+    },
+    {
+      "id": "u08-005",
+      "de": "Ich habe keine Zeit.",
+      "pt": "Eu não tenho tempo.",
+      "uso": "keine antes de substantivo feminino."
+    },
+    {
+      "id": "u08-006",
+      "de": "Er hat keine Schwester.",
+      "pt": "Ele não tem irmã.",
+      "uso": "keine = feminino e plural."
+    },
+    {
+      "id": "u08-007",
+      "de": "Wir haben keine Kinder.",
+      "pt": "Nós não temos filhos.",
+      "uso": "keine também no plural.",
+      "vocab": [
+        {
+          "de": "Kind",
+          "art": "das",
+          "pt": "a criança",
+          "pl": "die Kinder"
+        }
+      ]
+    },
+    {
+      "id": "u08-008",
+      "de": "Ich trinke keinen Kaffee.",
+      "pt": "Eu não bebo café.",
+      "uso": "Acusativo masculino: keinen.",
+      "vocab": [
+        {
+          "de": "Kaffee",
+          "art": "der",
+          "pt": "o café",
+          "pl": "die Kaffees"
+        }
+      ]
+    },
+    {
+      "id": "u08-009",
+      "de": "Ich habe keinen Hunger.",
+      "pt": "Eu não estou com fome.",
+      "uso": "der Hunger → keinen Hunger.",
+      "vocab": [
+        {
+          "de": "Hunger",
+          "art": "der",
+          "pt": "a fome",
+          "pl": null
+        }
+      ]
+    },
+    {
+      "id": "u08-010",
+      "de": "Sie hat keinen Bruder.",
+      "pt": "Ela não tem irmão.",
+      "uso": "der Bruder → keinen Bruder.",
+      "vocab": [
+        {
+          "de": "Bruder",
+          "art": "der",
+          "pt": "o irmão",
+          "pl": "die Brüder"
+        }
+      ]
+    },
+    {
+      "id": "u08-011",
+      "de": "Ich verstehe das nicht.",
+      "pt": "Eu não entendo isso.",
+      "uso": "nicht no fim quando nega o verbo."
+    },
+    {
+      "id": "u08-012",
+      "de": "Ich spreche nicht gut Deutsch.",
+      "pt": "Eu não falo bem alemão.",
+      "uso": "nicht antes do adjetivo/advérbio gut."
+    },
+    {
+      "id": "u08-013",
+      "de": "Das Essen ist nicht teuer.",
+      "pt": "A comida não é cara.",
+      "uso": "nicht antes do adjetivo teuer.",
+      "vocab": [
+        {
+          "de": "Essen",
+          "art": "das",
+          "pt": "a comida",
+          "pl": null
+        }
+      ]
+    },
+    {
+      "id": "u08-014",
+      "de": "Heute habe ich keine Lust.",
+      "pt": "Hoje eu não tenho vontade.",
+      "uso": "Inversão: o verbo continua na posição 2.",
+      "vocab": [
+        {
+          "de": "Lust",
+          "art": "die",
+          "pt": "a vontade",
+          "pl": null
+        }
+      ]
+    },
+    {
+      "id": "u08-015",
+      "de": "Ich arbeite nicht am Samstag.",
+      "pt": "Eu não trabalho no sábado.",
+      "uso": "nicht antes da expressão de tempo com am."
+    },
+    {
+      "id": "u08-016",
+      "de": "Er kommt nicht aus Spanien.",
+      "pt": "Ele não é da Espanha.",
+      "uso": "nicht antes da indicação de lugar."
+    },
+    {
+      "id": "u08-017",
+      "de": "Ich gehe nicht nach Hause.",
+      "pt": "Eu não vou para casa.",
+      "uso": "nicht antes de nach Hause."
+    },
+    {
+      "id": "u08-018",
+      "de": "Hast du keine Zeit?",
+      "pt": "Você não tem tempo?",
+      "uso": "Pergunta: o verbo vem em 1º lugar."
+    },
+    {
+      "id": "u08-019",
+      "de": "Kommst du nicht mit?",
+      "pt": "Você não vem junto?",
+      "uso": "O prefixo mit vai para o fim; nicht fica antes."
+    },
+    {
+      "id": "u08-020",
+      "de": "Doch, ich komme mit!",
+      "pt": "Sim, eu vou junto!",
+      "uso": "doch responde “sim” a uma pergunta negativa."
+    },
+    {
+      "id": "u08-021",
+      "de": "Nein, ich habe keinen Bruder.",
+      "pt": "Não, eu não tenho irmão.",
+      "uso": "Resposta negativa com keinen."
+    },
+    {
+      "id": "u08-022",
+      "de": "Ich brauche keine Hilfe.",
+      "pt": "Eu não preciso de ajuda.",
+      "uso": "brauchen pede acusativo: keine Hilfe.",
+      "vocab": [
+        {
+          "de": "Hilfe",
+          "art": "die",
+          "pt": "a ajuda",
+          "pl": null
+        }
+      ]
+    },
+    {
+      "id": "u08-023",
+      "de": "Das ist nicht mein Handy.",
+      "pt": "Esse não é o meu celular.",
+      "uso": "Com mein, usa-se nicht (não kein).",
+      "vocab": [
+        {
+          "de": "Handy",
+          "art": "das",
+          "pt": "o celular",
+          "pl": "die Handys"
+        }
+      ]
+    },
+    {
+      "id": "u08-024",
+      "de": "Ich bin nicht zu Hause.",
+      "pt": "Eu não estou em casa.",
+      "uso": "nicht antes da indicação de lugar."
+    },
+    {
+      "id": "u08-025",
+      "de": "Wir haben heute keinen Unterricht.",
+      "pt": "Hoje nós não temos aula.",
+      "uso": "der Unterricht → keinen.",
+      "vocab": [
+        {
+          "de": "Unterricht",
+          "art": "der",
+          "pt": "a aula",
+          "pl": null
+        }
+      ]
+    },
+    {
+      "id": "u08-026",
+      "de": "Sie ist nicht verheiratet.",
+      "pt": "Ela não é casada.",
+      "uso": "nicht + adjetivo."
+    },
+    {
+      "id": "u08-027",
+      "de": "Ich esse kein Fleisch.",
+      "pt": "Eu não como carne.",
+      "uso": "das Fleisch → kein Fleisch.",
+      "vocab": [
+        {
+          "de": "Fleisch",
+          "art": "das",
+          "pt": "a carne",
+          "pl": null
+        }
+      ]
+    },
+    {
+      "id": "u08-028",
+      "de": "Es gibt keine Milch.",
+      "pt": "Não há leite.",
+      "uso": "es gibt + acusativo: keine Milch.",
+      "vocab": [
+        {
+          "de": "Milch",
+          "art": "die",
+          "pt": "o leite",
+          "pl": null
+        }
+      ]
+    },
+    {
+      "id": "u08-029",
+      "de": "Ich weiß es nicht.",
+      "pt": "Eu não sei.",
+      "uso": "nicht no fim da frase."
+    },
+    {
+      "id": "u08-030",
+      "de": "Ich habe keine Ahnung.",
+      "pt": "Eu não faço ideia.",
+      "uso": "Expressão fixa muito útil.",
+      "vocab": [
+        {
+          "de": "Ahnung",
+          "art": "die",
+          "pt": "a ideia, noção",
+          "pl": null
+        }
+      ]
+    }
+  ]
+}

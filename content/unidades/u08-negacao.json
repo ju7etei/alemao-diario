@@ -1,0 +1,443 @@
+{
+  "id": "u08",
+  "titulo": "Negação: nicht e kein",
+  "resumo": "kein para substantivos; nicht para verbos, adjetivos e o resto.",
+  "gramatica": [
+    {
+      "titulo": "kein: negar substantivos",
+      "explicacao": "Se o substantivo tem <b>ein/eine</b> ou <b>nenhum artigo</b>, negue com <b>kein</b>. Ele muda como ein: <b>kein</b> (der/das), <b>keine</b> (die e plural), <b>keinen</b> (acusativo masculino).",
+      "tabela": [
+        [
+          "afirmativa",
+          "negativa",
+          "significado"
+        ],
+        [
+          "Ich habe ein Auto.",
+          "Ich habe kein Auto.",
+          "Eu não tenho carro."
+        ],
+        [
+          "Ich habe eine Schwester.",
+          "Ich habe keine Schwester.",
+          "Eu não tenho irmã."
+        ],
+        [
+          "Ich habe einen Bruder.",
+          "Ich habe keinen Bruder.",
+          "Eu não tenho irmão."
+        ],
+        [
+          "Ich habe Zeit.",
+          "Ich habe keine Zeit.",
+          "Eu não tenho tempo."
+        ]
+      ],
+      "exemplos": [
+        {
+          "de": "Ich habe keinen Hunger.",
+          "pt": "Eu não estou com fome."
+        },
+        {
+          "de": "Wir haben keine Kinder.",
+          "pt": "Nós não temos filhos."
+        }
+      ],
+      "dica": "kein = nicht + ein. Se pode pôr “ein” ou nada antes do substantivo, use kein."
+    },
+    {
+      "titulo": "nicht: negar o resto",
+      "explicacao": "Use <b>nicht</b> para verbos, adjetivos, lugares e tempo. Com o verbo, nicht vai para o <b>fim</b>. Com adjetivo ou lugar, vai <b>antes</b> deles.",
+      "tabela": [
+        [
+          "tipo",
+          "exemplo",
+          "significado"
+        ],
+        [
+          "verbo",
+          "Ich verstehe das nicht.",
+          "Eu não entendo isso."
+        ],
+        [
+          "adjetivo",
+          "Ich bin nicht müde.",
+          "Eu não estou cansado."
+        ],
+        [
+          "lugar",
+          "Er ist nicht zu Hause.",
+          "Ele não está em casa."
+        ],
+        [
+          "com mein/dein",
+          "Das ist nicht mein Handy.",
+          "Esse não é meu celular."
+        ]
+      ],
+      "exemplos": [
+        {
+          "de": "Ich komme heute nicht.",
+          "pt": "Eu não venho hoje."
+        },
+        {
+          "de": "Sie ist nicht verheiratet.",
+          "pt": "Ela não é casada."
+        }
+      ],
+      "dica": "Com mein, dein, sein… use nicht, não kein."
+    },
+    {
+      "titulo": "Responder: ja, nein, doch",
+      "explicacao": "Numa pergunta <b>negativa</b>, use <b>doch</b> para dizer “sim” (contrariar a negação). Use <b>nein</b> para confirmar a negação.",
+      "tabela": [
+        [
+          "pergunta",
+          "resposta",
+          "significado"
+        ],
+        [
+          "Kommst du?",
+          "Ja, ich komme.",
+          "Sim, eu venho."
+        ],
+        [
+          "Kommst du nicht?",
+          "Doch, ich komme!",
+          "Venho sim!"
+        ],
+        [
+          "Kommst du nicht?",
+          "Nein, ich komme nicht.",
+          "Não, não venho."
+        ],
+        [
+          "Hast du keine Zeit?",
+          "Doch, ich habe Zeit.",
+          "Tenho sim."
+        ]
+      ],
+      "exemplos": [
+        {
+          "de": "Hast du keinen Hunger? – Doch!",
+          "pt": "Você não tem fome? – Tenho sim!"
+        },
+        {
+          "de": "Kommst du nicht mit? – Nein.",
+          "pt": "Você não vem junto? – Não."
+        }
+      ],
+      "dica": "Em português dizemos “sim” ou “claro que sim”; em alemão, doch."
+    }
+  ],
+  "texto": {
+    "titulo": "Im Café",
+    "titulo_pt": "No café",
+    "linhas": [
+      {
+        "quem": "Ana",
+        "de": "Möchtest du einen Kaffee, Paul?",
+        "pt": "Quer um café, Paul?"
+      },
+      {
+        "quem": "Paul",
+        "de": "Nein, danke. Ich trinke keinen Kaffee.",
+        "pt": "Não, obrigado. Eu não bebo café."
+      },
+      {
+        "quem": "Ana",
+        "de": "Hast du keinen Hunger?",
+        "pt": "Você não está com fome?"
+      },
+      {
+        "quem": "Paul",
+        "de": "Doch, ich habe Hunger.",
+        "pt": "Estou sim."
+      },
+      {
+        "quem": "Ana",
+        "de": "Dann nimm einen Kuchen.",
+        "pt": "Então pegue um bolo."
+      },
+      {
+        "quem": "Paul",
+        "de": "Ich esse keinen Kuchen. Ich möchte ein Brot.",
+        "pt": "Eu não como bolo. Quero um pão."
+      },
+      {
+        "quem": "Ana",
+        "de": "Das Brot ist nicht frisch.",
+        "pt": "O pão não está fresco."
+      },
+      {
+        "quem": "Paul",
+        "de": "Dann nehme ich keinen Kuchen und kein Brot.",
+        "pt": "Então não pego nem bolo nem pão."
+      }
+    ],
+    "perguntas": [
+      {
+        "pergunta": "O que Paul não bebe?",
+        "opcoes": [
+          "Café",
+          "Chá",
+          "Água"
+        ],
+        "resposta": 0
+      },
+      {
+        "pergunta": "Paul tem fome?",
+        "opcoes": [
+          "Sim",
+          "Não",
+          "Não se sabe"
+        ],
+        "resposta": 0
+      },
+      {
+        "pergunta": "Por que ele não quer o pão?",
+        "opcoes": [
+          "Não está fresco",
+          "É caro",
+          "Não tem pão"
+        ],
+        "resposta": 0
+      }
+    ]
+  },
+  "exercicios": [
+    {
+      "tipo": "ordenar",
+      "pt": "Eu não tenho carro.",
+      "de": "Ich habe kein Auto.",
+      "aceitas": [],
+      "id": "u08-e01",
+      "tema": "negacao"
+    },
+    {
+      "tipo": "ordenar",
+      "pt": "Eu não venho hoje.",
+      "de": "Ich komme heute nicht.",
+      "aceitas": [
+        "Heute komme ich nicht."
+      ],
+      "id": "u08-e02",
+      "tema": "negacao"
+    },
+    {
+      "tipo": "ordenar",
+      "pt": "Ela não tem tempo.",
+      "de": "Sie hat keine Zeit.",
+      "aceitas": [],
+      "id": "u08-e03",
+      "tema": "negacao"
+    },
+    {
+      "tipo": "ordenar",
+      "pt": "Eu não entendo isso.",
+      "de": "Ich verstehe das nicht.",
+      "aceitas": [],
+      "id": "u08-e04",
+      "tema": "negacao"
+    },
+    {
+      "tipo": "ordenar",
+      "pt": "Ele não bebe café.",
+      "de": "Er trinkt keinen Kaffee.",
+      "aceitas": [],
+      "id": "u08-e05",
+      "tema": "negacao"
+    },
+    {
+      "tipo": "ordenar",
+      "pt": "Hoje eu não tenho vontade.",
+      "de": "Heute habe ich keine Lust.",
+      "aceitas": [],
+      "id": "u08-e06",
+      "tema": "negacao"
+    },
+    {
+      "tipo": "lacuna",
+      "pt": "Eu não tenho fome.",
+      "frase": "Ich habe ___ Hunger.",
+      "resposta": "keinen",
+      "opcoes": [
+        "keinen",
+        "keine",
+        "nicht"
+      ],
+      "explicacao": "der Hunger é masculino, acusativo: keinen.",
+      "id": "u08-e07",
+      "tema": "negacao"
+    },
+    {
+      "tipo": "lacuna",
+      "pt": "Nós não temos filhos.",
+      "frase": "Wir haben ___ Kinder.",
+      "resposta": "keine",
+      "opcoes": [
+        "keine",
+        "kein",
+        "nicht"
+      ],
+      "explicacao": "Plural: keine.",
+      "id": "u08-e08",
+      "tema": "negacao"
+    },
+    {
+      "tipo": "lacuna",
+      "pt": "Isso não é um carro.",
+      "frase": "Das ist ___ Auto.",
+      "resposta": "kein",
+      "opcoes": [
+        "kein",
+        "keine",
+        "nicht"
+      ],
+      "explicacao": "das Auto é neutro: kein.",
+      "id": "u08-e09",
+      "tema": "negacao"
+    },
+    {
+      "tipo": "lacuna",
+      "pt": "Eu não estou cansado.",
+      "frase": "Ich bin ___ müde.",
+      "resposta": "nicht",
+      "opcoes": [
+        "nicht",
+        "kein",
+        "keine"
+      ],
+      "explicacao": "Adjetivo é negado com nicht.",
+      "id": "u08-e10",
+      "tema": "negacao"
+    },
+    {
+      "tipo": "lacuna",
+      "pt": "Eu não sei.",
+      "frase": "Ich weiß es ___.",
+      "resposta": "nicht",
+      "opcoes": [
+        "nicht",
+        "kein",
+        "keine"
+      ],
+      "explicacao": "Verbo negado: nicht no fim.",
+      "id": "u08-e11",
+      "tema": "negacao"
+    },
+    {
+      "tipo": "escolher",
+      "pergunta": "Qual frase está correta?",
+      "opcoes": [
+        "Ich habe keine Zeit.",
+        "Ich habe nicht Zeit.",
+        "Ich nicht habe Zeit."
+      ],
+      "resposta": "Ich habe keine Zeit.",
+      "id": "u08-e12",
+      "tema": "negacao"
+    },
+    {
+      "tipo": "escolher",
+      "pergunta": "Qual frase está correta?",
+      "opcoes": [
+        "Er ist nicht müde.",
+        "Er ist kein müde.",
+        "Er nicht ist müde."
+      ],
+      "resposta": "Er ist nicht müde.",
+      "id": "u08-e13",
+      "tema": "negacao"
+    },
+    {
+      "tipo": "escolher",
+      "pergunta": "Qual resposta é a certa para “Hast du keine Zeit?” (Sim, tenho)?",
+      "opcoes": [
+        "Doch, ich habe Zeit.",
+        "Ja, ich habe Zeit.",
+        "Nein, ich habe Zeit."
+      ],
+      "resposta": "Doch, ich habe Zeit.",
+      "explicacao": "doch contradiz uma pergunta negativa.",
+      "id": "u08-e14",
+      "tema": "negacao"
+    },
+    {
+      "tipo": "traduzir",
+      "pt": "Eu não tenho irmão.",
+      "de": "Ich habe keinen Bruder.",
+      "aceitas": [],
+      "id": "u08-e15",
+      "tema": "negacao"
+    },
+    {
+      "tipo": "traduzir",
+      "pt": "Eu não falo alemão bem.",
+      "de": "Ich spreche nicht gut Deutsch.",
+      "aceitas": [
+        "Ich spreche Deutsch nicht gut."
+      ],
+      "id": "u08-e16",
+      "tema": "negacao"
+    },
+    {
+      "tipo": "traduzir",
+      "pt": "Ela não é da Alemanha.",
+      "de": "Sie kommt nicht aus Deutschland.",
+      "aceitas": [
+        "Sie ist nicht aus Deutschland."
+      ],
+      "id": "u08-e17",
+      "tema": "negacao"
+    },
+    {
+      "tipo": "traduzir",
+      "pt": "Eu não preciso de ajuda.",
+      "de": "Ich brauche keine Hilfe.",
+      "aceitas": [],
+      "id": "u08-e18",
+      "tema": "negacao"
+    },
+    {
+      "tipo": "transformar",
+      "de": "Ich habe ein Auto.",
+      "instrucao": "Transforme em negativa (kein)",
+      "resposta": "Ich habe kein Auto.",
+      "aceitas": [],
+      "id": "u08-e19",
+      "tema": "negacao"
+    },
+    {
+      "tipo": "transformar",
+      "de": "Ich habe eine Schwester.",
+      "instrucao": "Transforme em negativa (kein)",
+      "resposta": "Ich habe keine Schwester.",
+      "aceitas": [],
+      "id": "u08-e20",
+      "tema": "negacao"
+    },
+    {
+      "tipo": "transformar",
+      "de": "Er kommt heute.",
+      "instrucao": "Transforme em negativa (nicht)",
+      "resposta": "Er kommt heute nicht.",
+      "aceitas": [
+        "Heute kommt er nicht."
+      ],
+      "id": "u08-e21",
+      "tema": "negacao"
+    },
+    {
+      "tipo": "transformar",
+      "de": "Du trinkst Kaffee.",
+      "instrucao": "Transforme em pergunta negativa (kein)",
+      "resposta": "Trinkst du keinen Kaffee?",
+      "aceitas": [
+        "Trinkst du keinen Kaffee?"
+      ],
+      "id": "u08-e22",
+      "tema": "negacao"
+    }
+  ]
+}
