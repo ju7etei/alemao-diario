@@ -1,6 +1,179 @@
 {
   "noticias": [
     {
+      "id": "2026-12-25-waffenruhe-weihnachten",
+      "data": "2026-12-25",
+      "titulo": "Waffenruhe in der Ukraine",
+      "titulo_pt": "Cessar-fogo na Ucrânia",
+      "nivel": "A2",
+      "tema": "Geopolítica",
+      "paragrafos": [
+        {
+          "de": "Zu Weihnachten gibt es eine Waffenruhe in der Ukraine. Sie dauert 48 Stunden.",
+          "pt": "No Natal há um cessar-fogo na Ucrânia. Ele dura 48 horas."
+        },
+        {
+          "de": "Die USA haben die Pause vermittelt.",
+          "pt": "Os EUA mediaram a pausa."
+        },
+        {
+          "de": "Kanzler Merz sagt: Die Pause ist zu kurz. Sie soll bis zum 8. Januar dauern.",
+          "pt": "O chanceler Merz diz: a pausa é curta demais. Ela deve durar até 8 de janeiro."
+        },
+        {
+          "de": "Auch Präsident Selenskyj möchte eine längere Waffenruhe. Das schützt Menschen.",
+          "pt": "O presidente Zelenski também quer um cessar-fogo mais longo. Isso protege pessoas."
+        },
+        {
+          "de": "Russland sagt: Die Ukraine hält sich nicht an die Waffenruhe.",
+          "pt": "A Rússia diz: a Ucrânia não respeita o cessar-fogo."
+        },
+        {
+          "de": "Vor der Pause hat Russland Kiew schwer angegriffen. Mindestens 17 Menschen sind gestorben.",
+          "pt": "Antes da pausa, a Rússia atacou Kiev com força. Pelo menos 17 pessoas morreram."
+        }
+      ],
+      "glossario": [
+        {
+          "de": "Waffenruhe",
+          "art": "die",
+          "pt": "o cessar-fogo",
+          "pl": "die Waffenruhen"
+        },
+        {
+          "de": "Kanzler",
+          "art": "der",
+          "pt": "o chanceler",
+          "pl": "die Kanzler"
+        },
+        {
+          "de": "Krieg",
+          "art": "der",
+          "pt": "a guerra",
+          "pl": "die Kriege"
+        },
+        {
+          "de": "Pause",
+          "art": "die",
+          "pt": "a pausa",
+          "pl": "die Pausen"
+        },
+        {
+          "de": "Präsident",
+          "art": "der",
+          "pt": "o presidente",
+          "pl": "die Präsidenten"
+        },
+        {
+          "de": "Strom",
+          "art": "der",
+          "pt": "a energia elétrica",
+          "pl": null
+        },
+        {
+          "de": "dauern",
+          "art": null,
+          "pt": "durar",
+          "pl": null
+        },
+        {
+          "de": "schützen",
+          "art": null,
+          "pt": "proteger",
+          "pl": null
+        },
+        {
+          "de": "angreifen",
+          "art": null,
+          "pt": "atacar",
+          "pl": null
+        },
+        {
+          "de": "lang",
+          "art": null,
+          "pt": "longo",
+          "pl": null
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "Quanto tempo dura o cessar-fogo de Natal?",
+          "opcoes": [
+            "48 horas",
+            "8 dias",
+            "Um mês"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "O que Merz quer?",
+          "opcoes": [
+            "Uma pausa mais longa",
+            "O fim da pausa",
+            "Mais ataques"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "Quem mediou a pausa?",
+          "opcoes": [
+            "Os EUA",
+            "A China",
+            "O Brasil"
+          ],
+          "resposta": 0
+        }
+      ],
+      "cards": [
+        {
+          "id": "n-2026-12-25-waffenruhe-1",
+          "de": "Die Waffenruhe dauert 48 Stunden.",
+          "pt": "O cessar-fogo dura 48 horas.",
+          "uso": "dauern = durar. O verbo fica na 2ª posição.",
+          "vocab": [
+            {
+              "de": "Waffenruhe",
+              "art": "die",
+              "pt": "o cessar-fogo",
+              "pl": "die Waffenruhen"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-25-waffenruhe-2",
+          "de": "Merz möchte eine längere Pause.",
+          "pt": "Merz quer uma pausa mais longa.",
+          "uso": "möchte + acusativo (eine Pause). längere = mais longa.",
+          "vocab": [
+            {
+              "de": "Pause",
+              "art": "die",
+              "pt": "a pausa",
+              "pl": "die Pausen"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-25-waffenruhe-3",
+          "de": "Der Krieg soll aufhören.",
+          "pt": "A guerra deve acabar.",
+          "uso": "soll = deve; aufhören (separável) vai para o fim.",
+          "vocab": [
+            {
+              "de": "Krieg",
+              "art": "der",
+              "pt": "a guerra",
+              "pl": "die Kriege"
+            }
+          ]
+        }
+      ],
+      "fonte": {
+        "nome": "nachrichtenleicht.de",
+        "url": "https://www.nachrichtenleicht.de/merz-waffenruhe-ukraine-100.html"
+      }
+    },
+    {
       "id": "2026-12-24-twitch-eu-recht",
       "data": "2026-12-24",
       "titulo": "Ärger für Twitch in Europa",

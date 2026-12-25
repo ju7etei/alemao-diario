@@ -1,58 +1,61 @@
 {
-  "data": "2026-12-24",
-  "foco": "negacao",
-  "mensagem": "Hoje o foco é a negação: kein para substantivos (Ich habe keine Zeit) e nicht para verbos e adjetivos (Ich bin nicht müde).",
+  "data": "2026-12-25",
+  "foco": "modais",
+  "mensagem": "Hoje o foco são os verbos modais: o modal fica na 2ª posição e o outro verbo vai para o fim (Ich kann heute kommen).",
   "escrita": {
-    "de": "Was ich nicht habe",
-    "pt": "Escreva 4 frases dizendo o que você não tem, não gosta ou não faz, usando kein e nicht.",
-    "dica": "Ich habe kein… Ich esse nicht… Heute habe ich keine…"
+    "de": "Was ich kann und was ich muss",
+    "pt": "Escreva 4 frases sobre o que você pode, quer ou precisa fazer hoje, usando können, wollen e müssen.",
+    "dica": "Ich kann… Ich muss heute… Ich will…"
   },
   "texto": null,
   "exercicios": [
     {
-      "id": "ld-2026-12-24-1",
+      "id": "ld-2026-12-25-1",
       "tipo": "ordenar",
-      "tema": "negacao",
-      "pt": "Eu não tenho tempo hoje.",
-      "de": "Ich habe heute keine Zeit.",
+      "tema": "modais",
+      "pt": "Eu preciso trabalhar hoje.",
+      "de": "Ich muss heute arbeiten.",
       "aceitas": [
-        "Heute habe ich keine Zeit."
+        "Heute muss ich arbeiten."
       ]
     },
     {
-      "id": "ld-2026-12-24-2",
+      "id": "ld-2026-12-25-2",
       "tipo": "lacuna",
-      "tema": "negacao",
-      "pt": "Eu não bebo café.",
-      "frase": "Ich trinke ___ Kaffee.",
-      "resposta": "keinen",
+      "tema": "modais",
+      "pt": "Você pode me ajudar?",
+      "frase": "Du ___ mir helfen?",
+      "resposta": "kannst",
       "opcoes": [
-        "keinen",
-        "kein",
-        "nicht"
+        "kannst",
+        "kann",
+        "können"
       ],
-      "explicacao": "der Kaffee é masculino, acusativo: keinen."
+      "explicacao": "Com du, können vira kannst."
     },
     {
-      "id": "ld-2026-12-24-3",
+      "id": "ld-2026-12-25-3",
       "tipo": "escolher",
-      "tema": "negacao",
+      "tema": "modais",
       "pergunta": "Qual frase está correta?",
       "opcoes": [
-        "Ich bin nicht müde.",
-        "Ich bin kein müde.",
-        "Ich nicht bin müde."
+        "Wir wollen Deutsch lernen.",
+        "Wir wollen lernen Deutsch.",
+        "Wir lernen wollen Deutsch."
       ],
-      "resposta": "Ich bin nicht müde."
+      "resposta": "Wir wollen Deutsch lernen."
     },
     {
-      "id": "ld-2026-12-24-4",
-      "tipo": "transformar",
-      "tema": "negacao",
-      "de": "Ich habe eine Schwester.",
-      "instrucao": "Transforme em negativa (kein)",
-      "resposta": "Ich habe keine Schwester.",
-      "aceitas": []
+      "id": "ld-2026-12-25-4",
+      "tipo": "traduzir",
+      "tema": "modais",
+      "pt": "Eu quero comer pizza.",
+      "de": "Ich will Pizza essen.",
+      "aceitas": [
+        "Ich möchte Pizza essen.",
+        "Ich will eine Pizza essen.",
+        "Ich möchte eine Pizza essen."
+      ]
     }
   ],
   "revisoes": []
