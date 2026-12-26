@@ -1,61 +1,60 @@
 {
-  "data": "2026-12-25",
-  "foco": "modais",
-  "mensagem": "Hoje o foco são os verbos modais: o modal fica na 2ª posição e o outro verbo vai para o fim (Ich kann heute kommen).",
+  "data": "2026-12-26",
+  "foco": "negacao",
+  "mensagem": "Hoje o foco é a negação: kein nega substantivos (Ich habe keinen Hunger) e nicht nega o resto (Ich komme nicht).",
   "escrita": {
-    "de": "Was ich kann und was ich muss",
-    "pt": "Escreva 4 frases sobre o que você pode, quer ou precisa fazer hoje, usando können, wollen e müssen.",
-    "dica": "Ich kann… Ich muss heute… Ich will…"
+    "de": "Das habe ich nicht",
+    "pt": "Escreva 4 frases dizendo o que você não tem e o que você não faz, usando kein e nicht.",
+    "dica": "Ich habe kein… Ich trinke keinen… Ich arbeite heute nicht."
   },
   "texto": null,
   "exercicios": [
     {
-      "id": "ld-2026-12-25-1",
       "tipo": "ordenar",
-      "tema": "modais",
-      "pt": "Eu preciso trabalhar hoje.",
-      "de": "Ich muss heute arbeiten.",
+      "tema": "negacao",
+      "pt": "Eu não tenho tempo hoje.",
+      "de": "Ich habe heute keine Zeit.",
       "aceitas": [
-        "Heute muss ich arbeiten."
-      ]
-    },
-    {
-      "id": "ld-2026-12-25-2",
-      "tipo": "lacuna",
-      "tema": "modais",
-      "pt": "Você pode me ajudar?",
-      "frase": "Du ___ mir helfen?",
-      "resposta": "kannst",
-      "opcoes": [
-        "kannst",
-        "kann",
-        "können"
+        "Heute habe ich keine Zeit."
       ],
-      "explicacao": "Com du, können vira kannst."
+      "id": "ld-2026-12-26-1"
     },
     {
-      "id": "ld-2026-12-25-3",
+      "tipo": "lacuna",
+      "tema": "negacao",
+      "pt": "Eu não tenho carro.",
+      "frase": "Ich habe ___ Auto.",
+      "resposta": "kein",
+      "opcoes": [
+        "kein",
+        "keine",
+        "nicht"
+      ],
+      "explicacao": "Auto é das (neutro): kein Auto.",
+      "id": "ld-2026-12-26-2"
+    },
+    {
       "tipo": "escolher",
-      "tema": "modais",
+      "tema": "negacao",
       "pergunta": "Qual frase está correta?",
       "opcoes": [
-        "Wir wollen Deutsch lernen.",
-        "Wir wollen lernen Deutsch.",
-        "Wir lernen wollen Deutsch."
+        "Ich komme heute nicht.",
+        "Ich komme heute kein.",
+        "Ich kein komme heute."
       ],
-      "resposta": "Wir wollen Deutsch lernen."
+      "resposta": "Ich komme heute nicht.",
+      "id": "ld-2026-12-26-3"
     },
     {
-      "id": "ld-2026-12-25-4",
-      "tipo": "traduzir",
-      "tema": "modais",
-      "pt": "Eu quero comer pizza.",
-      "de": "Ich will Pizza essen.",
+      "tipo": "transformar",
+      "tema": "negacao",
+      "de": "Ich trinke Kaffee.",
+      "instrucao": "Transforme em negativa",
+      "resposta": "Ich trinke keinen Kaffee.",
       "aceitas": [
-        "Ich möchte Pizza essen.",
-        "Ich will eine Pizza essen.",
-        "Ich möchte eine Pizza essen."
-      ]
+        "Ich trinke keinen Kaffee"
+      ],
+      "id": "ld-2026-12-26-4"
     }
   ],
   "revisoes": []

@@ -1,6 +1,173 @@
 {
   "noticias": [
     {
+      "id": "2026-12-26-finnland-rakete",
+      "data": "2026-12-26",
+      "titulo": "Finnland schießt eine Rakete ab",
+      "titulo_pt": "Finlândia derruba um míssil",
+      "nivel": "A2",
+      "tema": "Geopolítica",
+      "paragrafos": [
+        {
+          "de": "In Finnland gab es einen Zwischenfall. Das Militär hat etwas am Himmel abgeschossen.",
+          "pt": "Na Finlândia houve um incidente. Os militares derrubaram algo no céu."
+        },
+        {
+          "de": "Zuerst dachte man an eine Drohne. Jetzt sagt die Regierung: Es war eine Rakete.",
+          "pt": "Primeiro se pensou em um drone. Agora o governo diz: era um míssil."
+        },
+        {
+          "de": "Die Rakete kam wahrscheinlich aus Russland.",
+          "pt": "O míssil provavelmente veio da Rússia."
+        },
+        {
+          "de": "Präsident Stubb sagt: Es gibt keine Hinweise auf einen Angriff mit Absicht.",
+          "pt": "O presidente Stubb diz: não há indícios de um ataque intencional."
+        },
+        {
+          "de": "Die Regierung untersucht den Vorfall. Sie verlangt eine Erklärung von Russland.",
+          "pt": "O governo investiga o incidente. Ele exige uma explicação da Rússia."
+        },
+        {
+          "de": "Finnland gehört seit 2023 zur NATO. Die NATO steht an der Seite von Finnland.",
+          "pt": "A Finlândia faz parte da OTAN desde 2023. A OTAN está ao lado da Finlândia."
+        }
+      ],
+      "glossario": [
+        {
+          "de": "Rakete",
+          "art": "die",
+          "pt": "o míssil / o foguete",
+          "pl": "die Raketen"
+        },
+        {
+          "de": "Himmel",
+          "art": "der",
+          "pt": "o céu",
+          "pl": null
+        },
+        {
+          "de": "Regierung",
+          "art": "die",
+          "pt": "o governo",
+          "pl": "die Regierungen"
+        },
+        {
+          "de": "Grenze",
+          "art": "die",
+          "pt": "a fronteira",
+          "pl": "die Grenzen"
+        },
+        {
+          "de": "Vorfall",
+          "art": "der",
+          "pt": "o incidente",
+          "pl": "die Vorfälle"
+        },
+        {
+          "de": "Erklärung",
+          "art": "die",
+          "pt": "a explicação",
+          "pl": "die Erklärungen"
+        },
+        {
+          "de": "abschießen",
+          "art": null,
+          "pt": "derrubar (a tiros)",
+          "pl": null
+        },
+        {
+          "de": "untersuchen",
+          "art": null,
+          "pt": "investigar",
+          "pl": null
+        },
+        {
+          "de": "verlangen",
+          "art": null,
+          "pt": "exigir",
+          "pl": null
+        }
+      ],
+      "perguntas": [
+        {
+          "pergunta": "O que os militares finlandeses derrubaram?",
+          "opcoes": [
+            "Um míssil",
+            "Um avião de passageiros",
+            "Um navio"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "De onde o míssil provavelmente veio?",
+          "opcoes": [
+            "Da Rússia",
+            "Da Suécia",
+            "Da Polônia"
+          ],
+          "resposta": 0
+        },
+        {
+          "pergunta": "O que o governo finlandês exige?",
+          "opcoes": [
+            "Uma explicação da Rússia",
+            "Dinheiro da OTAN",
+            "O fim do Natal"
+          ],
+          "resposta": 0
+        }
+      ],
+      "cards": [
+        {
+          "id": "n-2026-12-26-finnland-1",
+          "de": "Das Militär hat eine Rakete abgeschossen.",
+          "pt": "Os militares derrubaram um míssil.",
+          "uso": "abschießen é separável; no Perfekt: abgeschossen.",
+          "vocab": [
+            {
+              "de": "Rakete",
+              "art": "die",
+              "pt": "o míssil",
+              "pl": "die Raketen"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-26-finnland-2",
+          "de": "Die Regierung verlangt eine Erklärung.",
+          "pt": "O governo exige uma explicação.",
+          "uso": "verlangen + acusativo: eine Erklärung.",
+          "vocab": [
+            {
+              "de": "Erklärung",
+              "art": "die",
+              "pt": "a explicação",
+              "pl": "die Erklärungen"
+            }
+          ]
+        },
+        {
+          "id": "n-2026-12-26-finnland-3",
+          "de": "Finnland hat eine Grenze mit Russland.",
+          "pt": "A Finlândia tem uma fronteira com a Rússia.",
+          "uso": "haben + eine (acusativo feminino não muda).",
+          "vocab": [
+            {
+              "de": "Grenze",
+              "art": "die",
+              "pt": "a fronteira",
+              "pl": "die Grenzen"
+            }
+          ]
+        }
+      ],
+      "fonte": {
+        "nome": "nachrichtenleicht.de",
+        "url": "https://www.nachrichtenleicht.de/finnland-russische-rakete-100.html"
+      }
+    },
+    {
       "id": "2026-12-25-waffenruhe-weihnachten",
       "data": "2026-12-25",
       "titulo": "Waffenruhe in der Ukraine",
